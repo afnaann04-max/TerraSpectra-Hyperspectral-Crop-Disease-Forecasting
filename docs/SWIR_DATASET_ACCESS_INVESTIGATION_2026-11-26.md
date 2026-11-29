@@ -545,3 +545,67 @@ The local archive was previously reported as checksum-matched to the repository'
 - No calibration, preprocessing, feature extraction, or model training performed.
 
 **Status:** Revised report content prepared for review. No commit, push, merge, or central project-document update has been made.
+
+### 8.10 Biological metadata and sample-label mapping — 29 November 2026
+
+The downloaded `Data_description.csv` was inspected using semicolon-delimited parsing. The file contains 279 individual leaf metadata records after excluding the introductory title and explanatory rows.
+
+The individual-leaf metadata fields are:
+
+- Pot identifier
+- Pot side (`D` or `G`)
+- Leaf number
+- Genotype
+- Treatment
+- Infection-confidence level
+
+The metadata defines `D` as the right side of the pot and `G` as the left side. The two genotypes are `EPO_67` and `EPO_68`. The treatment labels are `Infected` and `Non-infected`; the publication metadata describes inoculation with *Zymoseptoria tritici* strain P1a for infected plants and a water/Tween control for non-infected plants. Confidence level 1 indicates high confidence and level 2 indicates low confidence based on visual symptom evaluation.
+
+Observed metadata counts:
+
+| Field | Count |
+|---|---:|
+| Individual leaf records | 279 |
+| Infected | 139 |
+| Non-infected | 140 |
+| EPO_67 | 140 |
+| EPO_68 | 139 |
+| Confidence level 1 | 246 |
+| Confidence level 2 | 33 |
+
+These are metadata record counts. They do not establish that all records represent independent plants or independent biological replicates. The available files do not, by themselves, verify plant-level identity, replicate grouping, or a leakage-safe forecasting split.
+
+### 8.11 Date-based SWIR collection table
+
+The downloaded `SWIR_data.csv` was inspected using semicolon-delimited parsing and its two-row date/side header structure.
+
+The table contains 48 actual pot records, numbered 01–48. Six additional rows contain explanatory footnotes and must not be treated as pot records. The date columns represent days post-inoculation (dpi), with pot-side entries for `G` and `D`.
+
+The table contains 1,175 numeric collection-count cells, 552 blank cells, and one literal `NA` cell in the date/side data region. The source explains that:
+
+- Blank cells indicate no HSI acquisition due to sampling.
+- `NA` indicates missing data due to a technical malfunction.
+
+The one literal `NA` was located at pot 23, genotype EPO_67, treatment Non-infected, 10 dpi, side G (left).
+
+This table is an aggregate pot/date/side collection summary. It does not identify the specific leaf-coordinate CSV associated with each count and cannot replace individual leaf annotations. Its blank cells must not be interpreted as technical failures.
+
+### 8.12 Follow-up on missing leaf-coordinate CSVs
+
+A read-only archive filename check found no exact expected coordinate CSV filename for any of the 20 missing leaf IDs listed in Section 8.4. The corresponding pot-side folders contain coordinate CSVs for other leaf numbers, but these files are not substitutes for the missing leaf annotations.
+
+The missing files therefore remain unresolved individual leaf-coordinate annotations. Their absence does not establish that the corresponding scan files are missing. No coordinate files were recreated or inferred.
+
+### 8.13 Follow-up calibration/reference search
+
+A read-only filename search within the downloaded `20210311.zip` archive for terms associated with dark references, white references, reflectance, calibration and Spectralon returned no matching archive members. The archive contains the previously inventoried CSV, header, hyperspectral and JPEG file types.
+
+This result applies only to the inspected archive and filename search. It does not rule out reference information embedded in file contents, stored under an unrecognized name, or supplied separately. The availability and correspondence of the calibration measurements for this exact archive remain unverified.
+
+### 8.14 Updated final suitability assessment
+
+The metadata review clarifies that the dataset provides pot-level genotype/treatment labels, pot-side/date aggregate acquisition counts, and individual leaf-level infection-confidence annotations. These are distinct annotation levels and should not be conflated.
+
+The SWIR data may support continued metadata and annotation review and, conditionally, descriptive analysis of clearly labeled dark-current-corrected intensity values. The current evidence does not establish verified reflectance calibration, complete leaf-coordinate annotations, independent biological replication, or a validated forecasting target and evaluation design.
+
+**Recommendation remains unchanged:** do not proceed to reflectance-based interpretation, calibration transformations, preprocessing, feature extraction, model training or forecasting until the outstanding calibration provenance, annotation completeness, biological grouping and project-target suitability questions are resolved. No raw archive or source data were modified during this follow-up.
