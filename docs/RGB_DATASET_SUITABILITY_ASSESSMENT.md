@@ -619,3 +619,306 @@ All three datasets must remain separate because they represent different crops a
 No dataset is currently established as fully validated for independent biological evaluation.
 
 The investigation did not modify original images or masks, perform model training, or contact dataset authors.
+## 11. Final RGB Evidence Assessment - 29 November 2026
+
+### 11.1 CCMT Tomato - Final Train-Test Leakage Assessment
+
+#### Verified exact-content findings
+
+The Train-Test comparison was independently reproduced using SHA-256 and CRC32 checksums.
+
+| Measurement | Result |
+|---|---:|
+| Total Test images | 5,445 |
+| Unique shared Train-Test SHA-256 contents | 4,084 |
+| Test entries with exact Train matches | 4,084 |
+| Matching Train-Test file pairs | 4,085 |
+| Test entries without exact Train matches | 1,361 |
+
+The difference between 4,084 unique shared contents and 4,085 matching file pairs is explained by one shared hash occurring in two Train files and one Test file.
+
+Therefore, unique content groups and matching file pairs are different measurements and must not be reported interchangeably.
+
+Approximately 75% of the supplied Test entries have exact content matches in Train.
+
+SHA-256 establishes exact binary file-content equality. CRC32 produced consistent comparison counts and provides an additional checksum cross-check.
+
+#### Label conflicts
+
+Two distinct cross-class exact-content groups were identified.
+
+**Group 1 - Raw and augmented Train**
+
+SHA-256:
+`4e69cc3e3073bd2336e75447aab0a14e8476bb6916c14d9d1557ead234708c6e`
+
+The same content occurs in raw and augmented entries labelled as Leaf blight and Septoria leaf spot.
+
+The correct disease label has not been independently established.
+
+**Group 2 - Train and Test**
+
+SHA-256:
+`4de9b764d1e45150519e26a523a2d3158ef532fd267a9403e74b2fa7f5353acd`
+
+The same content occurs in:
+- Train: Leaf blight, `1011tomato_train_leaf blight.JPG`
+- Train: Septoria leaf spot, `1835tomato_train_septoria leaf spot.JPG`
+- Test: Leaf blight, `314tomato_valid_leaf blight.JPG`
+
+No exact raw-image match was identified for this second group. A transformed raw source cannot be ruled out.
+
+Neither hash equality nor folder labels establish the biologically correct disease class.
+
+#### Archive and publication count discrepancy
+
+| Dataset portion | Inspected archive | Publication |
+|---|---:|---:|
+| Raw Tomato images | 5,805 | 5,435 |
+| Augmented Tomato images | 27,168 | 27,178 |
+
+The archive contains 370 more raw images and 10 fewer augmented images than the publication reports.
+
+The reason for these differences remains unresolved.
+
+#### Exact duplicates versus dHash candidates
+
+Exact SHA-256 matches and perceptual-hash candidates are separate evidence categories.
+
+- Exact SHA-256 matches establish identical binary file content.
+- dHash identifies images with similar visual patterns; it does not prove that they are identical photographs.
+- The earlier dHash analysis identified 361 non-exact Test images with at least one candidate at distance <= 8.
+- Six candidate pairs were visually inspected; five appeared to show the same photograph and one appeared different.
+- A separate supplementary dHash implementation identified 550 candidate pairs at distance <= 8, including 238 cross-class candidate pairs. These results remain separate because the implementations differ.
+
+The supplementary candidates are not confirmed duplicate photographs. They must not be added to the exact duplicate count.
+
+#### Final CCMT interpretation
+
+The supplied Test partition is unsuitable for independent model evaluation because substantial exact image content is already present in Train. This allows repeated image content to appear on both sides of the evaluation boundary.
+
+Cross-class label conflicts further weaken the reliability of the supplied labels.
+
+A new content-grouped split could be investigated after label review and lineage assessment. However, biological independence cannot be guaranteed without reliable plant, leaf or specimen identifiers.
+
+**Recommendation:** Conditional candidate for exploratory five-class Tomato classification. Reject the supplied Test partition for independent evaluation.
+
+### 11.2 Rice Sheath Blight - Final Severity and Biological Grouping Assessment
+
+#### Verified severity information
+
+The archive contains 1,609 images organized into six documented severity stages.
+
+The README describes progressive severity using lesion height, lesion extent, symptom colour intensity and spatial spread.
+
+The exact standard numerical severity-scale name and its reference remain unresolved. The standard 0-9 scale must not be assumed.
+
+The Mendeley dataset description states that severity labels were reviewed by a domain expert from the Department of Plant Pathology, College of Agriculture, Padannakkad.
+
+This supports the reported expert-review process, but does not independently verify every image-to-stage assignment.
+
+#### Cross-stage exact duplicates
+
+Two cross-stage exact duplicate groups were visually inspected:
+
+1. Stage-2 `IMG_11@18FEB25-KTK.JPG` and Stage-3 `IMG_167@18FEB25-KTK.JPG`.
+2. Stage-2 `IMG_166@18FEB25-KTK.JPG` and Stage-3 `IMG_10@18FEB25-KTK.JPG`.
+
+Both pairs appeared visually identical.
+
+The folder assignments conflict, but the correct severity stage could not be determined from the available evidence.
+
+No labels were changed.
+
+Five additional exact duplicate groups were found within the same severity stage.
+
+#### Biological sample grouping
+
+The Mendeley dataset description provides useful collection context:
+
+- Collection location: Kottekkad, Kuttur, Thrissur, Kerala, India.
+- Rice variety: Jyotsna.
+- Collection period: Puncha season, January to March.
+- Images collected during multiple observation periods.
+- Camera: iPhone 6s.
+
+These details describe the dataset collection conditions. They do not identify individual plants, leaves, plots or specimens.
+
+The archive does not provide verified biological sample identifiers or a sample-to-image mapping.
+
+Filename-based image-number and date/location patterns are only candidate grouping clues. They cannot establish biological identity.
+
+Consequently, the independent biological experimental unit remains unresolved.
+
+The archive also does not provide a separate Train-Test partition.
+
+#### Severity-estimation implications
+
+The six documented stages provide a basis for exploratory severity classification.
+
+However:
+- Two exact duplicate groups have conflicting stage labels.
+- The exact standard severity-scale reference is unresolved.
+- Individual image-label correctness has not been independently verified for every image.
+- Biological sample identities are unavailable.
+- Independent biological evaluation cannot currently be guaranteed.
+
+Exact duplicates should be kept in the same future partition or duplicate copies excluded. Candidate filename groups should be reviewed before partitioning.
+
+#### Licence evidence
+
+The Mendeley dataset record explicitly lists Creative Commons Attribution 4.0 International (CC BY 4.0). The NLM Dataset Catalog also lists CC BY 4.0 for this dataset.
+
+This is positive dataset-level licence evidence. Reuse must follow the CC BY 4.0 attribution requirements.
+
+**Recommendation:** Conditional candidate for exploratory six-stage Rice Sheath Blight severity classification. It is not yet validated for reliable independent biological evaluation.
+
+### 11.3 NWRD Wheat Rust - Final Mask and Licence Assessment
+
+#### Semantic class meanings
+
+The NWRD research paper and official project documentation describe binary semantic segmentation with two classes:
+
+- Rust: visible wheat stripe rust disease regions.
+- Non-rust: healthy leaves, stems, soil, background and other areas not labelled as rust.
+
+This confirms the intended semantic classes.
+
+However, the inspected archive contains masks with pixel values 0 and 255, and the reviewed documentation does not explicitly establish which numerical value corresponds to rust and which corresponds to non-rust.
+
+Therefore:
+- Binary encoding is verified.
+- Intended class meanings are documented.
+- The exact 0/255 numerical mapping remains unverified.
+
+The numerical mapping must not be assumed from pixel values alone.
+
+#### Image-mask dimension mismatch
+
+99 of 100 RGB-mask pairs have matching dimensions.
+
+One mismatch remains:
+
+| File | RGB dimensions | Mask dimensions |
+|---|---|---|
+| `train/images/101.jpg` | 3612 x 3456 | 3593 x 3435 |
+
+The mask is 19 pixels narrower and 21 pixels shorter than its corresponding RGB image.
+
+This pair requires investigation before segmentation use. Original files were not resized or modified.
+
+#### Duplicate RGB image with different masks
+
+The following Train images are byte-identical:
+
+- `train/images/15.jpg`
+- `train/images/32.jpg`
+
+Both RGB images have dimensions of 6016 x 4000.
+
+Their corresponding masks differ:
+- Mask 15: 25,371 white pixels.
+- Mask 32: 40,832 white pixels.
+
+Visual inspection showed a similar main central-leaf region in both masks. Mask 32 also contains an additional small white region near the lower-right edge.
+
+This is a verified difference between the two mask files for identical RGB content.
+
+Whether the additional region is a valid rust annotation or an annotation error remains unresolved.
+
+The duplicate pair occurs entirely within Train. No exact RGB duplicate was detected across the existing Train-Test partitions.
+
+#### Reuse permission evidence
+
+The reviewed sources provide the following evidence:
+
+| Source | Rights information | Interpretation |
+|---|---|---|
+| NLM Dataset Catalog | Lists CC BY 4.0 for NWRD | Positive dataset-level licence evidence |
+| Zenodo record | Displays `Copyright (C) 2023 The Authors` in the reviewed rights information | Does not clearly display the same explicit licence |
+| GitHub repository | MIT licence | Applies to repository code; not automatically to image and mask assets |
+| Research paper | CC BY 4.0 publication licence | Does not independently establish dataset asset rights |
+
+The NLM Dataset Catalog is positive evidence that the dataset is listed under CC BY 4.0. However, the differing rights information on the primary Zenodo record has not been conclusively reconciled.
+
+**Licence assessment:** CC BY 4.0 is listed by the NLM Dataset Catalog, but the dataset asset licence should be treated as requiring final rights verification before redistribution or modification. Do not treat the GitHub MIT code licence or paper licence as automatic permission for the image and mask files.
+
+No author contact was initiated.
+
+#### Final NWRD interpretation
+
+NWRD provides 100 RGB-mask pairs for wheat stripe rust segmentation.
+
+The dataset has:
+- Consistent binary pixel values across all 100 masks.
+- One RGB-mask dimension mismatch.
+- One exact duplicate RGB pair with different mask annotations.
+- Unresolved numeric mask-value semantics.
+- No detected exact RGB duplicate across Train and Test.
+- Unresolved biological independence.
+- Positive but not fully reconciled dataset licence evidence.
+
+**Recommendation:** Conditional candidate for exploratory wheat rust segmentation. Do not approve it as fully validated or licence-cleared for final project use until the remaining annotation and rights questions are resolved.
+
+### 11.4 Final Evidence Classification
+
+| Dataset | Verified findings | Candidate or interpretation | Unresolved issues |
+|---|---|---|---|
+| CCMT | Exact SHA-256 overlap, label conflicts and archive counts | dHash visual-similarity candidates | Correct labels, transformed lineage and biological identity |
+| Rice | Six documented stages and two visually confirmed cross-stage exact duplicate groups | Filename-based candidate biological groups | Standard severity reference, individual biological identities and conflicting labels |
+| NWRD | Binary pixel values, dimension mismatch and duplicate RGB with different masks | Intended rust/non-rust semantic classes; NLM CC BY 4.0 listing | Numeric pixel mapping, mask correctness and rights discrepancy |
+
+### 11.5 Final Dataset Suitability Decision
+
+The three datasets have different prediction tasks and must not be combined as one dataset.
+
+| Dataset | Exploratory research suitability | Independent evaluation readiness |
+|---|---|---|
+| CCMT Tomato | Conditional | Not suitable with supplied Test partition |
+| Rice Sheath Blight | Conditional | Not established |
+| NWRD Wheat Rust | Conditional | Not established |
+
+The TerraSpectra project is titled Hyperspectral Crop Disease Forecasting. These three investigated datasets contain RGB imagery, not hyperspectral measurements.
+
+Therefore, none of them can independently satisfy a core hyperspectral modelling objective without an explicitly approved role for RGB data and a suitable cross-modal methodology.
+
+They may support separate exploratory RGB research tasks, subject to their respective limitations.
+
+**Final conclusion:** Retain all three as conditional RGB research candidates. None is currently approved as a reliable independent evaluation dataset. Final selection should be made by the team after considering the intended project objective, data modality, annotation reliability, biological grouping and licence requirements.
+
+### 11.6 Public References
+
+1. CCMT supporting evidence and archive-level findings:
+   `docs/CCMT_TRAIN_TEST_HASH_OVERLAP_VERIFICATION.md`
+
+2. Rice Sheath Blight dataset record:
+   https://data.mendeley.com/datasets/489spnkhp5/1
+
+3. Rice Sheath Blight NLM Dataset Catalog:
+   https://datasetcatalog.nlm.nih.gov/dataset?q=0001394886
+
+4. NWRD Zenodo dataset record:
+   https://zenodo.org/records/21672928
+
+5. NWRD official GitHub repository:
+   https://github.com/dll-ncai/NUST-Wheat-Rust-Disease-NWRD
+
+6. NWRD research paper:
+   https://doi.org/10.3390/s23156942
+
+7. NWRD NLM Dataset Catalog:
+   https://datasetcatalog.nlm.nih.gov/dataset?q=0003216471
+
+### 11.7 Investigation Restrictions
+
+The final assessment did not:
+- Modify original images or masks.
+- Perform preprocessing or augmentation.
+- Perform feature extraction or feature engineering.
+- Train or evaluate machine learning models.
+- Claim biological independence without sample-level evidence.
+- Treat dHash candidates as confirmed duplicate photographs.
+- Initiate author contact.
+
+**Final assessment date:** 29 November 2026
+**Prepared by:** Member 3 - RGB Dataset Investigation
