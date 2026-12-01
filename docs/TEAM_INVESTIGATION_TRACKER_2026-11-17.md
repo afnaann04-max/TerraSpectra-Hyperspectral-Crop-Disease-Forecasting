@@ -725,3 +725,74 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - No dataset is approved for unrestricted modelling.
 - No preprocessing, feature engineering, model training, forecasting or multimodal fusion is approved.
 - No commit or push has been made.
+
+## 1 December 2026 — Project Coordination and Completion Plan
+
+### 1. Team investigation submissions
+
+- Fahma reports completion of the final SWIR investigation update on branch `Fahma`, commit `15d6507`.
+- The reported SWIR update includes biological metadata, sample-label mapping, collection counts, missing leaf-coordinate CSV follow-up and calibration/reference investigation.
+- Afnan reports completion of the RGB dataset suitability assessment on branch `Afnan`, commit `6526b99`.
+- The reported RGB assessment covers CCMT, Rice Sheath Blight and NWRD dataset suitability, duplicate-content findings, annotation limitations and reuse concerns.
+- These submissions are team-reported and remain subject to independent review before integration into the central branch.
+- No teammate branch is merged by this update.
+
+### 2. Current scientific position
+
+- VNIR, SWIR and RGB investigations remain separate.
+- Dataset suitability must be decided from documented evidence and biological validity, not dataset size alone.
+- VNIR calibration provenance and biological tracking remain unresolved.
+- SWIR reflectance calibration correspondence and annotation completeness remain unresolved.
+- RGB datasets retain their documented duplication, label, annotation and licensing limitations.
+- The supplied CCMT Test partition must not be presented as an independent evaluation set.
+- Rice severity labels require careful interpretation because cross-stage duplicate-content conflicts were identified.
+- NWRD mask semantics and data reuse permission require further verification.
+- No unrestricted modelling approval is implied.
+
+### 3. Scientific and experimental-design boundaries
+
+- Preserve all original raw datasets.
+- Do not perform unapproved preprocessing, calibration transformations or feature engineering.
+- Do not begin model training before dataset selection and experimental-design approval.
+- Do not claim calibrated reflectance without supporting calibration provenance.
+- Do not treat pixels, leaves or image patches as independent biological samples without justification.
+- Any future validation must respect the true biological experimental unit and avoid data leakage.
+- Forecasting requires genuine temporal evidence and a suitable future-holdout design.
+- Multimodal fusion requires demonstrated biological correspondence across modalities.
+- Application content must distinguish verified findings, team-reported findings, inference and unresolved limitations.
+
+### 4. Remaining application work
+
+- Fahma is responsible for the consolidated scientific comparison and experimental-design recommendations.
+- Fahma will review the scientific accuracy of application descriptions and visualizations.
+- Afnan is responsible for application architecture and implementation.
+- The application should present the project introduction, dataset descriptions, investigation findings, suitability comparisons and scientifically justified visualizations.
+- Prediction features must not be presented as validated capabilities without approval and supporting evidence.
+- Afnan will perform application testing and resolve identified technical issues.
+
+### 5. Deployment and final deliverables
+
+- Prepare the application and its deployment configuration.
+- Deploy the completed application to a suitable hosting platform.
+- Verify that the live URL is accessible and that the application functions correctly.
+- Test navigation, pages, visualizations and other implemented features.
+- Document deployment details and capture application screenshots.
+- Complete the final scientific and technical report.
+- Prepare the final project presentation and handover documentation.
+
+### 6. Team coordination and responsibilities
+
+- Hiba is responsible for central Git coordination, reviewing proposed central documentation updates and approving commits and pushes.
+- Fahma is responsible for SWIR-related scientific work, dataset comparison, experimental-design recommendations and scientific review.
+- Afnan is responsible for RGB-related documentation, application development, testing and deployment.
+- Each member must report completed tasks, changed files, branch name, commit ID, push status, evidence, blockers and remaining work.
+- Integration must follow source-branch inspection and changed-file review.
+- No commit, push, merge or overwrite is authorized automatically by this coordination update.
+
+### 7. Completion deadline
+
+- The final project deadline remains 7 December 2026.
+- The immediate priority is to close dataset selection and experimental-design decisions.
+- Application implementation, testing and deployment must be completed within the remaining project schedule.
+- Final reporting, presentation and live application verification are required before submission.
+- Project completion means a scientifically defensible, documented, functional and deployed application, not merely code committed to GitHub.
