@@ -20,7 +20,7 @@ The current version focuses on research documentation and dataset comparison. It
 | Plotly | Planned interactive visualizations |
 | Pillow | Image handling |
 | Git and GitHub | Version control |
-| Streamlit Community Cloud | Proposed deployment platform |
+| Streamlit Community Cloud | Application hosting and deployment |
 
 ## 3. Application Architecture
 
@@ -112,19 +112,28 @@ Pillow is included for image handling.
 
 At the current stage, the application primarily presents documented findings and dataset summaries. Raw hyperspectral visualization has not yet been implemented.
 
+
 ## 9. Deployment Architecture
 
-Proposed deployment platform: Streamlit Community Cloud.
+**Deployment platform:** Streamlit Community Cloud.
 
-Expected deployment requirements:
+**Deployment status:** Successfully deployed and publicly accessible.
 
-- GitHub repository access
-- Python dependencies in `requirements.txt`
-- Streamlit application entry point (`app.py`)
-- Publicly accessible or appropriately authorized repository
-- No hardcoded credentials or private information
+### Deployment Configuration
 
-Deployment has not yet been completed.
+- Source repository: TerraSpectra-Hyperspectral-Crop-Disease-Forecasting
+- GitHub account: afnaann04-max
+- Deployment branch: Afnan
+- Application entry point: `app.py`
+- Python version: 3.13
+- Dependencies: Defined in `requirements.txt`
+- Theme configuration: `.streamlit/config.toml`
+
+### Live Application
+
+https://terraspectra-hyperspectral-crop-disease-forecasting-gtprjxgurk.streamlit.app/
+
+The deployed application was opened and manually checked. All six application pages were accessible and displayed correctly.
 
 ## 10. Current Implementation Status
 
@@ -139,10 +148,11 @@ Deployment has not yet been completed.
 | Limitations & References | Implemented |
 | Shared navigation | Implemented |
 | Theme configuration | Implemented |
-| Architecture documentation | In progress |
 | Scientific visualizations | Pending review |
-| Automated application testing | Pending |
-| Deployment | Pending |
+| Architecture documentation | Completed |
+| Manual application testing | Passed |
+| Automated application testing | Not implemented |
+| Deployment | Successfully deployed |
 
 ## 11. Research and Technical Limitations
 
@@ -156,4 +166,4 @@ Deployment has not yet been completed.
 
 The initial TerraSpectra application provides a structured interface for presenting dataset investigation findings, experimental metadata, research methodology and scientific limitations.
 
-Further development will focus on verification, appropriate scientific visualization, application testing and deployment preparation.
+Further development will focus on scientific visualization, additional data verification, model development, and future research validation. The initial web application is deployed on Streamlit Community Cloud and publicly accessible.

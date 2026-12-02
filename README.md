@@ -176,7 +176,12 @@ Proposed machine learning approaches and evaluation metrics are documented in `d
 | Application architecture documentation | Created |
 | Model training | Not started |
 | Prediction and forecasting validation | Not completed |
-| Deployment | Planned |
+| Deployment | Successfully deployed on Streamlit Community Cloud |
+## Live Application
+
+**TerraSpectra Web Application:**
+
+https://terraspectra-hyperspectral-crop-disease-forecasting-gtprjxgurk.streamlit.app/
 
 ## 10. Important Limitations
 
@@ -185,7 +190,6 @@ Proposed machine learning approaches and evaluation metrics are documented in `d
 - Some dataset labels and sample-level relationships remain unresolved.
 - Data leakage and duplicate-content issues affect the interpretation of some RGB datasets.
 - No validated disease prediction or forecasting model is currently available.
-- Deployment has not yet been completed.
 
 ## 11. Documentation
 
