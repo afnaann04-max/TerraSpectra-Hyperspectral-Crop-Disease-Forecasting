@@ -67,7 +67,7 @@ comparison = pd.DataFrame({
 
 st.dataframe(
     comparison,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
@@ -122,7 +122,7 @@ hyperspectral = pd.DataFrame({
 
 st.dataframe(
     hyperspectral,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
@@ -151,7 +151,7 @@ status_data = pd.DataFrame({
 
 st.dataframe(
     status_data,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 

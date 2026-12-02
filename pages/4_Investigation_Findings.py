@@ -65,7 +65,7 @@ nwrd_data = pd.DataFrame({
 
 st.dataframe(
     nwrd_data,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
@@ -132,7 +132,7 @@ ccmt_classes = pd.DataFrame({
 
 st.dataframe(
     ccmt_classes,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
