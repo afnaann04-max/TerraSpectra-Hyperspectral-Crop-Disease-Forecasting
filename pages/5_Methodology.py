@@ -94,6 +94,7 @@ st.warning(
 )
 
 
+
 # 3. Proposed models
 st.divider()
 st.header("3. Proposed Machine Learning Models")
@@ -115,8 +116,14 @@ st.markdown("""
 """)
 
 st.info(
-    "These models are proposed in the evaluation plan. "
-    "No model training or performance results are currently claimed."
+    "These models are candidates listed in the proposed evaluation plan. "
+    "They are not approved for implementation yet. No model training or "
+    "performance results are currently claimed."
+)
+
+st.warning(
+    "Final model selection depends on verified labels, independent biological "
+    "sample counts, data quality, dataset-specific suitability and research approval."
 )
 
 
@@ -126,15 +133,25 @@ st.header("4. Model Evaluation Metrics")
 
 metrics = [
     ("Accuracy", "Proportion of correctly classified samples."),
+    ("Balanced Accuracy", "Average recall across all classes. Useful when class distribution is imbalanced."),
     ("Precision", "Proportion of predicted positives that are correct."),
     ("Recall", "Proportion of actual positives correctly identified."),
     ("F1-score", "Harmonic mean of precision and recall."),
-    ("Confusion Matrix", "Summary of actual and predicted class counts.")
+    ("Macro F1-score", "Average F1-score across all classes, giving equal weight to each class."),
+    ("Confusion Matrix", "Summary of actual and predicted class counts."),
+    ("IoU (Intersection over Union)", "Measures overlap between predicted and actual segmentation masks."),
+    ("Dice Score", "Measures similarity between predicted and actual segmentation masks.")
 ]
 
 for metric, description in metrics:
     with st.expander(metric):
         st.write(description)
+
+st.caption(
+    "IoU and Dice Score are relevant to segmentation tasks such as NWRD. "
+    "Classification metrics and segmentation metrics should be selected "
+    "according to the task and verified labels."
+)
 
 
 # 5. Data splitting
@@ -142,31 +159,39 @@ st.divider()
 st.header("5. Data Splitting Strategy")
 
 st.write(
-    "The documented evaluation plan proposes the following split:"
+    "The documented evaluation plan proposes the following split. "
+    "These proportions are illustrative and have not yet been applied "
+    "to the investigated datasets."
 )
 
 col1, col2, col3 = st.columns(3)
 
-col1.metric("Training", "70%")
-col2.metric("Validation", "15%")
-col3.metric("Testing", "15%")
+col1.metric("Proposed Training", "70%")
+col2.metric("Proposed Validation", "15%")
+col3.metric("Proposed Testing", "15%")
+
+st.subheader("Group-aware data splitting")
 
 st.markdown("""
+Data splitting must consider the biological relationship between samples.
+
 **Data leakage prevention:**
 
-- Hyperspectral samples from the same plant or leaf
-  should not be distributed across training and testing
-  where this could cause leakage.
-- RGB duplicate and near-duplicate images must be
-  considered before splitting.
-- Independent test data is necessary for meaningful
-  generalisation evaluation.
+- Hyperspectral samples from the same plant or leaf should not be distributed
+  across training, validation and testing where this could cause leakage.
+- Use verified plant, leaf or specimen identifiers to define groups wherever
+  these identifiers are available.
+- RGB duplicate and near-duplicate images must be investigated and considered
+  before splitting.
+- Related or duplicate observations should remain within the same data partition.
+- Independent test data is necessary for meaningful generalisation evaluation.
 """)
 
 st.warning(
-    "These are proposed split proportions, not completed "
-    "dataset splits. A valid split depends on verified "
-    "sample relationships and dataset suitability."
+    "The 70/15/15 proportions are a proposed strategy, not completed dataset "
+    "splits or an approved split for every dataset. A valid group-aware split "
+    "depends on verified sample relationships, label quality, biological "
+    "independence and dataset suitability."
 )
 
 

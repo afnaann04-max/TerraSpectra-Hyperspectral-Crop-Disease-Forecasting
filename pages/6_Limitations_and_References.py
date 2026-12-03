@@ -23,6 +23,7 @@ st.info(
     "questions and proposed research activities are presented separately."
 )
 
+
 # --------------------------------------------------
 # 1. RGB LIMITATIONS
 # --------------------------------------------------
@@ -31,37 +32,93 @@ st.header("1. RGB Dataset Limitations")
 
 with st.expander("NWRD – Wheat Rust", expanded=True):
     st.markdown("""
-    - One image-mask dimension mismatch remains unresolved.
-    - Two identical RGB images were found with different masks.
+    **Verified archive findings:**
+
+    - 100 RGB images and 100 PNG masks were inspected.
+    - All 100 image-mask filename-stem pairs matched.
+    - Train contains 90 pairs and Test contains 10 pairs.
+    - One dimension mismatch remains unresolved:
+      `train/images/101.jpg` (3612 × 3456) and
+      `train/masks/101.png` (3593 × 3435).
+    - One exact duplicate RGB pair was found in Train:
+      `15.jpg` and `32.jpg`, with different masks.
+
+    **Unresolved limitations:**
+
     - The disease interpretation of mask pixel values 0 and 255
       has not been confirmed.
-    - Dataset licence information has a discrepancy that
-      requires clarification.
-    - Biological sample independence has not been established.
+    - The validity of the differing masks for the duplicate images
+      remains unresolved.
+    - No exact RGB image duplicates were identified across Train
+      and Test, but biological independence has not been established.
+    - Plant or specimen identifiers have not been verified.
+    - Licence evidence conflicts: the NLM catalogue lists CC BY 4.0,
+      while the Zenodo record does not clearly establish the same
+      licence for the archive.
     """)
 
 with st.expander("CCMT – Tomato"):
     st.markdown("""
-    - Exact image content overlaps between Train and Test.
-    - Two cross-class exact-content label conflict groups were found.
-    - The supplied Test set is unsuitable for independent evaluation
-      without resolving the overlap.
-    - Biological plant IDs have not been verified.
-    - Archive counts differ from the publication's reported counts.
-    - Near-duplicate candidates require separate verification.
+    **Verified archive findings:**
+
+    - Inspected raw archive: 5,805 entries.
+    - Augmented Train: 21,723 entries.
+    - Augmented Test: 5,445 entries.
+    - 4,084 unique exact image contents were shared across Train
+      and Test.
+    - 4,084 Test entries had an exact Train match; 1,361 did not.
+    - There were 4,085 matching Train-Test file pairs because
+      one shared hash had multiple Train files.
+    - Two exact-content cross-class label-conflict groups were found.
+    - 4,771 raw entries had exact augmented matches; 1,034 did not.
+
+    **Unresolved limitations:**
+
+    - The supplied Test partition is unsuitable for independent
+      evaluation because of extensive exact Train-Test overlap.
+    - Correct labels for the two cross-class conflict groups
+      remain unresolved.
+    - Perceptual-hash near-duplicate candidates require separate
+      verification.
+    - Reliable plant, leaf or specimen identifiers have not
+      been established.
+    - Archive counts differ from publication counts:
+      5,805 versus 5,435 raw entries, and 27,168 versus
+      27,178 augmented images.
     """)
 
 with st.expander("Rice Sheath Blight"):
     st.markdown("""
-    - Two duplicate groups were found across Stage2 and Stage3.
-    - Five same-stage duplicate groups were identified.
-    - The correct severity stage for cross-stage duplicates
-      remains unresolved.
-    - The six severity class names and boundaries need verification.
-    - Image-to-label mapping has not been independently verified.
+    **Verified investigation findings:**
+
+    - 1,609 JPG images and six reported severity stages.
+    - Seven exact duplicate groups were identified:
+      five same-stage and two cross-stage groups.
+    - The two cross-stage duplicate pairs were visually confirmed
+      as identical images.
+
+    **Unresolved limitations:**
+
+    - Correct Stage-2 versus Stage-3 labels for the two cross-stage
+      duplicate pairs remain unresolved.
+    - The exact numerical severity standard and reproducibility
+      of stage boundaries have not been established.
+    - Image-to-label mapping has not been independently verified
+      for every image.
+    - The README reports dimensions of 3024 × 4032, while inspected
+      images include 1,528 images at 4032 × 3024 and 81 at
+      3024 × 3024.
+    - Filename patterns do not establish confirmed plant or
+      specimen identities.
     - Biological sample independence remains unresolved.
+    - Reported licence: CC BY 4.0 (Mendeley Data).
     """)
 
+st.info(
+    "All three RGB datasets remain conditional exploratory candidates. "
+    "Their unresolved label, duplicate, biological-independence and "
+    "licensing issues must be considered before independent evaluation."
+)
 
 # --------------------------------------------------
 # 2. HYPERSPECTRAL LIMITATIONS
@@ -70,33 +127,76 @@ with st.expander("Rice Sheath Blight"):
 st.divider()
 st.header("2. Hyperspectral Dataset Limitations")
 
-st.subheader("VNIR")
+# VNIR
+st.subheader("VNIR — Wheat Septoria")
 
 st.markdown("""
-- The VNIR metadata file has been identified.
-- Exact metadata columns and missing-value counts require verification.
-- Raw hyperspectral measurements have not been verified in the
-  inspected repository.
-- Spectral bands and image dimensions require inspection.
-- Metadata-to-file mapping remains pending.
-""")
+**Verified investigation findings:**
 
-st.subheader("SWIR")
+- 216 spectral bands were identified.
+- The feature-extraction report describes 1,024 samples.
+- 272,912 annotated pixel observations were reported.
+- Ten leaf annotation files were examined.
+- The pixel-level table contains 272,912 rows and 220 columns:
+  216 spectral-band columns and four metadata columns.
+- Band correlations and Savitzky–Golay smoothing were explored.
+  Smoothing was evaluated but not applied to the primary dataset.
 
-st.markdown("""
-- The SWIR metadata file has been identified.
-- Exact metadata columns and missing-value counts require verification.
-- Raw hyperspectral measurements have not been verified in the
-  inspected repository.
-- Spectral bands and image dimensions require inspection.
-- Metadata-to-file mapping remains pending.
+**Unresolved limitations:**
+
+- The biological experimental unit and grouping hierarchy remain unresolved.
+- Label mapping and the relationship between labels and observation dates
+  require further verification.
+- Independent biological group counts and class balance are not established.
+- Exact annotation-mask alignment and biological correspondence with SWIR/RGB
+  remain unresolved.
+- Calibration provenance has not been established; current values are
+  described as raw intensity.
 """)
 
 st.warning(
-    "Metadata CSV files describe experimental information; "
-    "they are not the actual hyperspectral measurements."
+    "The 272,912 observations represent pixels, not independent biological "
+    "samples. Do not describe VNIR values as calibrated reflectance or make "
+    "standard reflectance-based NDVI/NDRE claims without supporting evidence."
 )
 
+# SWIR
+st.subheader("SWIR — Wheat Septoria")
+
+st.markdown("""
+**Verified investigation findings:**
+
+- 256 spectral bands were identified.
+- Data_description.csv contains 279 leaf metadata records.
+- The metadata describes 48 pots and 96 pot-side groups.
+- Treatment counts: 139 infected and 140 non-infected.
+- Confidence levels: 246 records at confidence 1 and 33 at confidence 2.
+- 259 coordinate CSV files were located.
+- 20 expected coordinate CSV identifiers were not located.
+- 96 pot-side scan IDs were matched to metadata groups.
+- A folder-placement anomaly was identified for scan `18_D`.
+
+**Unresolved limitations:**
+
+- Reference-file availability and calibration provenance require verification.
+- Completeness of the 20 missing coordinate CSV identifiers is unresolved.
+- Metadata-to-scan and metadata-to-coordinate correspondence requires further
+  verification.
+- Biological grouping and annotation alignment remain unresolved.
+""")
+
+st.warning(
+    "The inspected archived .hyspex files were described as dark-current-corrected "
+    "intensity. Although the publication describes reflectance calculation using "
+    "dark and Spectralon SRS99 white references, matching reference files and "
+    "calibration operations have not been verified as linked to these scans."
+)
+
+st.info(
+    "Current permitted scope: descriptive exploratory analysis of archived "
+    "dark-current-corrected intensity values. Do not treat them as verified "
+    "reflectance or begin model training without the required evidence and approval."
+)
 
 # --------------------------------------------------
 # 3. MODEL DEVELOPMENT LIMITATIONS
@@ -148,6 +248,7 @@ for item in considerations:
     st.markdown(f"- {item}")
 
 
+
 # --------------------------------------------------
 # 5. PROJECT DOCUMENTATION
 # --------------------------------------------------
@@ -156,8 +257,14 @@ st.divider()
 st.header("5. Internal Project References")
 
 st.write(
-    "The following documents are maintained in the TerraSpectra "
-    "GitHub repository."
+    "The following investigation and research documents are maintained "
+    "in the TerraSpectra GitHub repository. Click a document to view it."
+)
+
+github_docs_url = (
+    "https://github.com/afnaann04-max/"
+    "TerraSpectra-Hyperspectral-Crop-Disease-Forecasting/"
+    "blob/Afnan/docs/"
 )
 
 internal_references = [
@@ -174,8 +281,8 @@ internal_references = [
 ]
 
 for reference in internal_references:
-    st.markdown(f"- `{reference}`")
-
+    link = f"{github_docs_url}{reference}"
+    st.markdown(f"- [`{reference}`]({link})")
 
 # --------------------------------------------------
 # 6. DATASET SOURCE

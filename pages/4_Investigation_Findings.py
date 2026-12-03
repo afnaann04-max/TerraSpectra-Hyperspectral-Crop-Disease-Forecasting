@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 
@@ -9,292 +8,355 @@ st.set_page_config(
 )
 
 from components.sidebar import render_sidebar
-
 render_sidebar()
 
 st.title("Investigation Findings")
 st.write(
-    "Evidence-based findings from RGB dataset verification "
-    "and hyperspectral metadata investigation."
+    "Consolidated evidence from the RGB archive investigations and the "
+    "Wheat Septoria VNIR/SWIR metadata investigations."
 )
 
 st.info(
-    "Findings on this page describe dataset investigation, "
-    "not trained model performance or disease predictions."
+    "This page reports dataset structure, metadata, annotation and quality findings. "
+    "It does not present trained model performance, disease predictions or validated "
+    "forecasting results."
 )
 
-# --------------------------------------------------
-# 1. NWRD WHEAT RUST
-# --------------------------------------------------
-
-st.header("1. NWRD – Wheat Rust")
-
-st.write(
-    "Investigation of RGB images, corresponding masks, "
-    "archive structure and image-mask consistency."
-)
-
-col1, col2, col3 = st.columns(3)
-
-col1.metric("Image-mask pairs", "100")
-col2.metric("Training pairs", "90")
-col3.metric("Testing pairs", "10")
-
-st.subheader("Archive inspection")
-
-nwrd_data = pd.DataFrame({
-    "Check": [
-        "Total archive files",
-        "JPG images",
-        "PNG masks",
-        "Matching filenames",
-        "Matching dimensions",
-        "Dimension mismatches",
-        "Corrupt files"
-    ],
-    "Result": [
-        "200",
-        "100",
-        "100",
-        "100",
-        "99",
-        "1",
-        "None"
+st.subheader("Evidence status")
+evidence = pd.DataFrame({
+    "Term": ["Verified", "Reported", "Inferred", "Unresolved"],
+    "Meaning": [
+        "Directly checked in the inspected report, metadata, archive inventory or code inventory.",
+        "Stated in a project report or publication, but not independently re-established in the consolidated review.",
+        "A cautious interpretation of verified or reported facts.",
+        "Evidence is insufficient; do not present the point as established fact."
     ]
 })
+st.dataframe(evidence, width="stretch", hide_index=True)
 
-st.dataframe(
-    nwrd_data,
-    width="stretch",
-    hide_index=True
+# 1. NWRD
+st.divider()
+st.header("1. NWRD — Wheat Rust")
+st.write(
+    "RGB image-segmentation candidate. Findings below describe archive and "
+    "image-mask checks; they do not establish segmentation performance."
 )
 
-st.subheader("Important findings")
+c1, c2, c3 = st.columns(3)
+c1.metric("RGB images", "100")
+c2.metric("PNG masks", "100")
+c3.metric("Filename-stem pairs", "100")
 
+st.subheader("Train/Test distribution")
+
+nwrd_split = pd.DataFrame({
+    "Dataset split": ["Train", "Test", "Total"],
+    "Image-mask pairs": [90, 10, 100]
+})
+
+st.dataframe(nwrd_split, width="stretch", hide_index=True)
+
+nwrd_inventory = pd.DataFrame({
+    "Inspection": [
+        "Total archive files", "Train image-mask pairs", "Test image-mask pairs",
+        "JPG images", "PNG masks", "Matching image/mask dimensions",
+        "Dimension mismatches", "Corrupt archive files"
+    ],
+    "Finding": [
+        "200", "90", "10", "100", "100", "99", "1", "None identified"
+    ]
+})
+st.dataframe(nwrd_inventory, width="stretch", hide_index=True)
+
+st.subheader("Image-mask and annotation findings")
 st.warning(
     "One image-mask dimension mismatch was identified: "
-    "train/images/101.jpg and train/masks/101.png."
+    "`train/images/101.jpg` is 3612 × 3456, while "
+    "`train/masks/101.png` is 3593 × 3435."
 )
-
 st.markdown("""
-- RGB image dimensions: 3612 × 3456.
-- Corresponding mask dimensions: 3593 × 3435.
-- Two identical RGB images, 15.jpg and 32.jpg,
-  were found with different masks.
-- No exact RGB image overlap was identified
-  between the Train and Test splits.
-- Mask pixel values were observed as 0 and 255,
-  but their disease-class interpretation remains unresolved.
+- All 100 RGB images have filename-stem mask counterparts.
+- Masks are grayscale and contain pixel values 0 and 255.
+- The exact semantic class mapping for 0 and 255 remains unresolved.
+- One exact duplicate RGB pair was found in the training partition: `15.jpg` and `32.jpg`.
+  Their masks differ, and annotation validity remains unresolved.
+- No exact RGB image duplicate was identified across Train and Test. This does not
+  establish biological independence.
+- Plant or specimen identifiers have not been verified.
 """)
 
-st.subheader("Licence verification")
-
+st.subheader("Licence and suitability")
 st.warning(
-    "The NLM catalogue lists CC BY 4.0, while the Zenodo "
-    "record displays a copyright notice. The licence "
-    "discrepancy remains unresolved. The GitHub MIT licence "
-    "applies to code, not automatically to the dataset."
+    "Licence evidence conflicts: the NLM catalogue lists CC BY 4.0, while the "
+    "Zenodo record does not clearly establish the same licence for the archive. "
+    "The GitHub code licence must not be assumed to cover dataset assets."
+)
+st.caption(
+    "Current suitability: conditional exploratory RGB segmentation candidate. "
+    "Resolve mask semantics, dimension mismatch, duplicate-mask disagreement, "
+    "biological independence and redistribution rights before training."
 )
 
-
-# --------------------------------------------------
-# 2. CCMT TOMATO
-# --------------------------------------------------
-
+# 2. CCMT
 st.divider()
-st.header("2. CCMT – Tomato")
-
+st.header("2. CCMT — Tomato")
 st.write(
-    "Investigation of raw-to-augmented image lineage, "
-    "duplicate content and Train-Test overlap."
+    "Five-class RGB classification candidate. The inspected archive counts and "
+    "publication counts differ; this discrepancy remains unresolved."
 )
 
-col1, col2, col3 = st.columns(3)
-
-col1.metric("Raw images", "5,805")
-col2.metric("Train images", "21,723")
-col3.metric("Test images", "5,445")
-
-st.subheader("Dataset class inventory")
+c1, c2, c3 = st.columns(3)
+c1.metric("Raw Tomato entries", "5,805")
+c2.metric("Train augmented entries", "21,723")
+c3.metric("Test augmented entries", "5,445")
 
 ccmt_classes = pd.DataFrame({
-    "Class": [
-        "Healthy",
-        "Leaf blight",
-        "Leaf curl",
-        "Septoria leaf spot",
-        "Verticillium wilt"
+    "Reported class": [
+        "Healthy", "Leaf blight", "Leaf curl",
+        "Septoria leaf spot", "Verticillium wilt"
     ],
-    "Raw images": [
-        470, 1301, 518, 2743, 773
-    ]
+    "Raw entries in inspected inventory": [470, 1301, 518, 2743, 773]
 })
+st.dataframe(ccmt_classes, width="stretch", hide_index=True)
 
-st.dataframe(
-    ccmt_classes,
-    width="stretch",
-    hide_index=True
-)
-
-st.subheader("Duplicate and overlap findings")
-
-col1, col2 = st.columns(2)
-
-with col1:
-    st.metric("Unique exact contents shared", "4,084")
-
-with col2:
-    st.metric("Matching Train-Test pairs", "4,085")
+st.subheader("Exact-content overlap")
+c1, c2, c3 = st.columns(3)
+c1.metric("Unique contents shared across Train/Test", "4,084")
+c2.metric("Test entries with exact Train match", "4,084")
+c3.metric("Test entries without exact Train match", "1,361")
 
 st.warning(
-    "Approximately 75% of Test entries overlap with "
-    "Train entries through exact image content."
+    "The supplied Test partition is unsuitable for independent evaluation "
+    "because of extensive exact Train-Test image-content overlap."
 )
 
 st.markdown("""
-**Additional findings:**
+**Additional archive findings:**
 
-- 4,084 Test entries have an exact Train match.
-- 1,361 Test entries have no exact match.
-- Two cross-class exact-content label conflict groups
-  were identified.
-- The supplied Test set is unsuitable for independent
-  evaluation without resolving the overlap.
-- No biological plant IDs have been verified.
-- Perceptual-hash candidates require separate visual
-  verification; they are not automatically confirmed duplicates.
+- There were 4,085 matching Train-Test file pairs because one shared hash
+  had multiple Train files.
+- Two exact-content cross-class label-conflict groups were identified;
+  their correct labels remain unresolved.
+- 4,771 raw entries had exact augmented matches; 1,034 did not.
+- Perceptual-hash results produced candidate near-duplicate groups. These
+  are not equivalent to confirmed exact duplicates.
+- Reliable plant, leaf or specimen identifiers have not been established.
 """)
 
 st.warning(
-    "The archive inventory differs from the publication's "
-    "reported counts: 5,805 raw and 27,168 augmented images "
-    "were inventoried, compared with 5,435 raw and 27,178 "
-    "augmented images reported in the publication."
+    "The inspected archive reports 5,805 raw and 27,168 augmented Tomato entries. "
+    "The publication reports 5,435 raw and 27,178 augmented images. "
+    "The count discrepancy requires reconciliation."
+)
+st.caption(
+    "Current suitability: conditional exploratory five-class Tomato candidate. "
+    "A new content-grouped split may be investigated only after label conflicts "
+    "and lineage issues are reviewed. Biological independence remains unresolved."
 )
 
-
-# --------------------------------------------------
-# 3. RICE SHEATH BLIGHT
-# --------------------------------------------------
-
+# 3. Rice
 st.divider()
 st.header("3. Rice Sheath Blight")
-
 st.write(
-    "Investigation of image inventory, duplicate groups "
-    "and disease severity label interpretation."
+    "Six-stage RGB severity-classification candidate. Dataset documentation "
+    "reports expert-reviewed severity labels, but individual image-stage "
+    "assignments and biological independence are not fully validated."
 )
 
-st.metric("Reported original images", "1,609")
+c1, c2 = st.columns(2)
+c1.metric("JPG images", "1,609")
+c2.metric("Reported severity stages", "6")
+
+st.subheader("Duplicate group verification")
+
+rice_duplicates = pd.DataFrame({
+    "Duplicate finding": [
+        "Total exact duplicate groups",
+        "Same-stage duplicate groups",
+        "Cross-stage duplicate groups"
+    ],
+    "Count": [7, 5, 2]
+})
+
+st.dataframe(rice_duplicates, width="stretch", hide_index=True)
 
 st.markdown("""
-**Dataset information:**
+**Dataset information**
 
-- Six reported disease severity folders.
 - Source: Mendeley Data.
-- Dataset: Colour-Mix Augmentation Dataset for
-  Rice Sheath Blight Severity Estimation.
-- DOI: 10.17632/489spnkhp5.1
+- Dataset: Colour-Mix Augmentation Dataset for Rice Sheath Blight Severity Estimation.
+- DOI: `10.17632/489spnkhp5.1`.
 - Reported licence: CC BY 4.0.
 """)
 
-st.subheader("Verification findings")
+st.subheader("Duplicate and label findings")
+rice_findings = pd.DataFrame({
+    "Check": [
+        "Exact duplicate groups",
+        "Same-stage duplicate groups",
+        "Cross-stage duplicate groups",
+        "Visually confirmed cross-stage duplicate pairs",
+        "Image dimension groups"
+    ],
+    "Finding": [
+        "7", "5", "2", "2", "1,528 images at 4032 × 3024; 81 at 3024 × 3024"
+    ]
+})
+st.dataframe(rice_findings, width="stretch", hide_index=True)
 
 st.markdown("""
-- Two exact duplicate groups were identified across
-  Stage2 and Stage3 folders.
-- Five same-stage duplicate groups were identified.
-- The two cross-stage groups appeared visually identical,
-  but their correct severity stage remains unresolved.
-- The six class names, severity boundaries and scoring
-  scale require further verification.
-- Image-to-label mapping has not been independently verified.
-- Biological sample independence remains unresolved.
+- The two cross-stage duplicate pairs were visually confirmed as identical images,
+  but their correct Stage-2 versus Stage-3 labels remain unresolved.
+- Filename patterns provide candidate observation groups but do not establish
+  confirmed plant or specimen identities.
+- The README reports dimensions of 3024 × 4032; the inspected image dimensions
+  differ as listed above.
+- The exact numerical severity standard and reproducibility of all stage
+  boundaries remain unresolved.
+- Image-to-label mapping has not been independently verified for every image.
 """)
 
 st.warning(
-    "Do not assume that a standard 0–9 disease severity "
-    "scale applies to this dataset."
+    "Do not assume that a standard 0–9 disease severity scale applies to this dataset."
+)
+st.caption(
+    "Current suitability: conditional exploratory six-stage severity candidate. "
+    "Review duplicate groups, conflicting labels and biological grouping before "
+    "any independent evaluation."
 )
 
-
-# --------------------------------------------------
-# 4. HYPERSPECTRAL METADATA
-# --------------------------------------------------
-
+# 4. VNIR
 st.divider()
-st.header("4. Hyperspectral Metadata Investigation")
-
+st.header("4. VNIR — Wheat Septoria Hyperspectral Dataset")
 st.write(
-    "Initial metadata investigation of the Wheat Septoria "
-    "Hyperspectral Dataset."
+    "The available feature-extraction report supports descriptive investigation. "
+    "It does not establish validated disease prediction."
 )
 
-col1, col2 = st.columns(2)
-
-with col1:
-    st.subheader("VNIR")
-    st.markdown("""
-    - Metadata file: `VNIR_data.csv`
-    - Visible and Near-Infrared modality.
-    - Processed feature validation script available.
-    - Raw measurements and spectral bands
-      require verification.
-    """)
-
-with col2:
-    st.subheader("SWIR")
-    st.markdown("""
-    - Metadata file: `SWIR_data.csv`
-    - Short-Wave Infrared modality.
-    - Experimental metadata documented.
-    - Raw measurements and spectral bands
-      require verification.
-    """)
-
-st.subheader("Shared experimental context")
+c1, c2 = st.columns(2)
+c1.metric("Spectral bands", "216")
+c2.metric("Reported annotated pixel samples", "272,912")
 
 st.markdown("""
-- Crop: Durum wheat.
-- Disease: Septoria tritici blotch.
-- Genotypes: EPO_67 and EPO_68.
-- Treatments: Inoculated and non-inoculated.
-- Observation period: Approximately -1 to 20 days
-  post-inoculation.
+**Evidence available**
+
+- The feature-extraction report describes 1,024 samples and 272,912 annotated
+  pixel samples.
+- Ten leaf annotation files were examined.
+- The pixel-level table is reported as 272,912 rows and 220 columns:
+  216 spectral-band columns plus four metadata columns.
+- Band correlations and smoothing were explored.
+- Savitzky–Golay smoothing was evaluated but was not applied to the primary dataset.
 """)
 
 st.warning(
-    "Metadata files are not the actual hyperspectral "
-    "measurements. Raw VNIR and SWIR file inspection and "
-    "metadata mapping remain pending."
+    "The 272,912 figure is a pixel-observation count, not the number of independent "
+    "biological samples. Pixel observations are nested within leaves and possibly "
+    "plants or acquisitions."
 )
 
+st.markdown("""
+**Unresolved issues**
 
-# --------------------------------------------------
-# 5. OVERALL LIMITATIONS
-# --------------------------------------------------
+- Biological experimental unit and grouping hierarchy.
+- Label mapping and relationship between labels and observation dates.
+- Independent group counts and class balance.
+- Calibration provenance: current values are described as raw intensity.
+- Exact annotation-mask alignment and biological correspondence with SWIR/RGB.
+- Standard reflectance-based NDVI/NDRE claims are not justified by current evidence.
+""")
 
+st.caption(
+    "Current suitability: conditional descriptive raw-intensity analysis only. "
+    "Do not call VNIR values calibrated reflectance without supporting provenance."
+)
+
+# 5. SWIR
 st.divider()
-st.header("5. Overall Research Limitations")
+st.header("5. SWIR — Wheat Septoria Hyperspectral Dataset")
+st.write(
+    "Initial access, metadata and archive-structure investigation is available. "
+    "Reflectance interpretation and model training are not approved."
+)
+
+c1, c2, c3 = st.columns(3)
+c1.metric("Spectral bands", "256")
+c2.metric("Leaf metadata records", "279")
+c3.metric("Coordinate CSVs located", "259")
+
+c1, c2 = st.columns(2)
+c1.metric("Expected coordinate CSV IDs not located", "20")
+c2.metric("Pot-side scan IDs matched to metadata groups", "96")
+
+st.markdown("""
+**Metadata evidence**
+
+- Official dataset DOI: `10.57745/WVP0FJ`.
+- `Data_description.csv`: 279 leaf metadata records, 48 pots and 96 pot-side groups.
+- Genotypes: EPO_67 and EPO_68.
+- Treatments: Infected and Non-infected.
+- Treatment counts reported: 139 infected and 140 non-infected.
+- Confidence levels: 246 records at confidence 1 and 33 at confidence 2.
+- `SWIR_data.csv` contains aggregate collection counts by pot, date and side.
+- A folder-placement anomaly was identified for scan `18_D`.
+- The 20 missing coordinate CSVs are missing annotations in the inspected archive;
+  they are not proof that the corresponding scans are missing.
+""")
+
+st.subheader("Reflectance and intensity caution")
+st.warning(
+    "The inspected archived `.hyspex` files were described as dark-current-corrected "
+    "intensity. The publication describes reflectance calculation using dark and "
+    "Spectralon SRS99 white references, but matching reference files and calibration "
+    "operations have not been verified as available and linked to these scans."
+)
+
+st.markdown("""
+**Permitted wording:** descriptive exploratory analysis of archived
+dark-current-corrected intensity values, without treating them as verified reflectance.
+
+**Unresolved issues**
+
+- Reference-file and calibration provenance.
+- Completeness of the 20 missing coordinate CSV identifiers.
+- Metadata-to-scan and metadata-to-coordinate correspondence.
+- Biological grouping and annotation alignment.
+""")
+
+st.caption(
+    "Current suitability: conditional metadata/annotation review and descriptive "
+    "intensity EDA. Do not reconstruct reflectance or begin model training until "
+    "the relevant evidence and approvals are in place."
+)
+
+# Overall
+st.divider()
+st.header("6. Consolidated research limitations")
 
 limitations = [
-    "RGB datasets are not hyperspectral measurements.",
-    "Some RGB datasets contain duplicate or conflicting labels.",
-    "Biological sample independence is not established for all datasets.",
-    "Raw VNIR and SWIR measurements have not been verified.",
-    "Metadata-to-image mapping remains pending.",
-    "Model training and performance evaluation are pending.",
-    "Disease forecasting claims require temporal validation."
+    "The Wheat Septoria hyperspectral dataset is the primary project candidate, but its experimental suitability is not fully validated.",
+    "VNIR and SWIR must be investigated independently; sample-level correspondence is not established.",
+    "The three RGB datasets are separate conditional candidates and are not interchangeable with the Wheat Septoria hyperspectral data.",
+    "Counts must state their unit: images, leaves, scans, pixel observations, coordinate files or biological units.",
+    "Classification requires a defensible independent biological unit, valid labels, adequate group counts and an approved group-aware split.",
+    "Forecasting requires longitudinal identity, a defined future target and a time-aware evaluation design.",
+    "Multimodal fusion requires verified paired biological units, compatible labels and acquisition timing, and modality-specific provenance.",
+    "No validated disease prediction, forecasting or model-performance results are available."
 ]
 
 for item in limitations:
     st.markdown(f"- {item}")
 
 st.error(
-    "No validated disease prediction or forecasting "
-    "performance results are currently available."
+    "No validated disease prediction or forecasting performance results are "
+    "reported by these investigations. Do not present exploratory findings as "
+    "validated biomarkers or model results."
 )
 
-st.caption(
-    "TerraSpectra | Investigation Findings | 2026"
+st.info(
+    "Source basis: TerraSpectra Consolidated Dataset Suitability Comparison "
+    "and Final Experimental Design, prepared 2–3 December 2026, together with "
+    "the documented dataset-specific archive investigations."
 )
+
+st.caption("TerraSpectra | Investigation Findings | Research status: 3 December 2026")
