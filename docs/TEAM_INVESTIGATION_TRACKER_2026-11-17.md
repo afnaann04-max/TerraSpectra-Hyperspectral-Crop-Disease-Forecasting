@@ -791,8 +791,88 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 
 ### 7. Completion deadline
 
-- The final project deadline remains 7 December 2026.
+- The final project completion deadline is 10 December 2026.
 - The immediate priority is to close dataset selection and experimental-design decisions.
 - Application implementation, testing and deployment must be completed within the remaining project schedule.
 - Final reporting, presentation and live application verification are required before submission.
 - Project completion means a scientifically defensible, documented, functional and deployed application, not merely code committed to GitHub.
+
+## 12. Progress update - 3 December 2026
+
+### 12.1 Fahma's documentation submissions
+- Fahma reports that the consolidated dataset suitability comparison was pushed to branch `Fahma` in commit `2d506ca`.
+- Fahma reports that the final experimental design was pushed separately in commit `46bdbfa`.
+- Fahma also submitted an independent RGB investigation.
+- The independent RGB investigation is preliminary and based on source review.
+- Local RGB dataset verification remains pending in Fahma's submitted investigation.
+- No commit ID was supplied for the separate preliminary RGB investigation.
+- The two reported documentation commits are recorded as team-reported push details, not independently verified in this update.
+
+### 12.2 Review of the consolidated comparison
+- The comparison provides a staged recommendation for dataset suitability and experimental planning.
+- Its RGB section states that a dedicated RGB suitability report or supporting evidence was not located.
+- This statement needs correction because Afnan's existing `docs/RGB_DATASET_SUITABILITY_ASSESSMENT.md` is already part of the project records.
+- Fahma's preliminary source-review document and Afnan's suitability assessment must be treated as separate submissions.
+- The preliminary source review does not replace the existing RGB assessment.
+- RGB suitability should be reconciled against Afnan's documented findings before the consolidated comparison is treated as final.
+- No new RGB investigation was carried out as part of this review.
+
+### 12.3 Review of the experimental design
+- The experimental design is a recommended plan, not evidence that experiments have been completed.
+- Its RGB section should be updated to acknowledge Afnan's existing suitability report.
+- The design contains outdated VNIR and SWIR report paths.
+- Fahma should correct those references in her own branch.
+- Visible text-encoding errors were identified in the submitted document.
+- The encoding issues should be corrected and checked before the document is considered final.
+- The experimental design should continue to distinguish proposed work from completed work.
+- Hiba will not directly overwrite or edit Fahma's report.
+
+### 12.4 Scientific scope and safeguards
+- VNIR and SWIR evidence must continue to be assessed independently.
+- RGB findings must be reconciled with Afnan's existing suitability assessment.
+- Dataset selection remains subject to evidence review and explicit team approval.
+- Classification remains conditional on suitable labels, biological grouping and valid evaluation.
+- The supplied CCMT Test partition must not be presented as an independent evaluation set.
+- Forecasting is not approved without verified longitudinal identity, time mapping and future-holdout evaluation.
+- Early-detection claims are not approved without suitable temporal evidence.
+- Multimodal fusion is not approved without demonstrated biological correspondence between modalities.
+- Pixels, leaves and image patches must not automatically be treated as independent biological samples.
+- Calibration and reflectance claims must remain within the limits of documented evidence.
+- Proposed experimental steps must not be described as completed experiments.
+- No new preprocessing, feature extraction or model-training approval is created by these documentation submissions.
+
+### 12.5 Application review and team responsibilities
+- Fahma's scientific-content review of the application with Afnan remains outstanding according to her submitted status message.
+- Afnan remains responsible for RGB investigation and application development.
+- Fahma remains responsible for SWIR scientific work and her assigned scientific reviews.
+- The application must present only scientifically supported capabilities.
+- Any prediction or forecasting feature must remain outside the approved scope unless its evidence requirements are satisfied.
+- Application testing and deployment evidence must be supplied before completion is claimed.
+- A working public application URL must be verified as part of the final handover.
+
+### 12.6 Hiba's coordination and Git responsibilities
+- Hiba's role remains limited to coordination, receiving submissions and central Git review.
+- Hiba is not assigned further dataset investigation or scientific report writing.
+- Hiba will review the proposed central documentation changes before staging.
+- Only intended central files may be staged for a Hiba-branch commit.
+- Teammate reports must remain under their authors' control unless an agreed correction is made by the responsible author.
+- No teammate branch is merged by this update.
+- No commit or push is authorized merely by recording these submissions.
+
+### 12.7 Remaining completion work
+- Fahma should reconcile the RGB statements in her comparison and experimental design with Afnan's existing report.
+- Fahma should correct outdated report references and text encoding in her own branch.
+- Fahma and Afnan should complete the pending application scientific-content review.
+- The team must confirm the final dataset selection and experimental scope.
+- Afnan must provide application implementation and testing evidence.
+- Deployment must be completed and the public URL checked.
+- Final reporting and presentation must reflect verified results and documented limitations.
+- The project handover must include the final documentation, source code and deployment details.
+- The final project completion deadline is 10 December 2026.
+
+### 12.8 Status of this update
+- This entry records a review of documents already submitted and existing project records.
+- No additional dataset investigation or experiment was performed.
+- Unresolved issues remain open until the responsible team member supplies corrected documentation or supporting evidence.
+- The reported Fahma commit IDs are retained as supplied by Fahma.
+- This entry does not constitute final dataset approval, experimental approval or confirmation of project completion.
