@@ -1,12 +1,14 @@
 ﻿# TerraSpectra â€” Final Experimental Design
 
-**Prepared:** 2 December 2026
+**Prepared:** 3 December 2026
 **Status:** Recommended staged design; not evidence that experiments have been completed.
 **Related document:** `docs/CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md`
 
 ## 1. Purpose and scope
 
-This document defines a conservative experimental plan for TerraSpectra based on the available VNIR and SWIR investigations and the currently unresolved RGB evidence.
+This document defines a conservative experimental plan based on the available VNIR and SWIR investigations and three separately investigated RGB candidate datasets. RGB evidence includes Fahma's source-level investigation and Afnan's subsequent archive-level verification. Archive-level findings are attributed to Afnan and are not presented as Fahma's independent archive inspection.
+
+The RGB candidates represent different crops and research tasks. They are not assumed to correspond to the Wheat Septoria hyperspectral samples.
 
 ### Current project phase
 
@@ -46,10 +48,31 @@ Permitted now: read-only metadata/annotation validation and carefully labeled de
 Not permitted by this design until evidence is resolved: reflectance claims/transformation, approved preprocessing/features, model training, or forecasting.
 
 ### 3.3 RGB
-RGB source and validation evidence were not located in the repository search. Do not include RGB in quantitative experiments until Afnan supplies the selected dataset source, license, labels, sample hierarchy, quality checks, and temporal/paired-sample evidence as relevant.
 
+Three RGB candidates have now been investigated separately. Refer to `docs/CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md` for the detailed evidence and limitations. Afnan's archive-level verification findings are attributed to Afnan.
+
+**CCMT Tomato — five-class classification candidate**
+- Source: Mendeley Data, DOI `10.17632/bwh3zbpkpv.1`.
+- The archive investigation reports 5,805 raw and 27,168 augmented Tomato entries across five classes.
+- Exact Train-Test content overlap, cross-class label conflicts, and incomplete raw-to-augmented lineage were identified.
+- Reliable plant/leaf biological identifiers have not been established. The supplied Test split is not approved for independent evaluation.
+- Publication and archive counts differ; the discrepancy remains unresolved.
+
+**Rice Sheath Blight — six-stage severity classification candidate**
+- Source: Mendeley Data, DOI `10.17632/489spnkhp5.1`.
+- The investigation reports 1,609 images across six severity stages.
+- Exact duplicate groups and visually confirmed cross-stage duplicate pairs with conflicting stage labels were identified.
+- Biological independence and the complete severity-label standard remain unresolved.
+
+**NWRD Wheat Rust — image segmentation candidate**
+- Source: Zenodo, DOI `10.5281/zenodo.21672928`.
+- The investigation reports 100 RGB images and 100 corresponding masks.
+- One image-mask dimension mismatch and a duplicate RGB image pair with differing masks were identified.
+- Mask semantic mapping, biological independence, and dataset redistribution rights remain unresolved.
+
+These are conditional exploratory candidates, not approved validated independent experiments. Their tasks must remain separate from the primary Wheat Septoria hyperspectral investigation. Apply dataset-specific evidence and readiness checks before any experiment.
 ### 3.4 Modality separation
-Analyze VNIR and SWIR independently. Do not merge tables or assume one-to-one leaf/sample correspondence. RGB remains outside the experiment until verified. Any future fusion must use paired biological units and group splits that keep all modalities from a unit in the same partition.
+Treat VNIR and SWIR as separate modalities and analyze them independently. Do not merge their tables or assume one-to-one leaf/sample correspondence. Keep the three RGB candidates as separate exploratory tasks with dataset-specific readiness gates; do not combine them with each other or imply correspondence with the Wheat Septoria hyperspectral samples. Any future multimodal fusion must use verified paired biological units and group splits that keep all modalities from a unit in the same partition.
 
 ## 4. Stage 0 â€” Evidence and data-readiness audit
 
@@ -219,8 +242,15 @@ The initial dashboard should be a transparent dataset explorer:
 - wavelength/band information and provenance warnings;
 - limitations and unresolved decisions.
 
+If RGB candidates are included for exploratory display after project approval, give each dataset a separate section:
+- CCMT Tomato: five-class dataset description, source, counts, duplicate/label warnings, and split limitations;
+- Rice Sheath Blight: six-stage dataset description, source, counts, duplicate/label warnings, and biological-independence limitations;
+- NWRD Wheat Rust: segmentation dataset description, source, image/mask counts, mask and annotation warnings, and license limitations.
+
+Do not combine these RGB datasets, imply correspondence with VNIR/SWIR samples, or present their results as validated Wheat Septoria performance.
+
 Prediction interface:
-- keep disabled or clearly labeled â€œplanned / not validatedâ€ until a model passes Gate 1 and independent evaluation;
+- keep disabled or clearly labeled "planned / not validated" until a model passes Gate 1 and independent evaluation;
 - show model version, training data scope, target, evaluation results, and limitations if later enabled;
 - do not label outputs as diagnosis or forecasting without validated evidence.
 
@@ -247,10 +277,10 @@ Afnan should review the dashboard against this scientific scope and provide the 
 | 4 â€” Fusion readiness | Paired samples, compatible labels/timing, shared groups | Fusion experiment or modality-specific analysis |
 | 5 â€” Application readiness | Validated outputs, traceable model/version, appropriate UI warnings | Dashboard release review |
 
-## 12. Current decisions as of 2 December 2026
+## 12. Current decisions as of 3 December 2026
 
 - **Proceed:** dataset suitability comparison, metadata/annotation audit, read-only quality checks, descriptive VNIR and SWIR EDA with accurate intensity terminology, documentation, dataset-explorer dashboard.
 - **Conditional:** healthy/infected classification after Gate 1.
 - **Not approved:** reflectance interpretation/transformation from unverified archive provenance; model training before independent-unit and split approval; forecasting/early-detection claims; multimodal fusion; deployment of unvalidated predictions.
-- **RGB:** pending source and report from Afnan.
+- **RGB:** three separate conditional exploratory candidates have been investigated. CCMT Tomato and Rice Sheath Blight classification, and NWRD Wheat Rust segmentation, remain subject to their dataset-specific unresolved issues and readiness checks. None is approved as a validated independent experiment.
 - **Final status:** this document is a proposed experimental design. It does not claim completed training, validated predictions, forecasting, or fusion.
