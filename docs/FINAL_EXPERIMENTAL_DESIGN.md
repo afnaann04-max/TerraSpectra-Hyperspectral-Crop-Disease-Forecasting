@@ -1,4 +1,4 @@
-﻿# TerraSpectra â€” Final Experimental Design
+﻿# TerraSpectra — Final Experimental Design
 
 **Prepared:** 3 December 2026
 **Status:** Recommended staged design; not evidence that experiments have been completed.
@@ -74,7 +74,7 @@ These are conditional exploratory candidates, not approved validated independent
 ### 3.4 Modality separation
 Treat VNIR and SWIR as separate modalities and analyze them independently. Do not merge their tables or assume one-to-one leaf/sample correspondence. Keep the three RGB candidates as separate exploratory tasks with dataset-specific readiness gates; do not combine them with each other or imply correspondence with the Wheat Septoria hyperspectral samples. Any future multimodal fusion must use verified paired biological units and group splits that keep all modalities from a unit in the same partition.
 
-## 4. Stage 0 â€” Evidence and data-readiness audit
+## 4. Stage 0 — Evidence and data-readiness audit
 
 Before analysis, create or update a machine-readable audit table with one row per dataset/modality and fields:
 - source URL/DOI and license evidence;
@@ -93,7 +93,7 @@ Reconcile published dataset counts with local files. Clearly distinguish publish
 ### Gate 0
 Proceed to descriptive analysis only when source, files, labels, and units are sufficiently understood to describe the data correctly. If any element remains unresolved, document it and restrict the analysis accordingly.
 
-## 5. Stage 1 â€” Descriptive EDA and quality analysis
+## 5. Stage 1 — Descriptive EDA and quality analysis
 
 Conduct separate EDA for each modality.
 
@@ -135,7 +135,7 @@ Recommended outputs:
 
 EDA is descriptive. Do not select features based on test data or describe observed group differences as validated disease biomarkers.
 
-## 6. Stage 2 â€” Conditional classification protocol
+## 6. Stage 2 — Conditional classification protocol
 
 Classification may begin only after Gate 1 is approved.
 
@@ -155,7 +155,7 @@ If these cannot be established, do not train or report performance.
 ### 6.1 Target and observation unit
 Primary candidate target: healthy/non-infected versus infected, only if metadata and scientific review confirm that labels are suitable.
 
-Use one row per justified independent unit for a tabular experiment, or a group of observations linked to that unit. If pixel/patch data are used, aggregate or model them with a design that prevents pixels/patches from crossing partitions. The biological unitâ€”not the number of pixelsâ€”determines independent sample size.
+Use one row per justified independent unit for a tabular experiment, or a group of observations linked to that unit. If pixel/patch data are used, aggregate or model them with a design that prevents pixels/patches from crossing partitions. The biological unit—not the number of pixels—determines independent sample size.
 
 ### 6.2 Group-aware splitting
 - Define grouping before splitting (e.g., plant/pot/leaf, as supported by metadata).
@@ -201,7 +201,17 @@ Report:
 
 Do not rely on accuracy alone. Include class prevalence and the independent-unit denominator.
 
-## 7. Stage 3 â€” Early detection and forecasting (future work)
+### 6.6 RGB-specific readiness requirements
+
+The classification protocol described in this section applies primarily to the wheat hyperspectral dataset. The RGB datasets must be assessed independently and must not inherit the wheat dataset's readiness status or experimental assumptions.
+
+- CCMT: Resolve exact duplicate overlap, cross-class label conflicts, incomplete raw-to-augmented lineage, and the absence of verified biological identifiers before considering an independent classification experiment.
+- Rice Sheath Blight: Resolve duplicate-group handling, cross-stage label inconsistencies, severity-label interpretation, and the absence of verified biological identifiers before considering classification.
+- NWRD: Resolve mask class mapping, annotation validity, image-mask consistency, duplicate handling, and biological independence before considering segmentation. If these conditions are met, evaluate segmentation using suitable metrics such as Intersection over Union (IoU) and Dice score.
+
+Each RGB experiment requires its own documented target, independent grouping strategy, data split, and evaluation protocol. No RGB model training or validated performance claim is approved at this stage.
+
+## 7. Stage 3 — Early detection and forecasting (future work)
 
 This stage is not approved until longitudinal evidence and the future target are defined.
 
@@ -217,7 +227,7 @@ Specify:
 
 A collection of multiple dates is not automatically a forecasting dataset. Do not use future observations from the same unit in training when evaluating an earlier prediction origin. Do not claim early detection without a pre-defined early time point and independent evidence.
 
-## 8. Stage 4 â€” Multimodal fusion (future work)
+## 8. Stage 4 — Multimodal fusion (future work)
 
 Fusion requires:
 - verified VNIR/SWIR/RGB source and label compatibility;
@@ -254,7 +264,7 @@ Prediction interface:
 - show model version, training data scope, target, evaluation results, and limitations if later enabled;
 - do not label outputs as diagnosis or forecasting without validated evidence.
 
-Afnan should review the dashboard against this scientific scope and provide the actual application code or feature plan for review.
+Afnan should confirm the latest application changes, implemented pages and features, test results, deployment status, and relevant commit or diff. The updated application should then be reviewed against this scientific scope.
 
 ## 10. Implementation and reproducibility
 
@@ -270,14 +280,14 @@ Afnan should review the dashboard against this scientific scope and provide the 
 
 | Gate | Required evidence | Deliverable / decision |
 |---|---|---|
-| 0 â€” Dataset readiness | Source, labels, file/annotation mapping, units, provenance | Dataset audit; descriptive EDA allowed within limitations |
-| 1 â€” Classification readiness | Independent groups, valid target, adequate counts, split plan, preprocessing plan | Approved classification protocol or documented no-go |
-| 2 â€” Model evaluation | Reproducible grouped experiment and untouched test results | Model comparison with metrics and limitations |
-| 3 â€” Forecasting readiness | Longitudinal identity, future target/horizon, temporal holdout | Forecasting protocol or no-go |
-| 4 â€” Fusion readiness | Paired samples, compatible labels/timing, shared groups | Fusion experiment or modality-specific analysis |
-| 5 â€” Application readiness | Validated outputs, traceable model/version, appropriate UI warnings | Dashboard release review |
+| 0 — Dataset readiness | Source, labels, file/annotation mapping, units, provenance | Dataset audit; descriptive EDA allowed within limitations |
+| 1 — Classification readiness | Independent groups, valid target, adequate counts, split plan, preprocessing plan | Approved classification protocol or documented no-go |
+| 2 — Model evaluation | Reproducible grouped experiment and untouched test results | Model comparison with metrics and limitations |
+| 3 — Forecasting readiness | Longitudinal identity, future target/horizon, temporal holdout | Forecasting protocol or no-go |
+| 4 — Fusion readiness | Paired samples, compatible labels/timing, shared groups | Fusion experiment or modality-specific analysis |
+| 5 — Application readiness | Validated outputs, traceable model/version, appropriate UI warnings | Dashboard release review |
 
-## 12. Current decisions as of 3 December 2026
+## 12. Current decisions (4 December 2026)
 
 - **Proceed:** dataset suitability comparison, metadata/annotation audit, read-only quality checks, descriptive VNIR and SWIR EDA with accurate intensity terminology, documentation, dataset-explorer dashboard.
 - **Conditional:** healthy/infected classification after Gate 1.
