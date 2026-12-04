@@ -210,11 +210,14 @@ with status_col2:
     st.markdown("""
     <div class="status-card">
         <h4>Application</h4>
-        <p>Initial application development is in progress.</p>
+        <p>
+            Initial application development and deployment are completed.
+            Scientific content integration is ongoing.
+            Final testing and corrections are pending.
+        </p>
     </div>
     """, unsafe_allow_html=True)
-
-
+    
 # Scientific limitation notice
 st.markdown("""
 <div class="notice">

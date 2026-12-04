@@ -26,10 +26,10 @@ st.subheader("Evidence status")
 evidence = pd.DataFrame({
     "Term": ["Verified", "Reported", "Inferred", "Unresolved"],
     "Meaning": [
-        "Directly checked in the inspected report, metadata, archive inventory or code inventory.",
-        "Stated in a project report or publication, but not independently re-established in the consolidated review.",
-        "A cautious interpretation of verified or reported facts.",
-        "Evidence is insufficient; do not present the point as established fact."
+         "Directly inspected or reproduced through archive, metadata or inventory checks.",
+         "Stated in a project report or publication but not independently verified against the underlying source files.",
+         "A cautious interpretation of verified or reported facts.",
+         "Evidence is insufficient; do not present the point as established fact."
     ]
 })
 st.dataframe(evidence, width="stretch", hide_index=True)
@@ -235,7 +235,7 @@ st.write(
 
 c1, c2 = st.columns(2)
 c1.metric("Spectral bands", "216")
-c2.metric("Reported annotated pixel samples", "272,912")
+c2.metric("Annotated pixel observations", "272,912")
 
 st.markdown("""
 **Evidence available**

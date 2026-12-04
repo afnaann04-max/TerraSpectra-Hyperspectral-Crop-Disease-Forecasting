@@ -213,17 +213,17 @@ for item in considerations:
     st.markdown(f"- {item}")
 
 
-# 7. Current status
+# 7. Current Methodology Status
 st.divider()
 st.header("7. Current Methodology Status")
 
 status = {
-    "Dataset investigation": "Documented",
-    "Metadata analysis": "Initial investigation documented",
-    "Data validation": "Partial scripts and investigations available",
-    "Preprocessing": "Pending",
-    "Model development": "Pending",
-    "Model evaluation": "Pending"
+    "Dataset investigation": "Initial investigation documented",
+    "Metadata analysis": "Initial findings documented; verification ongoing",
+    "Data validation": "Partial dataset-specific checks completed",
+    "Preprocessing": "Not started",
+    "Model development": "Not started",
+    "Model evaluation": "Not started"
 }
 
 for task, state in status.items():
@@ -231,9 +231,16 @@ for task, state in status.items():
     col1.write(task)
     col2.write(state)
 
+st.warning(
+    "Dataset investigations and selected validation checks have been "
+    "documented. However, dataset readiness and biological sample "
+    "independence have not been fully established. Preprocessing, model "
+    "training and model evaluation have not been completed."
+)
+
 st.error(
-    "TerraSpectra does not currently report validated "
-    "model accuracy or disease forecasting results."
+    "No validated model accuracy, prediction results or disease "
+    "forecasting performance are currently available."
 )
 
 st.caption("TerraSpectra | Research Methodology | 2026")
