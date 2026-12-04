@@ -876,3 +876,65 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - Unresolved issues remain open until the responsible team member supplies corrected documentation or supporting evidence.
 - The reported Fahma commit IDs are retained as supplied by Fahma.
 - This entry does not constitute final dataset approval, experimental approval or confirmation of project completion.
+
+## 13. Progress update - 4 December 2026
+
+### 13.1 Fahma's updated documentation
+- Fahma submitted updated versions of the consolidated dataset suitability comparison and final experimental design on 4 December.
+- The updated documents incorporate Afnan's RGB investigation findings.
+- The documents still contain outdated VNIR and SWIR report references that require correction.
+- The VNIR reference should point to `docs/VNIR_PROGRESS_REPORT_2026-11-25.md`.
+- The current SWIR report path must be checked against the actual repository before replacing the outdated reference.
+- Fahma remains responsible for correcting these references in her own branch.
+- Hiba will not directly overwrite or revise Fahma's submitted documents.
+- The submitted documents are available for review, but their corrections and final approval remain outstanding.
+
+### 13.2 Afnan's application and deployment update
+- Afnan reported that the application uses Python, Streamlit, Pandas, NumPy, Plotly and Pillow.
+- The application contains six pages: Home, Dataset Information, Dataset Comparison, Investigation Findings, Methodology, and Limitations and References.
+- Afnan reported the latest application update in commit `b39910b`, with the message `Update dataset findings and research methodology`.
+- The commit and push details are team-reported and have not been independently verified in this update.
+- The reported live application URL is:
+  `https://terraspectra-hyperspectral-crop-disease-forecasting-gtprjxgurk.streamlit.app/`
+- Hiba opened the deployed application and visually confirmed that all six pages were present.
+- Full source-code review and systematic functionality testing remain outstanding.
+
+### 13.3 Application review observations
+- The Home page still displays an outdated development-in-progress status message.
+- The 70/15/15 data split described in the methodology must remain clearly identified as a proposed experimental split, not an approved or completed experiment.
+- Dataset Comparison and Investigation Findings must reflect the latest verified dataset reports.
+- Application wording must not imply that preprocessing, model training, model evaluation, disease prediction or forecasting has been completed.
+- The application must communicate dataset limitations and unresolved evidence accurately.
+- Afnan remains responsible for application corrections, testing and deployment.
+- Fahma's scientific-content review of the application remains to be completed.
+
+### 13.4 VNIR status
+- The latest VNIR report remains `docs/VNIR_PROGRESS_REPORT_2026-11-25.md`.
+- No new VNIR findings or additional biological mappings have been verified since the previous update.
+- The four-scan findings, partial biological hierarchy, unresolved longitudinal tracking, scan-level treatment confounding and calibration limitations remain as previously documented.
+- Hiba's latest confirmed Hiba-branch commit remains `8a4edaf`.
+- That commit records the 3 December team review and project status; it is not a new VNIR analysis or report update.
+
+### 13.5 Current Git and integration status
+- Hiba's latest confirmed commit is `8a4edaf` on branch `Hiba`, pushed to `origin/Hiba`.
+- Afnan's `b39910b` and Fahma's reported documentation commits remain team-reported until independently inspected.
+- No teammate branch is merged by this update.
+- No teammate files are modified by this update.
+- Central documentation changes must be reviewed before staging and committing.
+- Only explicitly intended files may be included in a Hiba-branch commit.
+
+### 13.6 Remaining work and responsibilities
+- Fahma: correct outdated VNIR and SWIR report references in her own documents and complete the assigned scientific-content review.
+- Afnan: address the application observations, provide testing evidence and maintain deployment.
+- Team: confirm dataset selection and experimental scope based on verified evidence.
+- Hiba: coordinate submissions, review central documentation changes and manage approved Git integration.
+- Team: complete final application testing, deployment verification, final report, presentation and handover.
+- The final project completion deadline remains 10 December 2026.
+
+### 13.7 Status of this update
+- This entry records submissions, reported Git information and application observations available on 4 December 2026.
+- The six-page application presence and access to the reported deployment were visually checked by Hiba.
+- Full source-code review and functionality testing have not yet been completed.
+- Reported teammate commit IDs have not been independently verified here.
+- No new dataset investigation, preprocessing, feature extraction, model training or experiment was performed by this update.
+- No final dataset approval, experimental approval, forecasting approval or project-completion confirmation is created by this entry.
