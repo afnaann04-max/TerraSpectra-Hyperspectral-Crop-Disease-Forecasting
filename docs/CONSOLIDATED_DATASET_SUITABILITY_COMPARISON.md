@@ -8,7 +8,7 @@
 
 The Wheat Septoria hyperspectral dataset is the project's documented primary candidate. The current evidence supports continued dataset-level investigation and descriptive exploratory data analysis (EDA), but does not yet support claims of validated early disease detection, disease forecasting, multimodal fusion, or a completed disease classifier.
 
-VNIR and SWIR should be assessed independently first. They cover different wavelength regions and have different acquisition, annotation, and calibration concerns. RGB suitability cannot be concluded because an RGB investigation report or source-level evidence was not located in the repository search performed for this review.
+VNIR and SWIR should be assessed independently first. They cover different wavelength regions and have different acquisition, annotation, and calibration concerns. RGB suitability has been investigated separately for three candidate datasets. Fahma's preliminary source-based review is distinct from Afnan's archive-level assessment dated 27–29 November 2026. Afnan's assessment reports substantial exact Train–Test content overlap and cross-class label conflicts in CCMT; exact duplicate groups, including two visually confirmed cross-stage conflicts, in Rice Sheath Blight; and mask, dimension, duplicate-annotation, biological-independence and asset-rights issues in NWRD. These findings support conditional exploratory use only. The supplied CCMT Test partition is unsuitable for independent evaluation, and biological independence has not been established for any of the three datasets. Afnan's archive-level findings are attributed to Afnan's assessment and are not represented as Fahma's local archive inspections.
 
 **Recommended immediate scope:** dataset suitability assessment, metadata/annotation reconciliation, quality checks, and clearly labeled descriptive analysis. Classification is a conditional next phase. Forecasting and fusion remain unapproved.
 
@@ -27,10 +27,11 @@ VNIR and SWIR should be assessed independently first. They cover different wavel
 | Disease/crop | Durum wheat / Septoria tritici blotch, as reported | Durum wheat / Septoria tritici blotch, as reported | Tomato; five reported classes | Rice / sheath blight; six severity stages | Wheat / stripe rust segmentation |
 | Local evidence | `docs/VNIR_FEATURE_EXTRACTION.md` | `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md` | Fahma's source investigation; Afnan's archive findings reviewed separately | Fahma's source investigation; Afnan's archive findings reviewed separately | Fahma's source investigation; Afnan's archive findings reviewed separately |
 | Wavelength/acquisition | 216 spectral bands; raw intensity, not established reflectance | 256 bands, approximately 964.18-2494.39 nm; dark-current-corrected intensity, reflectance provenance unresolved | RGB images; acquisition and color-normalization details require further review | RGB field images; iPhone 6s reported; lighting and color consistency unresolved | High-resolution RGB field images; natural backgrounds and variable illumination reported |
-| Annotation/sample structure | 1,024 samples and 272,912 annotated pixel samples reported; pixel count is not biological sample count | 279 leaf metadata records; 259 leaf-coordinate CSVs; 20 annotation CSV IDs not found | 5,805 raw and 27,168 augmented Tomato entries reported in archive investigation; label conflicts and biological identity unresolved | 1,609 images; six severity stages; duplicate and cross-stage label conflicts identified | 100 RGB images and 100 masks; one dimension mismatch; one duplicate RGB pair with differing masks |
+| Annotation/sample structure | 1,024 samples and 272,912 annotated pixel samples reported; pixel count is not biological sample count | 279 leaf metadata records; 259 leaf-coordinate CSVs; 20 annotation CSV IDs not found | 5,805 raw and 27,168 augmented Tomato entries in Afnan archive assessment; two cross-class exact-content conflict groups | 1,609 images; six severity stages; seven exact duplicate groups, including two visually confirmed cross-stage conflicts | 100 RGB images and 100 masks; one dimension mismatch; one exact duplicate RGB pair with different masks |
 | Temporal evidence | Multiple scan/date references reported; future-holdout design not established | Publication reports 18 dates; local `SWIR_data.csv` is aggregate collection metadata | No verified biological longitudinal structure | Filename patterns suggest repeated observation groups; biological identities unconfirmed | Temporal and biological grouping not verified |
-| Calibration/quality | Not established as calibrated reflectance | Calibration/reference correspondence not verified in archive | Exact duplicates, Train-Test overlap, partial lineage, and label conflicts reported | Exact duplicates and two visually confirmed cross-stage duplicate pairs reported | Binary mask values verified; semantic mapping and one image-mask dimension mismatch unresolved |
-| Current suitability | Conditional descriptive analysis only; classification requires further validation | Conditional metadata/annotation review and descriptive intensity analysis; reflectance interpretation and training not approved | Conditional exploratory classification; supplied split rejected for independent evaluation | Conditional exploratory severity classification; duplicate and label issues unresolved | Conditional exploratory segmentation; mask, duplicate, independence, and licence issues unresolved |
+| Calibration/quality | Not established as calibrated reflectance | Calibration/reference correspondence not verified in archive | 4,084 unique exact Train-Test shared contents (4,085 matching file pairs); label conflicts and separate dHash similarity concerns | Seven exact duplicate groups; two cross-stage pairs visually confirmed; correct severity labels unresolved | Binary values 0 and 255 verified; intended rust/non-rust classes documented, numeric mapping unresolved; one dimension mismatch and different masks for identical RGB images |
+| Current suitability | Conditional descriptive analysis only; classification requires further validation | Conditional metadata/annotation review and descriptive intensity analysis; reflectance interpretation and training not approved | Conditional exploratory five-class classification; supplied Test partition unsuitable for independent evaluation | Conditional exploratory six-stage severity classification; duplicate-label conflicts and biological grouping unresolved | Conditional exploratory segmentation; annotation, biological-independence and asset-rights issues unresolved |
+| Licence/reuse evidence | Dataset-specific licence and reuse terms were not assessed in this comparison | Dataset-specific licence and reuse terms were not assessed in this comparison | CC BY 4.0 reported in the source review; verify dataset-specific terms before reuse | Mendeley record and NLM catalogue list CC BY 4.0 | NLM catalogue lists CC BY 4.0; Zenodo rights information remains unreconciled; verify before redistribution or modification |
 | Fusion suitability | Not approved | Not approved | Not approved | Not approved | Not approved |
 
 ## 4. VNIR findings
@@ -99,7 +100,7 @@ RGB candidates investigated:
 
 Evidence considered includes:
 1. Fahma's independent source-based investigation in `docs/RGB_DATASET_INDEPENDENT_INVESTIGATION_FAHMA.md`.
-2. Four subsequent RGB verification reports supplied by Afnan and reviewed separately.
+2. Afnan's RGB Dataset Suitability Assessment dated 27-29 November 2026, together with its four supporting RGB verification reports, reviewed separately.
 
 The later archive-level findings are attributed to Afnan's reports; they are not represented as independent local inspections performed by Fahma. Afnan's source reports have not yet been integrated into this repository.
 
@@ -126,7 +127,9 @@ The publication's Tomato counts differ from the inspected archive: 5,435 raw and
 - 1,361 Test entries had no exact Train match.
 - Two exact-content cross-class label-conflict groups were identified. Their correct labels remain unresolved.
 - Raw-to-augmented exact lineage was partial: 4,771 raw entries had exact augmented matches, while 1,034 did not.
-- Separate perceptual-hash investigations produced candidate near-duplicate groups. These are not equivalent to confirmed exact duplicates and should not be merged into one result.
+- Earlier dHash analysis: 361 of the 1,361 Test entries without exact Train matches had at least one Train candidate at Hamming distance <= 8. Six candidate pairs were visually inspected; five appeared to show the same photograph and one appeared different. This was a selected visual review, not a representative estimate of the overall duplicate rate.
+- Separate supplementary dHash analysis using a different Pillow-based implementation identified 550 candidate Train-Test pairs at distance <= 8: 312 same-class and 238 cross-class pairs. Thirteen cross-class pairs had distance <= 3. Eight Test images had a nearest dHash distance of zero. These are similarity candidates, not confirmed exact duplicates.
+- The two dHash analyses use different implementations and must remain separate. Their candidate counts must not be added to the exact SHA-256 duplicate counts or combined into a single duplicate-rate estimate.
 - Reliable plant, leaf, or specimen identifiers were not established.
 
 **Suitability:** Conditional candidate for exploratory five-class Tomato image classification. The supplied Test partition is unsuitable for independent evaluation because of exact Train-Test content overlap. A new content-grouped split may be investigated only after label conflicts and lineage issues are reviewed. Biological independence remains unresolved.
@@ -143,7 +146,7 @@ The dataset contains 1,609 JPG images assigned to six severity stages. Its docum
 - Seven exact duplicate groups were identified by SHA-256.
 - Five duplicate groups have the same stage label; two contain cross-stage duplicates.
 - Two cross-stage duplicate pairs were visually confirmed as identical images, but their correct Stage-2 versus Stage-3 labels remain unresolved.
-- Filename patterns provide candidate observation groups, but do not establish confirmed plant or specimen identities.
+- Filename-based analysis identified 292 candidate image-number/location groups. Of these, 187 span multiple dates and 184 span multiple severity stages. These are candidate observation groups only; filename patterns do not establish confirmed plant, leaf, or specimen identities.
 - No supplied independent train/test split or verified biological independent unit was established.
 
 The documentation reports expert review, but this does not independently validate every image-stage assignment. The exact numerical severity standard and reproducibility of all stage boundaries remain unresolved.
@@ -160,7 +163,8 @@ The dataset contains 100 RGB field images and 100 corresponding PNG masks and is
 **Verification findings reported by Afnan:**
 - All 100 RGB images have filename-stem mask counterparts.
 - One RGB-mask pair has mismatched dimensions: `train/images/101.jpg` is 3612 × 3456, while its mask is 3593 × 3435.
-- All masks are grayscale and contain only pixel values 0 and 255.
+- All 100 masks are grayscale and contain only pixel values 0 and 255. Every mask contains non-zero white foreground pixels; the measured white-pixel coverage ranges from approximately 0.03125% to 2.98851%.
+- The masks' intended rust/non-rust semantics are described in the publication and dataset documentation, but the numerical mapping of 0 and 255 to those classes is not explicitly established. Non-zero foreground pixels do not independently validate annotation correctness.
 - The intended semantic meaning of the two pixel values is documented, but the exact 0/255 class mapping remains unresolved.
 - One exact duplicate RGB pair exists in the training partition: `15.jpg` and `32.jpg`. Their masks differ, and the validity of those annotations remains unresolved.
 - No exact RGB duplicate was identified across Train and Test. This does not establish biological independence.
@@ -244,7 +248,7 @@ A valid future design must specify:
 
 ## 10. Application/dashboard recommendation
 
-The project overview proposes an interactive dashboard. The local code inventory reviewed for this task did not locate application UI files in the searched formats. This does not rule out code in an unsearched location. The existing application architecture and deployment have not yet been directly reviewed as part of this investigation.
+The project overview proposes an interactive dashboard. Afnan's application architecture documentation and seven application source files have been reviewed for this task. The review identified scientific-content corrections and scope restrictions, but did not establish that every proposed feature is implemented or working. The live Streamlit deployment has not yet been directly verified. Application implementation, testing, and deployment status require confirmation from Afnan.
 
 Recommended initial dashboard:
 - dataset/modality status and evidence labels;
@@ -257,15 +261,15 @@ Recommended initial dashboard:
 
 If RGB datasets are subsequently approved for exploratory inclusion, present each dataset as a separate, clearly identified section with its own task, labels, evidence status, and limitations. Do not combine RGB results with wheat VNIR/SWIR analysis or imply sample-level correspondence.
 
-Do not display disease prediction, forecasting, reflectance-derived outputs, or fused outputs as operational features until the relevant scientific methods and validation have been approved. Afnan should review the proposed dashboard against this scope and share the application source, architecture documentation, and feature plan for direct review.
+Do not display disease prediction, forecasting, reflectance-derived outputs, or fused outputs as operational features until the relevant scientific methods and validation have been approved. Afnan should confirm the latest application changes, implemented pages and features, test results, deployment status, and relevant commit or code changes. The scientific review should be repeated against the updated application before final approval.
 
 ## 11. Documentation inconsistencies to resolve
 
 1. `PROJECT_OVERVIEW.md` calls the dataset selected but still pending validation; keep this status explicit.
 2. The overview's published counts (3,326 leaves, 1,175 VNIR and 1,175 SWIR images, 18 dates) must not be confused with locally inspected annotation counts.
 3. Readiness checklist SWIR status should be reconciled with the completed SWIR investigation report.
-4. RGB candidates have now been investigated separately: CCMT Tomato, Rice Sheath Blight, and NWRD Wheat Rust. None is approved as a validated independent evaluation dataset or as part of the primary wheat Septoria experiment. Integrate the independent investigation and archive-verification findings into the repository with clear source attribution.
-5. Project title and objectives use forecasting language; add a scope note that forecasting is not currently demonstrated.
+4. RGB findings are summarized in this comparison with explicit attribution to Fahma's preliminary source review and Afnan's archive-level assessment. Afnan's original assessment and supporting reports have not yet been integrated into the Fahma branch. If these reports are added, preserve their original source attribution and distinguish them from Fahma's own investigation.
+5. Project title and objectives use forecasting language; ensure the project overview and objectives explicitly state that forecasting is not currently demonstrated.
 6. Proposed models (Random Forest, SVM, 3D-CNN, Vision Transformer) are not completed experiments. Select models only after sample unit, data shape, sample size, labels, and compute suitability are established for each task.
 7. Ensure the comparison, experimental design, checklist, dataset research, VNIR report, SWIR report, RGB reports, tracker, and application all use consistent "verified/reported/inferred/unresolved" terminology.
 
