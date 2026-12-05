@@ -15,13 +15,17 @@ st.title("Research Methodology")
 
 st.write("""
 This page describes the proposed research workflow for
-investigating RGB and hyperspectral datasets and developing
-suitable machine learning approaches.
+investigating RGB and hyperspectral datasets. Any future
+machine learning activity is conditional on scientific readiness
+and explicit approval; no training, forecasting or fusion is
+approved by this methodology page.
 """)
 
 st.info(
-    "The methodology is documented as a proposed workflow. "
-    "Model training and performance evaluation are pending."
+    "The methodology is a proposed workflow only. Current approved work is "
+    "dataset suitability, metadata/annotation reconciliation, read-only quality "
+    "checks and modality-specific descriptive EDA. Classification is conditional; "
+    "forecasting, early-detection claims and multimodal fusion are not approved."
 )
 
 # 1. Research workflow
@@ -64,8 +68,8 @@ with rgb_col:
     1. Image inventory
     2. Label verification
     3. Duplicate investigation
-    4. Image preprocessing
-    5. Classification or segmentation
+    4. Image/label quality review
+    5. Task-specific modelling only after readiness approval
     """)
 
 with vnir_col:
@@ -73,9 +77,9 @@ with vnir_col:
     st.markdown("""
     1. Metadata inspection
     2. Raw measurement verification
-    3. Spectral feature preparation
-    4. Feature validation
-    5. Classification investigation
+    3. Read-only spectral/intensity inspection
+    4. Missing-value and provenance review
+    5. Descriptive analysis; classification only after readiness approval
     """)
 
 with swir_col:
@@ -83,14 +87,16 @@ with swir_col:
     st.markdown("""
     1. Metadata inspection
     2. Raw measurement verification
-    3. Spectral data preparation
-    4. Feature validation
-    5. Classification investigation
+    3. Read-only dark-current-corrected intensity inspection
+    4. Reflectance-reference and annotation provenance review
+    5. Descriptive intensity analysis; classification only after readiness approval
     """)
 
 st.warning(
-    "RGB, VNIR and SWIR must retain separate processing "
-    "pipelines. Multimodal fusion is not assumed."
+    "RGB, VNIR and SWIR must retain separate evidence and analysis pipelines. "
+    "The VNIR four-scan treatment/scan confounding, SWIR scan-to-pot-side "
+    "correspondence, and modality-specific calibration/annotation limitations "
+    "must be resolved before any proposed model work. Multimodal fusion is not approved."
 )
 
 
@@ -159,9 +165,10 @@ st.divider()
 st.header("5. Data Splitting Strategy")
 
 st.write(
-    "The documented evaluation plan proposes the following split. "
-    "These proportions are illustrative and have not yet been applied "
-    "to the investigated datasets."
+    "A 70/15/15 train/validation/test allocation is a proposed starting point "
+    "only. It has not been applied or approved for any investigated dataset. "
+    "It may be considered only after the independent biological grouping unit "
+    "is justified and group-level class distribution and sample counts are checked."
 )
 
 col1, col2, col3 = st.columns(3)
@@ -179,19 +186,25 @@ Data splitting must consider the biological relationship between samples.
 
 - Hyperspectral samples from the same plant or leaf should not be distributed
   across training, validation and testing where this could cause leakage.
-- Use verified plant, leaf or specimen identifiers to define groups wherever
-  these identifiers are available.
+- Establish and justify the independent biological experimental unit before
+  defining groups; scan, pixel, leaf, pot-side or image counts must not be
+  substituted for independent biological sample counts.
+- Use verified plant, leaf or specimen identifiers to define groups only where
+  those identifiers and relationships are supported by evidence.
 - RGB duplicate and near-duplicate images must be investigated and considered
-  before splitting.
-- Related or duplicate observations should remain within the same data partition.
-- Independent test data is necessary for meaningful generalisation evaluation.
+  before any split is proposed.
+- Related or duplicate observations must remain within the same partition.
+- Check class distribution and the number of independent groups before deciding
+  whether 70/15/15 is feasible; do not force this ratio if it is not.
+- If the research question is temporal, use an appropriate time-aware holdout
+  while preserving biological grouping.
 """)
 
 st.warning(
-    "The 70/15/15 proportions are a proposed strategy, not completed dataset "
-    "splits or an approved split for every dataset. A valid group-aware split "
-    "depends on verified sample relationships, label quality, biological "
-    "independence and dataset suitability."
+    "70/15/15 is only a proposed starting allocation. It is not an approved "
+    "split and must not be applied until the biological grouping unit is justified "
+    "and group-level class distribution and counts are evaluated. If the data "
+    "cannot support this ratio, use a defensible alternative rather than forcing it."
 )
 
 
@@ -206,7 +219,10 @@ considerations = [
     "Prevent data leakage.",
     "Compare models using multiple evaluation metrics.",
     "Document actual results only after model training.",
-    "Use temporal validation before making forecasting claims."
+    "Treat forecasting, early-detection claims and multimodal fusion as unapproved "
+    "until separate scientific readiness criteria and explicit team approval are met.",
+    "Do not interpret VNIR or SWIR intensity measurements as calibrated reflectance "
+    "without verified calibration provenance."
 ]
 
 for item in considerations:
@@ -243,4 +259,4 @@ st.error(
     "forecasting performance are currently available."
 )
 
-st.caption("TerraSpectra | Research Methodology | 2026")
+st.caption("TerraSpectra | Research Methodology | Research status: 5 December 2026")

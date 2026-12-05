@@ -134,8 +134,10 @@ st.markdown("""
 **Verified investigation findings:**
 
 - 216 spectral bands were identified.
-- The feature-extraction report describes 1,024 samples.
-- 272,912 annotated pixel observations were reported.
+- Each of the four inspected scans contains 1,370 lines, 1,024 spatial
+  samples and 216 spectral bands.
+- Across the four inspected scans, 272,912 annotated pixel observations
+  were recorded.
 - Ten leaf annotation files were examined.
 - The pixel-level table contains 272,912 rows and 220 columns:
   216 spectral-band columns and four metadata columns.
@@ -144,6 +146,18 @@ st.markdown("""
 
 **Unresolved limitations:**
 
+- The 1,024 figure is a spatial-sample count per scan and the 272,912 figure
+  is an annotated pixel-observation count; neither represents independent
+  biological samples.
+- Four inspected scan-to-pot mappings are documented: `01_D` (infected,
+  EPO_68, pot 1), `04_D` (non-infected, EPO_68, pot 4), `07_D` (infected,
+  EPO_67, pot 7), and `10_D` (non-infected, EPO_67, pot 10).
+- Treatment is confounded with scan identity in this four-scan subset; these
+  observations do not independently establish a disease-related spectral effect.
+- Baseline data contained 7,559 missing values. The corrected NPZ contained
+  8,282 NaN values, including 723 corresponding to raw ignore value `4095`.
+- Corrected-NPZ processing provenance remains incomplete.
+- Complete longitudinal tracking across pots, leaves and dates is unverified.
 - The biological experimental unit and grouping hierarchy remain unresolved.
 - Label mapping and the relationship between labels and observation dates
   require further verification.
@@ -173,7 +187,8 @@ st.markdown("""
 - Confidence levels: 246 records at confidence 1 and 33 at confidence 2.
 - 259 coordinate CSV files were located.
 - 20 expected coordinate CSV identifiers were not located.
-- 96 pot-side scan IDs were matched to metadata groups.
+- 96 scan IDs were matched to 96 pot-side metadata groups. This establishes
+  scan-to-pot-side correspondence, not 96 independent biological samples.
 - A folder-placement anomaly was identified for scan `18_D`.
 
 **Unresolved limitations:**
@@ -182,6 +197,8 @@ st.markdown("""
 - Completeness of the 20 missing coordinate CSV identifiers is unresolved.
 - Metadata-to-scan and metadata-to-coordinate correspondence requires further
   verification.
+- Scan-to-pot-side correspondence must not be interpreted as independent
+  biological replication.
 - Biological grouping and annotation alignment remain unresolved.
 """)
 
@@ -332,4 +349,4 @@ Model training, validated disease classification performance
 and disease forecasting results are not yet available.
 """)
 
-st.caption("TerraSpectra | Limitations & References | 2026")
+st.caption("TerraSpectra | Limitations & References | Research status: 5 December 2026")

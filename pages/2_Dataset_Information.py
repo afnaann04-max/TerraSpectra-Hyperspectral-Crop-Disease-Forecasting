@@ -1,5 +1,6 @@
 
 import streamlit as st
+import pandas as pd
 
 st.set_page_config(
     page_title="Dataset Information | TerraSpectra",
@@ -192,8 +193,10 @@ with vnir_tab:
     c2.metric("Reported annotated pixel observations", "272,912")
 
     st.markdown("""
-    - The feature-extraction report describes 1,024 samples and 272,912
-      annotated pixel observations.
+    - Each of the four inspected scans contains 1,370 lines, 1,024 spatial
+      samples and 216 spectral bands.
+    - Across the four inspected scans, 272,912 annotated pixel observations
+      were recorded; these are not independent biological samples.
     - Ten leaf annotation files were examined.
     - The pixel-level table is reported as 272,912 rows and 220 columns:
       216 spectral-band columns plus four metadata columns.
@@ -203,14 +206,36 @@ with vnir_tab:
     """)
 
     st.warning(
-        "The 272,912 figure is a pixel-observation count, not the number of "
-        "independent biological samples. Pixel observations are nested within "
-        "leaves and possibly plants or acquisitions."
+        "The 1,024 figure is the spatial-sample count per inspected scan; "
+        "272,912 is the annotated pixel-observation count across the inspected "
+        "scans. Neither is an independent biological sample count."
     )
+
+    st.subheader("Inspected scan-to-pot mappings")
+    st.dataframe(pd.DataFrame({
+        "Scan ID": ["01_D", "04_D", "07_D", "10_D"],
+        "Treatment": ["Infected", "Non-infected", "Infected", "Non-infected"],
+        "Genotype": ["EPO_68", "EPO_68", "EPO_67", "EPO_67"],
+        "Pot": [1, 4, 7, 10]
+    }), width="stretch", hide_index=True)
+    st.warning(
+        "Treatment is confounded with scan identity in this four-scan subset. "
+        "These observations do not independently establish a disease-related "
+        "spectral effect."
+    )
+
+    st.subheader("Missing values and corrected-NPZ provenance")
+    st.markdown("""
+    - Baseline data contained 7,559 missing values.
+    - The corrected NPZ contained 8,282 NaN values, including 723 values
+      corresponding to the raw ignore value `4095`.
+    - Corrected-NPZ processing provenance remains incomplete.
+    """)
 
     st.subheader("Unresolved issues")
     st.markdown("""
     - Biological experimental unit and grouping hierarchy.
+    - Complete longitudinal tracking across pots, leaves and dates is unverified.
     - Label mapping and relationship between labels and observation dates.
     - Independent group counts and class balance.
     - Calibration provenance: current values are described as raw intensity.
@@ -278,7 +303,8 @@ with swir_tab:
     - Reference-file and calibration provenance.
     - Completeness of the 20 missing coordinate CSV identifiers.
     - Metadata-to-scan and metadata-to-coordinate correspondence.
-    - Biological grouping and annotation alignment.
+    - Biological grouping and annotation alignment; scan-to-pot-side
+      correspondence does not establish independent biological samples.
     """)
 
     st.caption(
@@ -290,6 +316,6 @@ with swir_tab:
 
 st.divider()
 st.caption(
-    "TerraSpectra | Dataset Information | Research findings "
-    "are subject to further verification."
+    "TerraSpectra | Dataset Information | Research status: 5 December 2026. "
+    "Findings remain subject to further verification."
 )

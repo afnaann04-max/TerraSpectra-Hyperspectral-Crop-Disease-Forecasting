@@ -75,20 +75,20 @@ hyperspectral = pd.DataFrame({
         "EPO_67 and EPO_68 (reported)",
         "Inoculated and non-inoculated (reported)",
         "216 spectral bands",
-        "1,024 samples and 272,912 annotated pixel samples reported; 10 leaf annotation files examined",
+        "Four scans: 1,024 spatial samples per scan; 272,912 annotated pixel observations across inspected scans; 10 leaf annotation files examined",
         "Raw intensity; calibrated reflectance is not established",
         "Read-only validation and descriptive band / intensity analysis",
-        "Pixels are nested observations, not independent biological samples; biological grouping and label/date mapping need confirmation"
+        "Spatial samples and pixel observations are not independent biological samples; four-scan treatment/scan confounding, missing values and corrected-NPZ provenance require caution"
     ],
     "SWIR": [
         "Durum wheat / Septoria tritici blotch (reported)",
         "EPO_67 and EPO_68",
         "Infected and non-infected metadata groups",
         "256 bands; approximately 964.18–2494.39 nm",
-        "279 leaf metadata records; 259 leaf-coordinate CSVs; 20 expected coordinate CSV IDs not located",
+        "279 leaf metadata records; 96 scan IDs matched to 96 pot-side groups; 259 leaf-coordinate CSVs; 20 expected coordinate CSV IDs not located",
         "Archived dark-current-corrected intensity; reflectance provenance unresolved",
         "Metadata / annotation review and carefully labelled descriptive intensity EDA",
-        "Reference-file correspondence, annotation completeness and biological grouping remain unresolved"
+        "Scan-to-pot-side correspondence does not establish independent biological samples; reflectance-reference correspondence, annotation completeness and biological grouping remain unresolved"
     ]
 })
 st.dataframe(hyperspectral, width="stretch", hide_index=True)
@@ -98,13 +98,19 @@ with vnir_col:
     st.markdown("**VNIR — additional evidence**")
     st.metric("Spectral bands", "216")
     st.metric("Reported annotated pixel samples", "272,912")
-    st.caption("Pixel observations are not a count of independent biological samples.")
+    st.caption(
+        "1,024 is the spatial-sample count per inspected scan; 272,912 is the "
+        "annotated pixel-observation count. Neither is an independent biological sample count."
+    )
 with swir_col:
     st.markdown("**SWIR — additional evidence**")
     st.metric("Leaf metadata records", "279")
     st.metric("Coordinate CSVs located", "259")
     st.metric("Expected coordinate CSV IDs not located", "20")
-    st.caption("Missing coordinate CSVs do not prove that corresponding scans are missing.")
+    st.caption(
+        "The 96 matches are scan-to-pot-side correspondences, not 96 independent "
+        "biological samples. Missing coordinate CSVs do not prove scans are missing."
+    )
 
 st.warning(
     "Do not call VNIR values reflectance. Do not treat SWIR archived dark-current-corrected "
@@ -258,4 +264,4 @@ st.info(
     "experimental design prepared on 2–3 December 2026. It records research "
     "recommendations, not completed model experiments."
 )
-st.caption("TerraSpectra | Dataset Comparison | Research status: 3 December 2026")
+st.caption("TerraSpectra | Dataset Comparison | Research status: 5 December 2026")

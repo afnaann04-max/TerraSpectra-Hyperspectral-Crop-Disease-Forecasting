@@ -12,8 +12,9 @@ render_sidebar()
 
 st.title("Investigation Findings")
 st.write(
-    "Consolidated evidence from the RGB archive investigations and the "
-    "Wheat Septoria VNIR/SWIR metadata investigations."
+    "Consolidated evidence from the separately investigated RGB datasets and "
+    "the Wheat Septoria VNIR/SWIR investigations. RGB, VNIR and SWIR findings "
+    "are kept separate; no cross-modal sample correspondence is assumed."
 )
 
 st.info(
@@ -37,6 +38,10 @@ st.dataframe(evidence, width="stretch", hide_index=True)
 # 1. NWRD
 st.divider()
 st.header("1. NWRD — Wheat Rust")
+st.caption(
+    "RGB archive-level verification findings are based on the Afnan RGB "
+    "investigation reports; the three RGB datasets are assessed separately."
+)
 st.write(
     "RGB image-segmentation candidate. Findings below describe archive and "
     "image-mask checks; they do not establish segmentation performance."
@@ -240,8 +245,11 @@ c2.metric("Annotated pixel observations", "272,912")
 st.markdown("""
 **Evidence available**
 
-- The feature-extraction report describes 1,024 samples and 272,912 annotated
-  pixel samples.
+- Each of the four inspected scans contains 1,370 lines, 1,024 spatial
+  samples and 216 spectral bands.
+- Across the four inspected scans, 272,912 annotated pixel observations
+  were recorded. These are spatial/pixel observations, not independent
+  biological samples.
 - Ten leaf annotation files were examined.
 - The pixel-level table is reported as 272,912 rows and 220 columns:
   216 spectral-band columns plus four metadata columns.
@@ -250,15 +258,40 @@ st.markdown("""
 """)
 
 st.warning(
-    "The 272,912 figure is a pixel-observation count, not the number of independent "
-    "biological samples. Pixel observations are nested within leaves and possibly "
-    "plants or acquisitions."
+    "The 1,024 figure describes spatial samples per scan, while 272,912 "
+    "describes annotated pixel observations across the inspected scans. "
+    "Neither figure is a count of independent biological samples."
 )
+
+st.subheader("Inspected scan-to-pot mappings")
+vnir_mapping = pd.DataFrame({
+    "Scan ID": ["01_D", "04_D", "07_D", "10_D"],
+    "Treatment": ["Infected", "Non-infected", "Infected", "Non-infected"],
+    "Genotype": ["EPO_68", "EPO_68", "EPO_67", "EPO_67"],
+    "Pot": [1, 4, 7, 10]
+})
+st.dataframe(vnir_mapping, width="stretch", hide_index=True)
+st.warning(
+    "In this four-scan inspected subset, treatment is confounded with scan "
+    "identity. These mappings do not establish an independent disease effect "
+    "or provide independent biological replication."
+)
+
+st.subheader("Missing values and corrected-NPZ provenance")
+st.markdown("""
+- Baseline data contained 7,559 missing values.
+- The corrected NPZ contained 8,282 NaN values.
+- This includes 723 values corresponding to the raw ignore value `4095`.
+- The processing provenance for the corrected NPZ is incomplete; the
+  transformation history cannot yet be fully reconstructed.
+""")
 
 st.markdown("""
 **Unresolved issues**
 
-- Biological experimental unit and grouping hierarchy.
+- Biological experimental unit and grouping hierarchy; the four scan-to-pot
+  mappings do not establish independent biological samples.
+- Complete longitudinal tracking across pots, leaves and dates is unverified.
 - Label mapping and relationship between labels and observation dates.
 - Independent group counts and class balance.
 - Calibration provenance: current values are described as raw intensity.
@@ -298,6 +331,9 @@ st.markdown("""
 - Treatment counts reported: 139 infected and 140 non-infected.
 - Confidence levels: 246 records at confidence 1 and 33 at confidence 2.
 - `SWIR_data.csv` contains aggregate collection counts by pot, date and side.
+- 96 scan IDs were matched to 96 pot-side metadata groups. This is
+  scan-to-pot-side correspondence, not evidence of 96 independent
+  biological samples.
 - A folder-placement anomaly was identified for scan `18_D`.
 - The 20 missing coordinate CSVs are missing annotations in the inspected archive;
   they are not proof that the corresponding scans are missing.
@@ -320,7 +356,8 @@ dark-current-corrected intensity values, without treating them as verified refle
 - Reference-file and calibration provenance.
 - Completeness of the 20 missing coordinate CSV identifiers.
 - Metadata-to-scan and metadata-to-coordinate correspondence.
-- Biological grouping and annotation alignment.
+- Biological grouping and annotation alignment; scan-to-pot-side matching
+  does not establish independent biological samples.
 """)
 
 st.caption(
@@ -359,4 +396,4 @@ st.info(
     "the documented dataset-specific archive investigations."
 )
 
-st.caption("TerraSpectra | Investigation Findings | Research status: 3 December 2026")
+st.caption("TerraSpectra | Investigation Findings | Research status: 5 December 2026")
