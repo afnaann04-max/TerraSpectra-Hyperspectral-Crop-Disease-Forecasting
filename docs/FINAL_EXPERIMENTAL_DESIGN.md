@@ -1,4 +1,4 @@
-﻿# TerraSpectra — Final Experimental Design
+# TerraSpectra — Final Experimental Design
 
 **Prepared:** 3 December 2026
 **Status:** Recommended staged design; not evidence that experiments have been completed.
@@ -36,9 +36,13 @@ Classification is conditional on passing the readiness gates below. Forecasting,
 ## 3. Dataset and modality plan
 
 ### 3.1 VNIR
-Use the evidence in `docs/VNIR_FEATURE_EXTRACTION.md` as an exploratory report. The report describes 216 spectral bands and 272,912 annotated pixel samples. Preserve raw-intensity terminology unless calibration evidence establishes reflectance.
+Use Hiba's VNIR progress report on the Hiba branch (`docs/VNIR_PROGRESS_REPORT_2026-11-25.md`) as the current exploratory report. The report describes 216 spectral bands and 272,912 annotated pixel observations. Preserve raw-intensity terminology unless calibration evidence establishes reflectance.
 
 Do not treat pixels as independent biological samples. Confirm the plant/pot/leaf/acquisition hierarchy and label mapping before any inferential or predictive experiment.
+
+The four inspected scans map as follows: 01_D — infected, EPO_68, pot 1; 04_D — non-infected, EPO_68, pot 4; 07_D — infected, EPO_67, pot 7; and 10_D — non-infected, EPO_67, pot 10. Treatment is confounded with scan identity in this subset, and complete longitudinal tracking across pots, leaves, and dates remains unresolved.
+
+The report records 7,559 baseline missing values and 8,282 NaN values in the corrected NPZ, including 723 corresponding to raw ignore value 4095. Corrected-NPZ processing provenance is incomplete. These values require documented handling before any future experiment.
 
 ### 3.2 SWIR
 Use the investigation in `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md`. The inspected archive contains 279 leaf metadata records and 259 coordinate CSVs, with 20 expected annotation CSV IDs not located. The report identifies a scan-folder anomaly and unresolved reflectance-reference correspondence.
@@ -161,6 +165,7 @@ Use one row per justified independent unit for a tabular experiment, or a group 
 - Define grouping before splitting (e.g., plant/pot/leaf, as supported by metadata).
 - Keep all repeated observations from a group in one partition.
 - Prefer a group-aware train/validation/test design; use `GroupShuffleSplit`, `GroupKFold`, or `StratifiedGroupKFold` only when their assumptions and class/group counts fit.
+- A 70/15/15 train/validation/test allocation is a proposed starting point only. Apply it at the justified independent biological-group level, if the available group counts and class distribution support it; do not force this ratio when they do not.
 - If dates are part of the task, use a time-aware holdout in addition to biological grouping.
 - Record group IDs and split assignments.
 - If too few independent groups exist, report that reliable independent evaluation is not possible.
