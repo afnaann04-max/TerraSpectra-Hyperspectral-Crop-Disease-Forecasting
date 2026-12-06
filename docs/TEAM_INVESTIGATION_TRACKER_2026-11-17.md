@@ -938,3 +938,75 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - Reported teammate commit IDs have not been independently verified here.
 - No new dataset investigation, preprocessing, feature extraction, model training or experiment was performed by this update.
 - No final dataset approval, experimental approval, forecasting approval or project-completion confirmation is created by this entry.
+
+## 14. Progress update - 6 December 2026
+
+### 14.1 Fahma's scientific documentation and SWIR updates
+- Fahma reported updating the consolidated dataset suitability comparison.
+- Fahma reported updating the final experimental design.
+- Latest reported Fahma commits are `250ad07` and `edc6b9d`.
+- The updated comparison incorporates the latest VNIR, SWIR and RGB evidence.
+- VNIR scan-to-pot mappings and treatment confounding are documented.
+- VNIR missing-value findings and corrected-NPZ provenance limitations are included.
+- Unresolved longitudinal biological tracking remains documented.
+- SWIR coordinate conventions, grouping and annotation findings are included.
+- The documents retain the scientific limitations and conditional experimental recommendations.
+- Final review and correction of the submitted documents remain pending.
+
+### 14.2 Afnan's RGB investigation and application updates
+- Afnan reported updating all six Streamlit application pages.
+- Dataset information, investigation findings and scientific terminology were revised.
+- VNIR scan-to-pot mapping information was updated.
+- Rice Sheath Blight duplicate-group findings were updated.
+- Dataset comparison, methodology and limitations content were refined.
+- References and scientific warnings were updated.
+- Afnan reported adding the consolidated dataset comparison and final experimental design to her branch.
+- Afnan reported completing Python syntax checks and local six-page application testing.
+- Latest reported Afnan commit is `fa64ed3`.
+- These commit and testing details remain team-reported until independently verified.
+- Verification of the live deployment against the latest commit remains pending.
+
+### 14.3 Model training and image-upload status
+- Model training has not been completed.
+- Final training dataset selection has not been approved.
+- Leakage-safe biological sample grouping remains a requirement.
+- Independent model evaluation has not been completed.
+- Validated disease-prediction functionality is not available.
+- Image-upload and automated image-analysis functionality have not been implemented.
+- The current application remains a dataset investigation and information platform.
+- Any future prediction feature requires suitable approved data, model training, independent evaluation and deployment testing.
+- No unsupported accuracy, disease-detection or forecasting claims are permitted.
+
+### 14.4 Hiba's coordination and central Git status
+- Hiba continues to coordinate central project documentation and Git integration.
+- Hiba reviewed the latest progress information submitted by Fahma and Afnan.
+- Hiba's latest previously confirmed commit is `83ecbba`, pushed to `origin/Hiba` on 4 December 2026.
+- No new teammate branch merge is confirmed by this update.
+- Fahma's reported commits `250ad07` and `edc6b9d` have not been independently inspected.
+- Afnan's reported commit `fa64ed3` has not been independently inspected.
+- Hiba has not independently verified the latest application source package or deployment.
+- Teammate-owned documents and application files remain under their respective authors' control until reviewed for integration.
+
+### 14.5 Remaining work and responsibilities
+- Fahma: complete the remaining scientific documentation corrections.
+- Fahma: confirm completion of the scientific review of the application.
+- Afnan: provide the complete latest application source package and supporting files.
+- Afnan: provide screenshots and testing evidence for all six application pages.
+- Afnan: verify the live deployment against commit `fa64ed3`.
+- Team: inspect the latest versions of the comparison and experimental design before integration.
+- Team: complete final application testing and deployment verification.
+- Team: prepare the final report, presentation and project handover.
+- Hiba: continue central coordination and review of submitted deliverables.
+
+### 14.6 Overall project status
+- RGB, VNIR and SWIR dataset investigations have progressed substantially.
+- Consolidated scientific documentation and the six-page application have received reported updates.
+- Source-code verification, final documentation review, deployment verification and project integration remain pending.
+- Model training, independent prediction validation, image-upload analysis and multimodal fusion are not completed or approved.
+- The final project completion deadline remains 10 December 2026.
+
+### 14.7 Status of this update
+- This entry records progress reported by Fahma and Afnan and the project status reviewed by Hiba on 6 December 2026.
+- Teammate commit IDs and reported testing results have not been independently verified.
+- No new dataset investigation, model training or experiment is claimed by this update.
+- No final dataset approval, experimental approval or validated prediction capability is created by this update.
