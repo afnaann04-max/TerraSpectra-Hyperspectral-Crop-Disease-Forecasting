@@ -1010,3 +1010,68 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - Teammate commit IDs and reported testing results have not been independently verified.
 - No new dataset investigation, model training or experiment is claimed by this update.
 - No final dataset approval, experimental approval or validated prediction capability is created by this update.
+
+## 15. Additional progress update - 6 December 2026
+
+### 15.1 Review of Fahma's revised scientific documents
+- Hiba received and reviewed Fahma's revised `FINAL_EXPERIMENTAL_DESIGN` and `CONSOLIDATED_DATASET_SUITABILITY_COMPARISON`, both last revised on 6 December 2026.
+- The original preparation dates are preserved in the submitted documents.
+- The review found that the documents consistently reflect the current evidence, project scope and scientific limitations.
+- The VNIR dimensions are stated as 1,370 lines x 1,024 spatial samples x 216 spectral bands.
+- VNIR scan-to-pot mapping, treatment confounding, annotated pixel observations and unresolved longitudinal tracking are documented.
+- SWIR scan-to-pot-side correspondences, coordinate CSV limitations and unverified reflectance status are documented.
+- RGB findings preserve the distinction between 4,084 unique shared CCMT image contents and 4,085 matching Train-Test file pairs.
+- Rice duplicate groups and cross-stage label concerns, along with NWRD image-mask limitations, are included.
+- The experimental design presents model development and evaluation as conditional recommendations, not completed experiments.
+- The proposed 70/15/15 split remains unapproved and unapplied.
+- Forecasting, early-detection performance and multimodal fusion remain unapproved.
+- These are submitted documents reviewed by Hiba; their replacement or integration into the repository has not yet been verified.
+
+### 15.2 Fahma's scientific review of the Streamlit application
+- Fahma completed a review of all six pages of Afnan's latest application, associated with the reported commit `6aba692`.
+- Fahma reported that local navigation and the available test suite worked during her review.
+- She identified remaining scientific-content and presentation corrections before final scientific approval.
+- Required corrections include clearer project status on the Home page and explicit statements that validated prediction, forecasting and fusion are unavailable.
+- Dataset Information must distinguish VNIR annotated pixel observations from independent biological samples and present the scan-to-pot mapping clearly.
+- SWIR scan-to-pot-side correspondences must not be represented as independent biological samples.
+- The 20 expected coordinate CSV identifiers not located must not be described as missing scans or leaves.
+- Archived dark-current-corrected SWIR intensity must not be presented as verified reflectance.
+- Dataset Comparison must preserve the distinction between unique shared image contents and matching file pairs.
+- Investigation Findings must include the relevant VNIR mapping, Rice duplicate-group findings and SWIR limitations.
+- Methodology must clearly identify preprocessing, model development and evaluation as conditional and subject to approval.
+- Limitations and References must include the relevant dataset limitations and verified repository document links.
+- Final scientific approval of the application remains pending.
+
+### 15.3 Required follow-up from Afnan
+- Afnan needs to implement Fahma's corrections across all six application pages.
+- Afnan needs to verify whether the original RGB Dataset Suitability Assessment and four supporting RGB verification reports are integrated into the repository.
+- Any missing RGB reports must be integrated with their original authorship and source attribution preserved.
+- Afnan needs to rerun the application and available tests after making corrections.
+- All six pages, tables, formatting, references and links require a final check.
+- The deployed application must be checked against the corrected source version.
+- Afnan needs to provide the modified file list, test results, deployment verification and relevant commit ID.
+- These implementation and verification tasks remain pending until evidence is received and reviewed.
+
+### 15.4 Hiba's coordination and Git status
+- Hiba reviewed the two revised scientific documents submitted by Fahma and consolidated the application corrections for follow-up with Afnan.
+- Hiba's latest confirmed commit is `1531deb`, recording the 6 December team progress update.
+- Commit `1531deb` is pushed to `origin/Hiba`.
+- The current Hiba branch was checked before this additional update and had no reported uncommitted changes.
+- No teammate branch merge or teammate-file modification is included in this update.
+- The revised Fahma documents have not yet been confirmed as integrated into the Hiba repository.
+- Afnan's application corrections and RGB supporting-report integration have not yet been independently verified by Hiba.
+
+### 15.5 Overall status and limitations
+- Dataset suitability investigation and scientific documentation remain the current project focus.
+- The Streamlit application remains a dataset investigation and research documentation dashboard.
+- No model training, validated disease prediction, independent model evaluation, forecasting or multimodal fusion is claimed.
+- No final dataset selection or experimental approval is created by this update.
+- Final scientific review, application correction, repository integration and deployment verification remain outstanding.
+- The final project completion deadline remains 10 December 2026.
+
+### 15.6 Status of this update
+- This entry records Hiba's review of the two documents submitted by Fahma and Fahma's reported application review findings.
+- Application navigation and available test-suite results are attributed to Fahma's review; they are not presented as independent Hiba testing.
+- The revised documents' repository integration and Afnan's outstanding implementation tasks remain unverified.
+- No new dataset investigation, preprocessing, model training or experiment is claimed.
+- No validated prediction capability or final scientific approval is claimed.
