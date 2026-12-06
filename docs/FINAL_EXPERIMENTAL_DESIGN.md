@@ -1,6 +1,7 @@
 # TerraSpectra — Final Experimental Design
 
 **Prepared:** 3 December 2026
+**Last revised:** 6 December 2026
 **Status:** Recommended staged design; not evidence that experiments have been completed.
 **Related document:** `docs/CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md`
 

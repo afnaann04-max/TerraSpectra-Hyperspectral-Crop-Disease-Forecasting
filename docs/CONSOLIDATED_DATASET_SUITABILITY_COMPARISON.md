@@ -1,6 +1,7 @@
 # TerraSpectra — Consolidated Dataset Suitability Comparison
 
-**Prepared:** 2 December 2026  
+**Prepared:** 2 December 2026
+**Last revised:** 6 December 2026
 **Purpose:** Consolidate available VNIR, SWIR, and RGB evidence and recommend a scientifically defensible project scope.  
 **Status:** Evidence review and recommendation; not a record of completed model experiments.
 
@@ -27,7 +28,7 @@ VNIR and SWIR should be assessed independently first. They cover different wavel
 | Disease/crop | Durum wheat / Septoria tritici blotch, as reported | Durum wheat / Septoria tritici blotch, as reported | Tomato; five reported classes | Rice / sheath blight; six severity stages | Wheat / stripe rust segmentation |
 | Local evidence | `[Hiba branch: VNIR progress report](https://github.com/afnaann04-max/TerraSpectra-Hyperspectral-Crop-Disease-Forecasting/blob/Hiba/docs/VNIR_PROGRESS_REPORT_2026-11-25.md)` | `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md` | Fahma's source investigation; Afnan's archive findings reviewed separately | Fahma's source investigation; Afnan's archive findings reviewed separately | Fahma's source investigation; Afnan's archive findings reviewed separately |
 | Wavelength/acquisition | 216 spectral bands; raw intensity, not established reflectance | 256 bands, approximately 964.18-2494.39 nm; dark-current-corrected intensity, reflectance provenance unresolved | RGB images; acquisition and color-normalization details require further review | RGB field images; iPhone 6s reported; lighting and color consistency unresolved | High-resolution RGB field images; natural backgrounds and variable illumination reported |
-| Annotation/sample structure | 1,024 spatial samples per scan and 272,912 annotated pixel observations reported; pixel observations are not independent biological samples | 279 leaf metadata records; 259 leaf-coordinate CSVs; 20 annotation CSV IDs not found | 5,805 raw and 27,168 augmented Tomato entries in Afnan archive assessment; two cross-class exact-content conflict groups | 1,609 images; six severity stages; seven exact duplicate groups, including two visually confirmed cross-stage conflicts | 100 RGB images and 100 masks; one dimension mismatch; one exact duplicate RGB pair with different masks |
+| Annotation/sample structure | 1,024 spatial samples per line across 1,370 lines per inspected scan; 272,912 annotated pixel observations reported; pixel observations are not independent biological samples | 279 leaf metadata records; 259 leaf-coordinate CSVs; 20 annotation CSV IDs not found | 5,805 raw and 27,168 augmented Tomato entries in Afnan archive assessment; two cross-class exact-content conflict groups | 1,609 images; six severity stages; seven exact duplicate groups, including two visually confirmed cross-stage conflicts | 100 RGB images and 100 masks; one dimension mismatch; one exact duplicate RGB pair with different masks |
 | Temporal evidence | Four inspected scans map to four pots; complete longitudinal tracking across pots, leaves, and dates has not been verified; future-holdout design not established | Publication reports 18 dates; local `SWIR_data.csv` is aggregate collection metadata | No verified biological longitudinal structure | Filename patterns suggest repeated observation groups; biological identities unconfirmed | Temporal and biological grouping not verified |
 | Calibration/quality | Not established as calibrated reflectance | Calibration/reference correspondence not verified in archive | 4,084 unique exact Train-Test shared contents (4,085 matching file pairs); label conflicts and separate dHash similarity concerns | Seven exact duplicate groups; two cross-stage pairs visually confirmed; correct severity labels unresolved | Binary values 0 and 255 verified; intended rust/non-rust classes documented, numeric mapping unresolved; one dimension mismatch and different masks for identical RGB images |
 | Current suitability | Conditional descriptive analysis only; classification requires further validation | Conditional metadata/annotation review and descriptive intensity analysis; reflectance interpretation and training not approved | Conditional exploratory five-class classification; supplied Test partition unsuitable for independent evaluation | Conditional exploratory six-stage severity classification; duplicate-label conflicts and biological grouping unresolved | Conditional exploratory segmentation; annotation, biological-independence and asset-rights issues unresolved |
@@ -39,7 +40,7 @@ VNIR and SWIR should be assessed independently first. They cover different wavel
 ### 4.1 Evidence available
 
 Hiba's VNIR progress report (2026-11-25) documents the following:
-- Each inspected scan has 1,370 lines, 1,024 spatial samples, and 216 spectral bands. The four inspected scans cover ten leaves and 272,912 annotated pixel observations; these counts do not represent independent biological samples.
+- Each inspected scan has 1,370 lines, 1,024 spatial samples per line, and 216 spectral bands. The four inspected scans cover ten leaves and 272,912 annotated pixel observations; these counts do not represent independent biological samples.
 - Ten leaf annotation files were examined.
 - The pixel-level table has 272,912 rows and 220 columns: 216 spectral-band columns plus four metadata columns.
 - Band correlations and smoothing were explored.
@@ -106,7 +107,7 @@ Evidence considered includes:
 1. Fahma's independent source-based investigation in `docs/RGB_DATASET_INDEPENDENT_INVESTIGATION_FAHMA.md`.
 2. Afnan's RGB Dataset Suitability Assessment dated 27-29 November 2026, together with its four supporting RGB verification reports, reviewed separately.
 
-The later archive-level findings are attributed to Afnan's reports; they are not represented as independent local inspections performed by Fahma. Afnan's source reports have not yet been integrated into this repository.
+The later archive-level findings are attributed to Afnan's reports; they are not represented as independent local inspections performed by Fahma. Afnan's archive-level findings have been incorporated into this comparison. Her original assessment and four supporting RGB verification reports may still require separate integration into this repository.
 
 These RGB datasets represent different crops, diseases, annotation structures, and research tasks. They are not interchangeable with the Wheat Septoria hyperspectral dataset.
 
@@ -272,7 +273,7 @@ Do not display disease prediction, forecasting, reflectance-derived outputs, or 
 1. `PROJECT_OVERVIEW.md` calls the dataset selected but still pending validation; keep this status explicit.
 2. The overview's published counts (3,326 leaves, 1,175 VNIR and 1,175 SWIR images, 18 dates) must not be confused with locally inspected annotation counts.
 3. Readiness checklist SWIR status should be reconciled with the completed SWIR investigation report.
-4. RGB findings are summarized in this comparison with explicit attribution to Fahma's preliminary source review and Afnan's archive-level assessment. Afnan's original assessment and supporting reports have not yet been integrated into the Fahma branch. If these reports are added, preserve their original source attribution and distinguish them from Fahma's own investigation.
+4. RGB findings from Afnan's archive-level assessment have been incorporated into this comparison and are distinguished from Fahma's preliminary source review. Afnan's original assessment and supporting reports may still require separate integration into the Fahma branch, preserving their original source attribution.
 5. Project title and objectives use forecasting language; ensure the project overview and objectives explicitly state that forecasting is not currently demonstrated.
 6. Proposed models (Random Forest, SVM, 3D-CNN, Vision Transformer) are not completed experiments. Select models only after sample unit, data shape, sample size, labels, and compute suitability are established for each task.
 7. Ensure the comparison, experimental design, checklist, dataset research, VNIR report, SWIR report, RGB reports, tracker, and application all use consistent "verified/reported/inferred/unresolved" terminology.
