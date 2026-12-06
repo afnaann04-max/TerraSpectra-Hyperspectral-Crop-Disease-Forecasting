@@ -122,9 +122,10 @@ st.markdown("""
 """)
 
 st.info(
-    "These models are candidates listed in the proposed evaluation plan. "
-    "They are not approved for implementation yet. No model training or "
-    "performance results are currently claimed."
+    "These models are candidates listed in the proposed evaluation plan only. "
+    "They are not approved implementations. Preprocessing, model development "
+    "and evaluation are conditional future stages, subject to readiness gates "
+    "and explicit scientific approval. No training or performance results are claimed."
 )
 
 st.warning(
@@ -236,10 +237,10 @@ st.header("7. Current Methodology Status")
 status = {
     "Dataset investigation": "Initial investigation documented",
     "Metadata analysis": "Initial findings documented; verification ongoing",
-    "Data validation": "Partial dataset-specific checks completed",
-    "Preprocessing": "Not started",
-    "Model development": "Not started",
-    "Model evaluation": "Not started"
+    "Data validation": "Selected archive, metadata and annotation checks completed; complete dataset validation not achieved",
+    "Preprocessing": "Conditional future stage; not started or approved",
+    "Model development": "Conditional future stage; not started or approved",
+    "Model evaluation": "Conditional future stage; not started or approved"
 }
 
 for task, state in status.items():
@@ -248,10 +249,12 @@ for task, state in status.items():
     col2.write(state)
 
 st.warning(
-    "Dataset investigations and selected validation checks have been "
-    "documented. However, dataset readiness and biological sample "
+    "Dataset investigations and selected archive, metadata and annotation "
+    "checks have been documented. These checks do not constitute complete "
+    "dataset validation. Dataset readiness, labels and biological sample "
     "independence have not been fully established. Preprocessing, model "
-    "training and model evaluation have not been completed."
+    "development and evaluation remain conditional future stages; they "
+    "have not been completed or approved."
 )
 
 st.error(
@@ -259,4 +262,4 @@ st.error(
     "forecasting performance are currently available."
 )
 
-st.caption("TerraSpectra | Research Methodology | Research status: 5 December 2026")
+st.caption("TerraSpectra | Research Methodology | Research status: 6 December 2026")

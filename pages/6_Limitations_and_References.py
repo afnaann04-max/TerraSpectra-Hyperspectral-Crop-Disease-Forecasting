@@ -278,12 +278,35 @@ st.write(
     "in the TerraSpectra GitHub repository. Click a document to view it."
 )
 
-github_docs_url = (
+github_base = (
     "https://github.com/afnaann04-max/"
-    "TerraSpectra-Hyperspectral-Crop-Disease-Forecasting/"
-    "blob/Afnan/docs/"
+    "TerraSpectra-Hyperspectral-Crop-Disease-Forecasting"
 )
+afnan_docs_url = f"{github_base}/blob/Afnan/docs/"
+external_research_references = [
+    (
+        "VNIR Progress Report (25 November 2026) — Hiba branch",
+        f"{github_base}/blob/Hiba/docs/VNIR_PROGRESS_REPORT_2026-11-25.md"
+    ),
+    (
+        "SWIR Dataset Access Investigation (26 November 2026) — Fahma branch",
+        f"{github_base}/blob/Fahma/docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md"
+    ),
+    (
+        "Consolidated Dataset Suitability Comparison — Afnan branch",
+        f"{afnan_docs_url}CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md"
+    ),
+    (
+        "Final Experimental Design — Afnan branch",
+        f"{afnan_docs_url}FINAL_EXPERIMENTAL_DESIGN.md"
+    ),
+]
 
+st.subheader("Latest scientific review documents")
+for label, url in external_research_references:
+    st.markdown(f"- [{label}]({url})")
+
+st.subheader("Dataset-specific investigation and verification documents")
 internal_references = [
     "RGB_DATASET_SUITABILITY_ASSESSMENT.md",
     "NWRD_WHEAT_RUST_SOURCE_VERIFICATION.md",
@@ -298,7 +321,7 @@ internal_references = [
 ]
 
 for reference in internal_references:
-    link = f"{github_docs_url}{reference}"
+    link = f"{afnan_docs_url}{reference}"
     st.markdown(f"- [`{reference}`]({link})")
 
 # --------------------------------------------------
@@ -342,11 +365,11 @@ st.divider()
 st.error("""
 **Current research status**
 
-TerraSpectra is in the dataset investigation and application
-development stage.
+Initial application development, scientific content integration and deployment
+are completed. Application validation and review are in progress.
 
-Model training, validated disease classification performance
-and disease forecasting results are not yet available.
+Model training, validated predictions, forecasting and multimodal fusion
+are not currently available or approved.
 """)
 
-st.caption("TerraSpectra | Limitations & References | Research status: 5 December 2026")
+st.caption("TerraSpectra | Limitations & References | Research status: 6 December 2026")

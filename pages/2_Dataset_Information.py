@@ -1,6 +1,6 @@
 
-import streamlit as st
 import pandas as pd
+import streamlit as st
 
 st.set_page_config(
     page_title="Dataset Information | TerraSpectra",
@@ -211,7 +211,7 @@ with vnir_tab:
         "scans. Neither is an independent biological sample count."
     )
 
-    st.subheader("Inspected scan-to-pot mappings")
+    st.subheader("Four inspected VNIR scan-to-pot mappings")
     st.dataframe(pd.DataFrame({
         "Scan ID": ["01_D", "04_D", "07_D", "10_D"],
         "Treatment": ["Infected", "Non-infected", "Infected", "Non-infected"],
@@ -316,6 +316,6 @@ with swir_tab:
 
 st.divider()
 st.caption(
-    "TerraSpectra | Dataset Information | Research status: 5 December 2026. "
+    "TerraSpectra | Dataset Information | Research status: 6 December 2026. "
     "Findings remain subject to further verification."
 )

@@ -97,7 +97,7 @@ vnir_col, swir_col = st.columns(2)
 with vnir_col:
     st.markdown("**VNIR — additional evidence**")
     st.metric("Spectral bands", "216")
-    st.metric("Reported annotated pixel samples", "272,912")
+    st.metric("Reported annotated pixel observations", "272,912")
     st.caption(
         "1,024 is the spatial-sample count per inspected scan; 272,912 is the "
         "annotated pixel-observation count. Neither is an independent biological sample count."
@@ -157,6 +157,9 @@ with st.expander("CCMT Tomato — detailed findings"):
     - The archive investigation reports 5,805 raw Tomato entries and 27,168
       augmented entries (21,723 Train and 5,445 Test).
     - 4,084 unique image contents were shared between Train and Test by exact SHA-256 hash.
+    - These correspond to 4,085 matching Train-Test file pairs because one shared
+      content hash has multiple Train files; unique contents and file pairs are
+      different counting units.
     - Two exact-content cross-class label-conflict groups were identified.
     - 4,771 raw entries had exact augmented matches; 1,034 did not.
     - Publication counts differ from inspected archive counts; the discrepancy remains unresolved.
@@ -181,7 +184,10 @@ with st.expander("NWRD Wheat Rust — detailed findings"):
     - Masks contain grayscale pixel values 0 and 255, but the exact semantic class mapping remains unresolved.
     - One exact duplicate RGB pair exists in the training partition; the corresponding masks differ.
     - Biological independence has not been established.
-    - Licence evidence conflicts between the catalogue and dataset record; redistribution rights require clarification.
+    - Licence evidence conflicts: the NLM catalogue lists CC BY 4.0, while the
+      Zenodo dataset record does not clearly establish the same licence for the
+      archive. The GitHub code licence does not establish rights for dataset
+      assets; confirm the dataset-specific licence before redistribution.
     """)
 
 st.warning(
@@ -264,4 +270,4 @@ st.info(
     "experimental design prepared on 2–3 December 2026. It records research "
     "recommendations, not completed model experiments."
 )
-st.caption("TerraSpectra | Dataset Comparison | Research status: 5 December 2026")
+st.caption("TerraSpectra | Dataset Comparison | Research status: 6 December 2026")

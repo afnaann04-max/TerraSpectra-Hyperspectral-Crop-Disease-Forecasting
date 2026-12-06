@@ -202,7 +202,7 @@ with status_col1:
     st.markdown("""
     <div class="status-card">
         <h4>Research</h4>
-        <p>Dataset investigation and documentation are ongoing.</p>
+        <p>Dataset investigation and documentation are ongoing; application validation and review are in progress.</p>
     </div>
     """, unsafe_allow_html=True)
 

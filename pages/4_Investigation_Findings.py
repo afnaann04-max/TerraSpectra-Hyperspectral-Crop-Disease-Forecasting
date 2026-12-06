@@ -184,6 +184,10 @@ rice_duplicates = pd.DataFrame({
 })
 
 st.dataframe(rice_duplicates, width="stretch", hide_index=True)
+st.write(
+    "Seven exact duplicate groups were identified: five same-stage groups "
+    "and two cross-stage groups."
+)
 
 st.markdown("""
 **Dataset information**
@@ -378,16 +382,13 @@ limitations = [
     "Classification requires a defensible independent biological unit, valid labels, adequate group counts and an approved group-aware split.",
     "Forecasting requires longitudinal identity, a defined future target and a time-aware evaluation design.",
     "Multimodal fusion requires verified paired biological units, compatible labels and acquisition timing, and modality-specific provenance.",
-    "No validated disease prediction, forecasting or model-performance results are available."
 ]
 
 for item in limitations:
     st.markdown(f"- {item}")
 
 st.error(
-    "No validated disease prediction or forecasting performance results are "
-    "reported by these investigations. Do not present exploratory findings as "
-    "validated biomarkers or model results."
+    "Do not present exploratory findings as validated biomarkers or model results."
 )
 
 st.info(
@@ -396,4 +397,4 @@ st.info(
     "the documented dataset-specific archive investigations."
 )
 
-st.caption("TerraSpectra | Investigation Findings | Research status: 5 December 2026")
+st.caption("TerraSpectra | Investigation Findings | Research status: 6 December 2026")
