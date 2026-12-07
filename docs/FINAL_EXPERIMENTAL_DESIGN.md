@@ -1,7 +1,7 @@
 # TerraSpectra — Final Experimental Design
 
 **Prepared:** 3 December 2026
-**Last revised:** 6 December 2026
+**Last revised:** 7 December 2026
 **Status:** Recommended staged design; not evidence that experiments have been completed.
 **Related document:** `docs/CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md`
 
@@ -46,11 +46,19 @@ The four inspected scans map as follows: 01_D — infected, EPO_68, pot 1; 04_D 
 The report records 7,559 baseline missing values and 8,282 NaN values in the corrected NPZ, including 723 corresponding to raw ignore value 4095. Corrected-NPZ processing provenance is incomplete. These values require documented handling before any future experiment.
 
 ### 3.2 SWIR
-Use the investigation in `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md`. The inspected archive contains 279 leaf metadata records and 259 coordinate CSVs, with 20 expected annotation CSV IDs not located. The report identifies a scan-folder anomaly and unresolved reflectance-reference correspondence.
+Use the investigation in `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md`. The inspected archive contains 279 leaf metadata records and 259 leaf-coordinate CSVs. Twenty expected coordinate CSV IDs were not found in the inspected archive; the individual IDs remain unreconciled. This is an annotation-file gap and does not establish that 20 scans or leaves are missing.
 
-Permitted now: read-only metadata/annotation validation and carefully labeled descriptive EDA of archived dark-current-corrected intensity values.
+The 96 inspected scan IDs matched 96 pot-side metadata groups. This correspondence does not establish 96 independent biological units or complete leaf-level tracking. Biological grouping and the relationship between scans, pot-sides, leaves, and observation dates remain unresolved.
 
-Not permitted by this design until evidence is resolved: reflectance claims/transformation, approved preprocessing/features, model training, or forecasting.
+Dimensional checks support an inferred coordinate order of column 1 = line/vertical and column 2 = sample/horizontal: this interpretation produces zero out-of-bounds coordinates across all 259 CSV files, whereas the reverse interpretation produces 37 out-of-bounds rows in `24_G_leaf3`. The official CSV column meanings and order remain unconfirmed. No CSV values were modified.
+
+A folder-placement anomaly affects scan `18_D`: its raw `.hyspex`, header `.hdr`, and JPG files are located under `18_G`, while the three `18_D` leaf-coordinate CSV files are located under `18_D`. The reason for this discrepancy remains unresolved.
+
+The publication describes reflectance calculation using dark and Spectralon SRS99 white reference measurements. The inspected archived `.hyspex` files were described as dark-current-corrected intensity. `CalibAvailable=1` and 200 background frames do not establish that the required reference measurements and calibration procedure are available and linked to the archived scans. Reflectance status and calibration provenance therefore remain unresolved.
+
+Permitted now: read-only metadata/annotation validation and carefully labeled descriptive EDA of archived dark-current-corrected intensity values, without treating them as verified reflectance.
+
+Not permitted by this design until evidence is resolved: reflectance claims or transformation, approved preprocessing or feature extraction, model training, or forecasting.
 
 ### 3.3 RGB
 

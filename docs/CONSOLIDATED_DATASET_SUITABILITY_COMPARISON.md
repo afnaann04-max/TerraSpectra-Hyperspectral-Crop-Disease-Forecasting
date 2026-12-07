@@ -1,7 +1,7 @@
 # TerraSpectra — Consolidated Dataset Suitability Comparison
 
 **Prepared:** 2 December 2026
-**Last revised:** 6 December 2026
+**Last revised:** 7 December 2026
 **Purpose:** Consolidate available VNIR, SWIR, and RGB evidence and recommend a scientifically defensible project scope.  
 **Status:** Evidence review and recommendation; not a record of completed model experiments.
 
@@ -74,10 +74,10 @@ The SWIR investigation reports:
 - `Data_description.csv`: 279 leaf metadata records; 48 pots; 96 pot-side groups; genotypes EPO_67/EPO_68; treatments Infected/Non-infected; confidence levels 1/2.
 - Treatment counts reported in the investigation: 139 infected and 140 non-infected metadata leaves; confidence 1: 246; confidence 2: 33.
 - `SWIR_data.csv` contains aggregate collection counts by pot/date/side; blanks and `NA` have different documented meanings.
-- 96 scan IDs matched 96 pot-side metadata groups.
-- 259 leaf-coordinate CSVs were found for 279 leaf metadata records; 20 expected coordinate CSVs were not found in the inspected archive.
-- A folder-placement anomaly was found for scan `18_D`.
-- Coordinate order was corrected according to the publication: column 1 is vertical/line and column 2 horizontal/sample. The earlier out-of-range finding was corrected; `24_G_leaf3` had zero out-of-range coordinates under the documented convention.
+- 96 scan IDs matched 96 pot-side metadata groups. This is scan-to-pot-side correspondence, not evidence of 96 independent biological units or complete leaf-level tracking.
+- 259 leaf-coordinate CSVs were found for 279 leaf metadata records; 20 expected coordinate CSVs were not found in the inspected archive; the individual IDs remain unreconciled.
+- A folder-placement anomaly affects scan `18_D`: its raw `.hyspex`, header `.hdr`, and JPG files are under `18_G`, while its three leaf-coordinate CSV files are under `18_D`. The reason remains unresolved.
+- Dimensional checks support an inferred coordinate order of column 1 = line/vertical and column 2 = sample/horizontal. This interpretation produces zero out-of-bounds coordinates across all 259 CSV files, whereas the reverse interpretation produces 37 out-of-bounds rows in `24_G_leaf3`. The official CSV column meanings and order remain unconfirmed. No CSV values were modified.
 
 ### 5.2 Calibration and reflectance caution
 
