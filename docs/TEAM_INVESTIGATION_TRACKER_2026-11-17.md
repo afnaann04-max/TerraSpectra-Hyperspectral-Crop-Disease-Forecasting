@@ -1075,3 +1075,62 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - The revised documents' repository integration and Afnan's outstanding implementation tasks remain unverified.
 - No new dataset investigation, preprocessing, model training or experiment is claimed.
 - No validated prediction capability or final scientific approval is claimed.
+
+## 16. Daily progress update - 7 December 2026
+
+### 16.1 Fahma's SWIR and scientific documentation progress
+- Fahma reported that she completed the documentation corrections assigned for 7 December 2026.
+- Fahma reported updating `docs/CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md`.
+- Fahma reported updating `docs/FINAL_EXPERIMENTAL_DESIGN.md`.
+- The SWIR coordinate-order inference has been clarified in the revised documentation.
+- The documented scan-to-pot-side correspondence and biological grouping details have been revisited.
+- The 20 leaf IDs for which coordinate CSV files were not located are explicitly documented as an unresolved annotation/metadata issue.
+- The `18_D` and `18_G` folder-placement inconsistency remains recorded as a limitation.
+- The revised documents clarify that SWIR calibration and reflectance provenance have not been established.
+- Fahma reported that the latest changes were committed as `5092652`, with commit message `docs: finalize SWIR evidence and experimental design`.
+- Fahma reported that the `Fahma` branch was pushed successfully and synchronized with `origin/Fahma`.
+- The commit ID, remote branch state and revised document contents are recorded as teammate-reported; Hiba has not independently inspected the commit or retrieved the revised files in this update.
+
+### 16.2 Remaining scientific review and application responsibilities
+- Fahma reported that her remaining task is to review Afnan's revised six-page Streamlit application once the updates are available.
+- Fahma's final scientific feedback on the revised application remains pending.
+- Any remaining scientific corrections identified during that review must be communicated to Afnan.
+- The application review must continue to check the scientific accuracy of dataset descriptions, comparison findings, methodology, limitations and references.
+- No final scientific approval of the revised application is claimed by this update.
+
+### 16.3 Afnan's application and RGB work status
+- Afnan's previously shared handover reported the six-page Streamlit application and supporting RGB documentation updates.
+- The previously reported Afnan handover identified branch `Afnan` and commit `fa64ed3`.
+- No new Afnan progress update or new application commit ID was supplied for this 7 December tracker entry.
+- Hiba has not independently verified a newer Afnan commit, the latest application source, or the live deployment as part of this update.
+- Fahma's final review of the revised application remains outstanding.
+- Application corrections, complete page-by-page verification and deployment verification must not be marked complete without further evidence.
+- Existing RGB findings and CCMT Train-Test overlap limitations remain subject to the evidence and documentation already recorded in the earlier tracker sections.
+- No new RGB dataset investigation or model-development activity is claimed by this update.
+
+### 16.4 Hiba's coordination and central Git status
+- Hiba received Fahma's 7 December progress report and recorded the reported completion of the two scientific documents.
+- Hiba inspected the local repository status and confirmed that the current branch is `Hiba`.
+- The local Hiba branch is synchronized with `origin/Hiba` at the time of inspection.
+- The latest confirmed local and remote Hiba commit at the time of inspection is `a423fdd`, with commit message `docs: record scientific review and application follow-up for 6 December 2026`.
+- The working tree was clean before preparing this 7 December tracker update.
+- The earlier Section 15 reference to `1531deb` describes the previous tracker state; `a423fdd` is the subsequently confirmed Hiba commit.
+- No Fahma or Afnan branch has been merged.
+- No teammate-owned application or scientific document has been modified by Hiba as part of this update.
+- Hiba's work for this entry is coordination and tracker maintenance; no additional dataset investigation is claimed.
+
+### 16.5 Current project status and safeguards
+- Fahma's completion of the two documentation updates is reported by Fahma and remains subject to independent repository verification.
+- Fahma's final scientific review of Afnan's revised application remains pending.
+- Afnan's latest application corrections and deployment status have not been independently verified in this update.
+- No final dataset approval or final experimental approval is created by this update.
+- Model training, independent model evaluation, validated disease prediction, disease forecasting and multimodal fusion are not claimed as completed.
+- Biological grouping and leakage-prevention requirements remain essential to any future experiment.
+- The final project deadline remains 10 December 2026.
+
+### 16.6 Status of this update
+- This entry records Fahma's progress as reported in her 7 December message and Hiba's locally verified Git status.
+- Fahma's commit `5092652` and the reported synchronization of `Fahma` with `origin/Fahma` have not been independently verified by Hiba.
+- The revised Fahma documents have not yet been independently retrieved and compared against the repository in this update.
+- No new dataset investigation, preprocessing, model training, independent evaluation or experiment is claimed.
+- No final application approval, deployment verification or validated prediction capability is claimed.
