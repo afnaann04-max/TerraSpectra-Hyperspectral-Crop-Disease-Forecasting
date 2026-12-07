@@ -1,0 +1,887 @@
+MAIZE RAW DATA - CROSS-CLASS EXACT DUPLICATES
+======================================================================
+Total conflicting groups: 220
+
+
+GROUP 1
+Class: healthy | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/healthy/healthy3_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot519_.jpg
+
+GROUP 2
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight1011_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot1240_.jpg
+
+GROUP 3
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight146_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot93_.jpg
+
+GROUP 4
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight145_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot90_.jpg
+
+GROUP 5
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight14_.jpg
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight17_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot6_.jpg
+
+GROUP 6
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight18_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot7_.jpg
+
+GROUP 7
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight206_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot115_.jpg
+
+GROUP 8
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight21_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot8_.jpg
+
+GROUP 9
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight273_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot216_.jpg
+
+GROUP 10
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight283_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot312_.jpg
+
+GROUP 11
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight282_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus202_.jpg
+
+GROUP 12
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight284_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus205_.jpg
+
+GROUP 13
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight285_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus208_.jpg
+
+GROUP 14
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight287_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus211_.jpg
+
+GROUP 15
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight292_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot327_.jpg
+
+GROUP 16
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight293_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot328_.jpg
+
+GROUP 17
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight303_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot348_.jpg
+
+GROUP 18
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight30_.jpg
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight33_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot9_.jpg
+
+GROUP 19
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight315_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot350_.jpg
+
+GROUP 20
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight314_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot349_.jpg
+
+GROUP 21
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight322_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot356_.jpg
+
+GROUP 22
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight324_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot357_.jpg
+
+GROUP 23
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight325_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot358_.jpg
+
+GROUP 24
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight326_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot359_.jpg
+
+GROUP 25
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight327_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot360_.jpg
+
+GROUP 26
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight328_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot362_.jpg
+
+GROUP 27
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight330_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot364_.jpg
+
+GROUP 28
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight337_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus314_.jpg
+
+GROUP 29
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight338_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus317_.jpg
+
+GROUP 30
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight339_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus318_.jpg
+
+GROUP 31
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight342_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus321_.jpg
+
+GROUP 32
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight357_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot380_.jpg
+
+GROUP 33
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight358_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot381_.jpg
+
+GROUP 34
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight359_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot382_.jpg
+
+GROUP 35
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight361_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot383_.jpg
+
+GROUP 36
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight369_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot385_.jpg
+
+GROUP 37
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight36_.jpg
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight39_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot10_.jpg
+
+GROUP 38
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight372_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot386_.jpg
+
+GROUP 39
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight373_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot387_.jpg
+
+GROUP 40
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight374_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot388_.jpg
+
+GROUP 41
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight376_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot389_.jpg
+
+GROUP 42
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight407_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot390_.jpg
+
+GROUP 43
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight416_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot391_.jpg
+
+GROUP 44
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight41_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot11_.jpg
+
+GROUP 45
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight423_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot392_.jpg
+
+GROUP 46
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight428_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot393_.jpg
+
+GROUP 47
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight429_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot394_.jpg
+
+GROUP 48
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight430_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus327_.jpg
+
+GROUP 49
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight48_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot12_.jpg
+
+GROUP 50
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight51_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot13_.jpg
+
+GROUP 51
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight545_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot410_.jpg
+
+GROUP 52
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight554_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot426_.jpg
+
+GROUP 53
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight555_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot427_.jpg
+
+GROUP 54
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight556_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot428_.jpg
+
+GROUP 55
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight557_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot429_.jpg
+
+GROUP 56
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight558_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot430_.jpg
+
+GROUP 57
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight559_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot431_.jpg
+
+GROUP 58
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight560_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot432_.jpg
+
+GROUP 59
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight576_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot443_.jpg
+
+GROUP 60
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight578_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot445_.jpg
+
+GROUP 61
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight579_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot446_.jpg
+
+GROUP 62
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight580_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot447_.jpg
+
+GROUP 63
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight582_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot449_.jpg
+
+GROUP 64
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight581_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot448_.jpg
+
+GROUP 65
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight583_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot450_.jpg
+
+GROUP 66
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight584_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot451_.jpg
+
+GROUP 67
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight585_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot452_.jpg
+
+GROUP 68
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight588_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot455_.jpg
+
+GROUP 69
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight589_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot456_.jpg
+
+GROUP 70
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight60_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot47_.jpg
+
+GROUP 71
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight63_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot48_.jpg
+
+GROUP 72
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight651_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot581_.jpg
+
+GROUP 73
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight653_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot582_.jpg
+
+GROUP 74
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight687_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot661_.jpg
+
+GROUP 75
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight689_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot667_.jpg
+
+GROUP 76
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight691_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot669_.jpg
+
+GROUP 77
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight690_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot668_.jpg
+
+GROUP 78
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight692_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot670_.jpg
+
+GROUP 79
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight693_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot681_.jpg
+
+GROUP 80
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight699_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot691_.jpg
+
+GROUP 81
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight700_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot692_.jpg
+
+GROUP 82
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight701_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot693_.jpg
+
+GROUP 83
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight702_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot694_.jpg
+
+GROUP 84
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight708_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot696_.jpg
+
+GROUP 85
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight707_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot695_.jpg
+
+GROUP 86
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight737_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot820_.jpg
+
+GROUP 87
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight738_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot821_.jpg
+
+GROUP 88
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight739_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot822_.jpg
+
+GROUP 89
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight740_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus566_.jpg
+
+GROUP 90
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight741_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus567_.jpg
+
+GROUP 91
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight742_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus568_.jpg
+
+GROUP 92
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight748_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus569_.jpg
+
+GROUP 93
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight750_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus570_.jpg
+
+GROUP 94
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight769_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus571_.jpg
+
+GROUP 95
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight772_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus572_.jpg
+
+GROUP 96
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight773_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus573_.jpg
+
+GROUP 97
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight775_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus574_.jpg
+
+GROUP 98
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight778_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus575_.jpg
+
+GROUP 99
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight781_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus576_.jpg
+
+GROUP 100
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight784_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot823_.jpg
+
+GROUP 101
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight787_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot824_.jpg
+
+GROUP 102
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight790_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot825_.jpg
+
+GROUP 103
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight791_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot826_.jpg
+
+GROUP 104
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight793_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot827_.jpg
+
+GROUP 105
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight794_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot828_.jpg
+
+GROUP 106
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight797_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot829_.jpg
+
+GROUP 107
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight799_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot830_.jpg
+
+GROUP 108
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight801_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot831_.jpg
+
+GROUP 109
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight807_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot836_.jpg
+
+GROUP 110
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight809_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot837_.jpg
+
+GROUP 111
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight812_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot838_.jpg
+
+GROUP 112
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight815_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot844_.jpg
+
+GROUP 113
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight817_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot846_.jpg
+
+GROUP 114
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight816_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot845_.jpg
+
+GROUP 115
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight819_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot847_.jpg
+
+GROUP 116
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight822_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot848_.jpg
+
+GROUP 117
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight824_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot849_.jpg
+
+GROUP 118
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight826_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot850_.jpg
+
+GROUP 119
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight828_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot851_.jpg
+
+GROUP 120
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight831_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot852_.jpg
+
+GROUP 121
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight832_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot853_.jpg
+
+GROUP 122
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight833_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot854_.jpg
+
+GROUP 123
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight834_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot855_.jpg
+
+GROUP 124
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight835_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot856_.jpg
+
+GROUP 125
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight836_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot857_.jpg
+
+GROUP 126
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight870_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus596_.jpg
+
+GROUP 127
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight872_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot863_.jpg
+
+GROUP 128
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight873_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot864_.jpg
+
+GROUP 129
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight871_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus597_.jpg
+
+GROUP 130
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight874_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot865_.jpg
+
+GROUP 131
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight876_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot866_.jpg
+
+GROUP 132
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight877_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot867_.jpg
+
+GROUP 133
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight878_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot868_.jpg
+
+GROUP 134
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight879_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot869_.jpg
+
+GROUP 135
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight880_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot871_.jpg
+
+GROUP 136
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight881_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot872_.jpg
+
+GROUP 137
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight882_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot873_.jpg
+
+GROUP 138
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight883_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot874_.jpg
+
+GROUP 139
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight884_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot875_.jpg
+
+GROUP 140
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight885_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot876_.jpg
+
+GROUP 141
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight886_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot877_.jpg
+
+GROUP 142
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight887_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot878_.jpg
+
+GROUP 143
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight888_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot884_.jpg
+
+GROUP 144
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight88_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot58_.jpg
+
+GROUP 145
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight889_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot885_.jpg
+
+GROUP 146
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight891_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot887_.jpg
+
+GROUP 147
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight890_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot886_.jpg
+
+GROUP 148
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight892_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus624_.jpg
+
+GROUP 149
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight893_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus625_.jpg
+
+GROUP 150
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight894_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot890_.jpg
+
+GROUP 151
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight895_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot891_.jpg
+
+GROUP 152
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight896_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot892_.jpg
+
+GROUP 153
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight897_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot893_.jpg
+
+GROUP 154
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight898_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot894_.jpg
+
+GROUP 155
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight899_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot895_.jpg
+
+GROUP 156
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight900_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot896_.jpg
+
+GROUP 157
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight901_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot897_.jpg
+
+GROUP 158
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight903_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot899_.jpg
+
+GROUP 159
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight902_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot898_.jpg
+
+GROUP 160
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight905_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot901_.jpg
+
+GROUP 161
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight904_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot900_.jpg
+
+GROUP 162
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight906_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot902_.jpg
+
+GROUP 163
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight907_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot903_.jpg
+
+GROUP 164
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight908_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot904_.jpg
+
+GROUP 165
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight909_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot905_.jpg
+
+GROUP 166
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight910_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot906_.jpg
+
+GROUP 167
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight911_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot907_.jpg
+
+GROUP 168
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight914_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot910_.jpg
+
+GROUP 169
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight915_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot912_.jpg
+
+GROUP 170
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight916_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot913_.jpg
+
+GROUP 171
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight917_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot914_.jpg
+
+GROUP 172
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight919_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot916_.jpg
+
+GROUP 173
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight918_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot915_.jpg
+
+GROUP 174
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight922_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot919_.jpg
+
+GROUP 175
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight921_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot918_.jpg
+
+GROUP 176
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight920_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot917_.jpg
+
+GROUP 177
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight923_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot920_.jpg
+
+GROUP 178
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight924_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot921_.jpg
+
+GROUP 179
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight925_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot922_.jpg
+
+GROUP 180
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight936_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot923_.jpg
+
+GROUP 181
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight937_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus705_.jpg
+
+GROUP 182
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight939_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus707_.jpg
+
+GROUP 183
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight938_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus706_.jpg
+
+GROUP 184
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight942_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus710_.jpg
+
+GROUP 185
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight940_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus708_.jpg
+
+GROUP 186
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight941_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus709_.jpg
+
+GROUP 187
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight943_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus711_.jpg
+
+GROUP 188
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight948_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot939_.jpg
+
+GROUP 189
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight949_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot940_.jpg
+
+GROUP 190
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight950_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot941_.jpg
+
+GROUP 191
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight952_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot943_.jpg
+
+GROUP 192
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight951_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot942_.jpg
+
+GROUP 193
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight953_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot944_.jpg
+
+GROUP 194
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight954_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot945_.jpg
+
+GROUP 195
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight961_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot966_.jpg
+
+GROUP 196
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight962_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot967_.jpg
+
+GROUP 197
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight963_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot968_.jpg
+
+GROUP 198
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight964_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot971_.jpg
+
+GROUP 199
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight981_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot975_.jpg
+
+GROUP 200
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight982_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot976_.jpg
+
+GROUP 201
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight985_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot977_.jpg
+
+GROUP 202
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight990_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot1064_.jpg
+
+GROUP 203
+Class: leaf blight | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf blight/leaf blight999_.jpg
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot1229_.jpg
+
+GROUP 204
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot21_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus45_.jpg
+
+GROUP 205
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot40_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus74_.jpg
+
+GROUP 206
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot589_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus525_.jpg
+
+GROUP 207
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot588_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus524_.jpg
+
+GROUP 208
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot628_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus539_.jpg
+
+GROUP 209
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot627_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus538_.jpg
+
+GROUP 210
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot664_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus541_.jpg
+
+GROUP 211
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot663_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus540_.jpg
+
+GROUP 212
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot665_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus542_.jpg
+
+GROUP 213
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot666_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus543_.jpg
+
+GROUP 214
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot679_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus544_.jpg
+
+GROUP 215
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot680_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus545_.jpg
+
+GROUP 216
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot707_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus559_.jpg
+
+GROUP 217
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot862_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus583_.jpg
+
+GROUP 218
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot880_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus598_.jpg
+
+GROUP 219
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot888_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus634_.jpg
+
+GROUP 220
+Class: leaf spot | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/leaf spot/leaf spot889_.jpg
+Class: streak virus | File: Dataset for Crop Pest and Disease Detection/Raw Data/CCMT Dataset/Maize/streak virus/streak virus635_.jpg
