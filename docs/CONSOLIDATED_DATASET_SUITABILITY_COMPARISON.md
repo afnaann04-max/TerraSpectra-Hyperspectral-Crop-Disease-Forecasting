@@ -1,7 +1,7 @@
 # TerraSpectra — Consolidated Dataset Suitability Comparison
 
 **Prepared:** 2 December 2026
-**Last revised:** 7 December 2026
+**Last revised:** 8 December 2026
 **Purpose:** Consolidate available VNIR, SWIR, and RGB evidence and recommend a scientifically defensible project scope.  
 **Status:** Evidence review and recommendation; not a record of completed model experiments.
 
