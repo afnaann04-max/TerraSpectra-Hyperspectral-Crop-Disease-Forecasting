@@ -922,3 +922,37 @@ The final assessment did not:
 
 **Final assessment date:** 29 November 2026
 **Prepared by:** Member 3 - RGB Dataset Investigation
+## 12. Final Tomato Visual Similarity Follow-up - 8 December 2026
+
+A visual review was completed for the 13 closest cross-class candidate pairs identified by the supplementary dHash analysis.
+
+### Visual Review Findings
+
+| Finding | Result |
+|---|---:|
+| Cross-class candidate pairs reviewed | 13 |
+| Strong visual matches | 12 |
+| Uncertain visual match | 1 |
+
+The contact sheets are available in `reports/ccmt_hash_overlap/`:
+- `tomato_cross_class_review_1.jpg`
+- `tomato_cross_class_review_2.jpg`
+- `tomato_cross_class_review_3.jpg`
+- `tomato_cross_class_review_4.jpg`
+
+### Interpretation
+
+Twelve candidate pairs appeared to show strong visual similarity, while one pair remained uncertain.
+
+These findings are based on selected perceptual-hash candidates. They do not establish 12 independent duplicate images or prove that every pair represents the same original photograph.
+
+The findings provide additional evidence of potential cross-class similarity and label inconsistency. No image labels were changed, and no original images were modified.
+
+### Updated Recommendation
+
+The supplied CCMT Train-Test split remains unsuitable for independent evaluation because of the previously verified exact-content overlap.
+
+The supplementary visual findings reinforce the need for careful content grouping and label review before considering a new split.
+
+**Investigation status:** Visual review of all 13 selected cross-class candidates completed. Biological independence and correct disease labels remain unresolved.
+
