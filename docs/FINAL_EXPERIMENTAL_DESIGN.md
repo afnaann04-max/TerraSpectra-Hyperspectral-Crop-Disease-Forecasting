@@ -46,7 +46,9 @@ The four inspected scans map as follows: 01_D — infected, EPO_68, pot 1; 04_D 
 The report records 7,559 baseline missing values and 8,282 NaN values in the corrected NPZ, including 723 corresponding to raw ignore value 4095. Corrected-NPZ processing provenance is incomplete. These values require documented handling before any future experiment.
 
 ### 3.2 SWIR
-Use the investigation in `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md`. The inspected archive contains 279 leaf metadata records and 259 leaf-coordinate CSVs. Twenty expected coordinate CSV IDs were not found in the inspected archive; the individual IDs remain unreconciled. This is an annotation-file gap and does not establish that 20 scans or leaves are missing.
+Use the investigation in `docs/SWIR_DATASET_ACCESS_INVESTIGATION_2026-11-26.md`. The inspected archive contains 279 unique leaf metadata identifiers and 259 coordinate CSV files. Filename-level reconciliation matched all 259 coordinate CSV identifiers to metadata records. Twenty metadata identifiers have no corresponding coordinate CSV in the inspected archive; no extra or duplicate coordinate identifiers were found. This is an annotation-file gap and does not establish that 20 scans or leaves are missing.
+
+The 20 metadata identifiers without coordinate CSVs are: 04_D_leaf2, 04_G_leaf3, 10_D_leaf1, 13_D_leaf2, 13_D_leaf3, 21_G_leaf3, 24_D_leaf3, 25_G_leaf2, 26_D_leaf3, 27_D_leaf1, 28_G_leaf2, 32_D_leaf3, 32_G_leaf2, 32_G_leaf3, 33_D_leaf1, 35_D_leaf2, 45_D_leaf2, 46_G_leaf2, 47_D_leaf2, 47_G_leaf1
 
 The 96 inspected scan IDs matched 96 pot-side metadata groups. This correspondence does not establish 96 independent biological units or complete leaf-level tracking. Biological grouping and the relationship between scans, pot-sides, leaves, and observation dates remain unresolved.
 
@@ -132,7 +134,7 @@ Do not call intensity values reflectance or report standard reflectance indices 
 - verify scan/header dimensions and wavelength arrays;
 - summarize archived dark-current-corrected intensity with explicit wording;
 - inspect metadata-to-scan and metadata-to-coordinate mappings;
-- report the 20 missing coordinate CSV identifiers exactly as documented in the SWIR investigation;
+- report the 20 metadata identifiers without coordinate CSVs using the reconciled identifier list;
 - report the `18_D` placement anomaly and annotation alignment as unresolved;
 - do not infer missing scans from missing coordinate CSVs.
 

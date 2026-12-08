@@ -75,7 +75,8 @@ The SWIR investigation reports:
 - Treatment counts reported in the investigation: 139 infected and 140 non-infected metadata leaves; confidence 1: 246; confidence 2: 33.
 - `SWIR_data.csv` contains aggregate collection counts by pot/date/side; blanks and `NA` have different documented meanings.
 - 96 scan IDs matched 96 pot-side metadata groups. This is scan-to-pot-side correspondence, not evidence of 96 independent biological units or complete leaf-level tracking.
-- 259 leaf-coordinate CSVs were found for 279 leaf metadata records; 20 expected coordinate CSVs were not found in the inspected archive; the individual IDs remain unreconciled.
+- Filename-level reconciliation of Data_description.csv against the inspected archive found 259 matching coordinate CSV identifiers out of 279 unique metadata identifiers. Twenty metadata identifiers have no corresponding coordinate CSV in the archive; no extra or duplicate coordinate identifiers were found.
+- The 20 metadata identifiers without coordinate CSVs are: 04_D_leaf2, 04_G_leaf3, 10_D_leaf1, 13_D_leaf2, 13_D_leaf3, 21_G_leaf3, 24_D_leaf3, 25_G_leaf2, 26_D_leaf3, 27_D_leaf1, 28_G_leaf2, 32_D_leaf3, 32_G_leaf2, 32_G_leaf3, 33_D_leaf1, 35_D_leaf2, 45_D_leaf2, 46_G_leaf2, 47_D_leaf2, 47_G_leaf1
 - A folder-placement anomaly affects scan `18_D`: its raw `.hyspex`, header `.hdr`, and JPG files are under `18_G`, while its three leaf-coordinate CSV files are under `18_D`. The reason remains unresolved.
 - Dimensional checks support an inferred coordinate order of column 1 = line/vertical and column 2 = sample/horizontal. This interpretation produces zero out-of-bounds coordinates across all 259 CSV files, whereas the reverse interpretation produces 37 out-of-bounds rows in `24_G_leaf3`. The official CSV column meanings and order remain unconfirmed. No CSV values were modified.
 
@@ -91,7 +92,7 @@ A filename search of the inspected archive did not locate members with calibrati
 
 Metadata and annotation review plus conditional descriptive intensity EDA may proceed. Do not perform or claim reflectance transformation, calibration, disease feature selection, preprocessing approval, model training, or forecasting until provenance, annotation completeness, biological grouping, and target are resolved.
 
-The 20 missing coordinate CSVs are missing annotations in the inspected archive, not proof that the corresponding scans are missing. Do not substitute other leaf annotations.
+The 20 metadata identifiers without corresponding coordinate CSVs represent an annotation-file gap in the inspected archive, not proof that the corresponding leaves or scans are missing. Do not substitute other leaf annotations.
 
 
 ## 6. RGB evidence and dataset suitability
@@ -280,7 +281,7 @@ Do not display disease prediction, forecasting, reflectance-derived outputs, or 
 
 ## 12. Final recommendation
 
-**Current approved scope recommendation:** wheat Septoria dataset suitability and validation; modality-specific metadata and quality analysis; descriptive VNIR and SWIR EDA using accurate raw-intensity terminology; documentation and a transparent dataset-explorer dashboard.
+**Current scope recommendation based on available evidence:** wheat Septoria dataset suitability and validation; modality-specific metadata and quality analysis; descriptive VNIR and SWIR EDA using accurate raw-intensity terminology; documentation and a transparent dataset-explorer dashboard.
 
 **Conditional future scope - wheat:** grouped healthy/infected classification only after independent biological units, labels, class balance, and calibration/provenance are sufficiently established.
 
