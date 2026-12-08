@@ -236,3 +236,116 @@ The correct biological label remains unresolved. No relabelling has been perform
 **Verification status:** Exact-content comparison completed
 **Lineage status:** Partial; complete original-to-augmented lineage not established
 **Label status:** Two disagreement pairs identified; correctness unresolved
+
+## 12. Cross-Class Perceptual Similarity and Visual Verification — 8 December 2026
+
+### 12.1 Objective
+
+A follow-up investigation was conducted to examine non-exact Train/Test image matches across different Tomato disease classes.
+
+The objective was to identify visually similar candidate pairs that may represent the same original photograph or transformed versions of the same image.
+
+### 12.2 Method
+
+The investigation used a 64-bit Difference Hash (dHash).
+
+- Image conversion: Grayscale
+- Resize: 9 × 8 using Pillow LANCZOS
+- Comparison: Horizontal adjacent-pixel differences
+- Distance metric: Hamming distance
+- Candidate threshold: 8
+- Exact SHA-256 Test matches were excluded before this analysis.
+
+For visual verification, cross-class candidate pairs with dHash distance 0–3 were selected.
+
+A separate script generated four contact sheets containing the 13 candidate pairs:
+
+`create_tomato_contact_sheets.py` (project root)
+
+### 12.3 Candidate Pair Results
+
+| Measurement | Result |
+|---|---:|
+| Non-exact Test images | 1,361 |
+| Candidate pairs at dHash distance ≤8 | 550 |
+| Cross-class candidate pairs at dHash distance ≤3 | 13 |
+| Strong visual matches | 12 |
+| Uncertain visual match | 1 |
+| Clearly different pairs | 0 |
+
+The 13 pairs are candidate comparisons, not 13 independent original-image groups. Some Test images appear in multiple pairs.
+
+### 12.4 Visual Review Findings
+
+The 13 candidate pairs were reviewed using four generated contact sheets.
+
+| Pair | Test class | Train class | dHash distance | Visual assessment |
+|---|---|---|---:|---|
+| 1 | Verticulium wilt | Leaf curl | 1 | Strong visual match |
+| 2 | Verticulium wilt | Septoria leaf spot | 1 | Strong visual match |
+| 3 | Verticulium wilt | Leaf curl | 1 | Strong visual match |
+| 4 | Verticulium wilt | Leaf curl | 1 | Strong visual match |
+| 5 | Leaf blight | Septoria leaf spot | 2 | Strong visual match |
+| 6 | Leaf curl | Verticulium wilt | 2 | Strong visual match |
+| 7 | Leaf curl | Verticulium wilt | 2 | Strong visual match |
+| 8 | Verticulium wilt | Leaf curl | 2 | Strong visual match |
+| 9 | Leaf blight | Septoria leaf spot | 3 | Uncertain; not a clear match |
+| 10 | Septoria leaf spot | Verticulium wilt | 3 | Strong visual match |
+| 11 | Septoria leaf spot | Leaf curl | 3 | Strong visual match |
+| 12 | Verticulium wilt | Leaf curl | 3 | Strong visual match |
+| 13 | Verticulium wilt | Leaf curl | 3 | Strong visual match |
+
+### 12.5 Important Repeated Image Observations
+
+Some Test images appeared in multiple candidate pairs:
+
+- `550tomato_valid_verticulium wilt.JPG` appeared in Pairs 1 and 13.
+- `736tomato_valid_verticulium wilt.JPG` appeared in Pairs 2, 3, 5 and 10.
+- `523tomato_valid_leaf curl.JPG` appeared in Pairs 7 and 8.
+
+These repeated appearances mean that candidate-pair counts must not be interpreted as counts of unique photographs or independent leakage groups.
+
+Several candidate images showed very similar leaf shapes, damage patterns, orientation and background details despite being stored under different class labels.
+
+### 12.6 Interpretation
+
+The visual review provides additional evidence of possible cross-class image overlap between the augmented Train and Test sets.
+
+The 12 strong visual matches are consistent with identical or transformed versions of photographs being present under different class labels.
+
+However, perceptual similarity and visual inspection alone cannot establish:
+
+- Definitive original-to-augmented image lineage.
+- Which disease label is biologically correct.
+- Whether the images represent the same physical plant or leaf specimen.
+- Complete biological independence between Train and Test samples.
+
+No labels were changed, and no images were deleted or automatically reassigned.
+
+### 12.7 Supporting Evidence
+
+- `reports/ccmt_hash_overlap/ccmt_dhash_candidate_summary.json`
+- `reports/ccmt_hash_overlap/ccmt_dhash_candidate_pairs_le8.csv`
+- `reports/ccmt_hash_overlap/ccmt_cross_class_top13_contact_sheet.jpg`
+- `reports/ccmt_hash_overlap/tomato_cross_class_review_1.jpg`
+- `reports/ccmt_hash_overlap/tomato_cross_class_review_2.jpg`
+- `reports/ccmt_hash_overlap/tomato_cross_class_review_3.jpg`
+- `reports/ccmt_hash_overlap/tomato_cross_class_review_4.jpg`
+- `create_tomato_contact_sheets.py`
+
+### 12.8 Updated Dataset Suitability Decision
+
+The existing Tomato Train/Test split has substantial exact-image overlap and additional visually similar cross-class candidates.
+
+Therefore, the existing split should not be used as an independent, leakage-free evaluation split.
+
+A defensible evaluation requires further original-image grouping, resolution of conflicting labels where possible, and a group-based split. Biological sample independence remains unverified.
+
+**Verification status:** Perceptual candidate analysis and preliminary visual review completed.
+
+**Visual review:** 12 strong matches and 1 uncertain pair among 13 cross-class candidates.
+
+**Label status:** Unresolved; no automatic relabelling performed.
+
+**Leakage status:** Existing Train/Test split is unsuitable for claiming independent evaluation.
+
