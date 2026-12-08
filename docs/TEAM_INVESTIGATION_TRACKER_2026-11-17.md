@@ -1134,3 +1134,112 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - The revised Fahma documents have not yet been independently retrieved and compared against the repository in this update.
 - No new dataset investigation, preprocessing, model training, independent evaluation or experiment is claimed.
 - No final application approval, deployment verification or validated prediction capability is claimed.
+
+## 17. Daily progress update - 8 December 2026
+
+### 17.1 Fahma's SWIR investigation and documentation progress
+- Fahma reported completing an additional reconciliation of SWIR coordinate CSV identifiers against the leaf metadata identifiers.
+- The reported reconciliation found 259 coordinate CSV identifiers matching 259 of the 279 unique metadata identifiers.
+- Twenty metadata identifiers have no corresponding coordinate CSV files in the inspected archive.
+- Fahma reported that no extra or duplicate coordinate identifiers were found in this comparison.
+- The 20 metadata identifiers without corresponding coordinate CSV files are:
+  - `04_D_leaf2`
+  - `04_G_leaf3`
+  - `10_D_leaf1`
+  - `13_D_leaf2`
+  - `13_D_leaf3`
+  - `21_G_leaf3`
+  - `24_D_leaf3`
+  - `25_G_leaf2`
+  - `26_D_leaf3`
+  - `27_D_leaf1`
+  - `28_G_leaf2`
+  - `32_D_leaf3`
+  - `32_G_leaf2`
+  - `32_G_leaf3`
+  - `33_D_leaf1`
+  - `35_D_leaf2`
+  - `45_D_leaf2`
+  - `46_G_leaf2`
+  - `47_D_leaf2`
+  - `47_G_leaf1`
+- The annotation-file gap must not be interpreted as proof that the corresponding leaves or scans are missing.
+- The coordinate-order interpretation remains an inference from coordinate ranges and must not be presented as officially confirmed metadata semantics.
+- The `18_D` and `18_G` file-placement inconsistency remains unresolved.
+- SWIR calibration and reflectance provenance remain unverified; the available archive must not be described as confirmed reflectance data.
+- Fahma reported updating the consolidated dataset suitability comparison and final experimental design with the reconciliation findings.
+- Fahma reported commit `ed57587`, with the message `docs: reconcile SWIR coordinate annotation IDs`.
+- Fahma reported that the changes were pushed to the `Fahma` branch.
+- The commit, remote branch state and latest repository file contents have not been independently verified by Hiba in this update.
+
+### 17.2 Fahma's Streamlit application review and feedback
+- Fahma reported completing her initial review of all six pages of Afnan's Streamlit application and its sidebar.
+- Fahma reported sending Afnan consolidated feedback covering scientific accuracy, project status, methodology wording, application presentation, text encoding and reference links.
+- The feedback includes the need to represent the current research-dashboard scope accurately.
+- The application must not imply that validated disease prediction, disease forecasting or multimodal fusion has been completed.
+- Dataset descriptions must preserve the distinction between pixel observations, image files, leaves and independent biological samples.
+- The SWIR coordinate annotation gap and the unresolved calibration and reflectance provenance must be described accurately.
+- RGB dataset findings must retain the documented duplicate, overlap and label limitations.
+- Methodology wording must not present conditional preprocessing, model development or evaluation as completed work.
+- Fahma's initial application review and feedback are reported as completed; this does not constitute final scientific approval of the corrected application.
+- Fahma's remaining application responsibility is to review Afnan's updated version after the requested corrections have been implemented.
+- Fahma also needs to confirm whether the final corrections address the issues in her review and provide her final review outcome.
+
+### 17.3 Scientific documentation review and pending correction
+- Hiba reviewed the two latest submitted scientific documents: `CONSOLIDATED_DATASET_SUITABILITY_COMPARISON.md` and `FINAL_EXPERIMENTAL_DESIGN.md`.
+- The submitted documents include the reported reconciliation of 259 coordinate CSV identifiers against 279 metadata identifiers.
+- The documents identify the 20 metadata identifiers without corresponding coordinate CSV files.
+- The wording appropriately distinguishes an annotation-file gap from evidence that a scan or leaf is missing.
+- The coordinate-order interpretation, `18_D`/`18_G` inconsistency and unresolved SWIR reflectance provenance remain limitations.
+- Hiba identified that both documents still display `Last revised: 7 December 2026`, although the newly reported reconciliation changes were made on 8 December.
+- Fahma has been asked to update the revision date to 8 December 2026 in both documents.
+- The historical preparation dates are to be preserved.
+- The submitted document review does not establish that these revised files have been integrated into the Hiba repository.
+- No teammate-owned scientific document has been modified by Hiba as part of this tracker update.
+
+### 17.4 Afnan's RGB and application status
+- No new Afnan progress report or new Afnan commit identifier was supplied for this 8 December update.
+- The previously documented RGB dataset findings and their limitations remain part of the project's evidence base.
+- Afnan's implementation of Fahma's latest application feedback has not been confirmed by new source files or a new handover in this update.
+- Updated application source code, test results, deployment status and screenshots have not been independently verified by Hiba for this update.
+- The integration status of the original RGB suitability assessment and its supporting verification reports remains subject to repository evidence.
+- Afnan remains responsible for application implementation, source changes, testing, deployment and source handover.
+- No new model-training pipeline, trained weights, independent evaluation or genuine model-based inference is claimed.
+- The absence of a new Afnan update must not be interpreted as proof that no work was performed; it means that no new evidence was supplied for this tracker entry.
+
+### 17.5 Hiba's coordination, project scope and Git status
+- Hiba reviewed Fahma's latest submitted scientific documents and identified the outstanding revision-date correction.
+- Hiba reviewed Fahma's reported SWIR reconciliation and recorded the reported 259-of-279 identifier match and 20 unresolved coordinate CSV identifiers.
+- Hiba recorded Fahma's reported completion of the initial six-page application review and the feedback sent to Afnan.
+- Hiba clarified the expected 10 December project deliverable in response to the team's question about whether a fully working disease-prediction model is mandatory.
+- The project deliverable is a completed research dashboard, consolidated scientific findings, dataset suitability assessment and honest ML-readiness assessment.
+- Model training and prediction must not be forced where the available evidence does not support a scientifically defensible experiment.
+- Hiba's latest confirmed Hiba-branch commit before this update is `3ad4f13`.
+- The terminal output confirmed that the earlier push advanced `origin/Hiba` from `a423fdd` to `3ad4f13`.
+- The initial repository inspection for this update showed branch `Hiba` tracking `origin/Hiba` with a clean working tree.
+- This update is limited to central tracker maintenance and coordination; no additional dataset investigation is claimed.
+- No teammate branch has been merged and no teammate-owned application source has been modified.
+
+### 17.6 Current project status, limitations and remaining work
+- The SWIR coordinate reconciliation is reported by Fahma; independent Git verification of her reported commit and branch state remains outstanding.
+- The revision dates in the two submitted scientific documents require correction to 8 December 2026.
+- Fahma's final scientific review of the corrected application remains pending Afnan's implementation.
+- Afnan's latest application source, corrections, tests and deployment status require a new evidence-based handover.
+- The RGB, VNIR and SWIR datasets must not be assumed to represent paired biological samples.
+- Biological grouping and leakage prevention remain essential for any future model development or evaluation.
+- The supplied CCMT test partition must not be presented as an independent test set because of the documented exact image-content overlap with training.
+- No final dataset selection or experimental approval is created by this update.
+- No model training, trained model weights, independent model evaluation, validated disease prediction, disease forecasting or multimodal fusion is claimed as completed.
+- The application must remain a research and dataset-investigation dashboard unless genuine, scientifically supported model functionality is separately implemented and verified.
+- Remaining work includes the scientific-document revision-date correction, Afnan's application corrections and handover, Fahma's final application review, and Hiba's final coordination and tracker maintenance.
+- The project deadline remains 10 December 2026.
+
+### 17.7 Status and evidence classification of this update
+- Fahma's SWIR reconciliation, document changes, commit `ed57587` and push are recorded as teammate-reported, not independently Git-verified by Hiba.
+- Fahma's initial six-page application review and feedback to Afnan are recorded as reported completed work.
+- Hiba's review of the two submitted documents and identification of their outdated revision dates are recorded as Hiba's review.
+- Hiba's initial branch and working-tree status are recorded from the terminal output.
+- The successful earlier push of `3ad4f13` is supported by the supplied Git output.
+- No new Afnan implementation, testing or deployment result is recorded without a corresponding update or evidence.
+- No additional dataset investigation, preprocessing, model training, independent evaluation or experiment is claimed.
+- No final scientific approval, final dataset approval or validated prediction capability is claimed.
