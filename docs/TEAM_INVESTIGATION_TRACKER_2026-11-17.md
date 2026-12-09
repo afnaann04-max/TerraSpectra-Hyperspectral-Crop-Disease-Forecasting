@@ -1243,3 +1243,57 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - No new Afnan implementation, testing or deployment result is recorded without a corresponding update or evidence.
 - No additional dataset investigation, preprocessing, model training, independent evaluation or experiment is claimed.
 - No final scientific approval, final dataset approval or validated prediction capability is claimed.
+
+## 18. 9 December 2026 - Team coordination and final application review status
+
+### 18.1 Fahma's initial application review
+- Fahma reported completing the initial review of all six pages of Afnan's Streamlit dashboard and its sidebar.
+- Fahma reported sharing the required scientific corrections and feedback with Afnan.
+- The feedback relates to the scientific accuracy and presentation of the dashboard and the previously identified dataset limitations.
+- Fahma confirmed that she will not provide final scientific approval before examining the corrected application.
+- This initial review is recorded as completed teammate-reported work; it is not equivalent to final application approval.
+
+### 18.2 Final scientific review dependency
+- Fahma reported that Afnan has not yet implemented the requested updates or shared a revised application.
+- Fahma's final scientific review is therefore pending the updated application from Afnan.
+- Once the revised application is available, Fahma is expected to verify whether the requested corrections have been implemented.
+- Fahma's final review should cover scientific accuracy, VNIR/SWIR/RGB findings, methodology wording, research-status claims, references, dates, branding and text encoding.
+- Fahma is expected to prepare a final scientific review report documenting completed corrections, remaining issues and recommendations.
+- No final scientific approval is claimed in this update.
+
+### 18.3 Afnan's application status
+- No revised application or new application source handover from Afnan was supplied for this update.
+- Implementation of Fahma's feedback remains unconfirmed.
+- Updated application functionality, testing and deployment have not been independently verified by Hiba.
+- Afnan remains responsible for implementing the corrections, testing the application and sharing the revised version and deployment status.
+- The absence of a new handover does not establish that no work was performed; it means that no new implementation evidence was available to record.
+
+### 18.4 Hiba's coordination and Git status
+- Hiba received and reviewed Fahma's 9 December status update.
+- Hiba confirmed that Fahma's initial review is complete and that the final review is blocked by the pending application update.
+- Hiba's priority is to coordinate the remaining application handover, final scientific review and project documentation before the 10 December deadline.
+- Hiba's latest confirmed Hiba-branch commit before this update is `ba0d009`, with the message `docs: record TerraSpectra team progress for 8 December 2026`.
+- The previous successful push of `ba0d009` to `origin/Hiba` was confirmed by terminal output.
+- The current repository inspection shows the local branch `Hiba` tracking `origin/Hiba` with a clean working tree before this tracker update.
+- This update records team coordination and review status; it does not claim additional dataset investigation, preprocessing, model training or experimental results.
+- No teammate branch has been merged and no teammate-owned application source has been modified.
+
+### 18.5 Current project status and immediate priorities
+- The VNIR, SWIR and RGB investigation findings and their documented limitations remain the current evidence base.
+- Fahma's initial application review and feedback are reported complete.
+- Afnan's revised application and implementation of the requested corrections remain unconfirmed.
+- Fahma's final scientific review and final review report remain pending the revised application.
+- Hiba must coordinate the application handover, review the final evidence and consolidate the final project documentation.
+- The project must not claim final dashboard approval, validated disease prediction, disease forecasting or multimodal fusion without supporting evidence.
+- The current project priority remains completion of the research dashboard, consolidated dataset suitability assessment and ML-readiness assessment by the 10 December 2026 deadline.
+- If the revised application is not available in time, the dependency and incomplete review must be reported transparently rather than presenting the final review as completed.
+
+### 18.6 Status and evidence classification
+- Fahma's initial review of all six dashboard pages and the sidebar is recorded as teammate-reported completed work.
+- Fahma's feedback to Afnan is recorded as teammate-reported completed work.
+- The absence of a revised application is based on Fahma's 9 December status update; Hiba has not independently inspected Afnan's latest working files.
+- The final scientific review is recorded as pending, not approved.
+- No new Afnan implementation, application test, deployment or commit is claimed without a corresponding handover or verification.
+- Hiba's branch and clean working-tree status before this update are supported by the terminal inspection.
+- No new dataset investigation, preprocessing, model training, independent evaluation or experiment is claimed.
+- No final dataset approval, final scientific approval or validated prediction capability is claimed.
