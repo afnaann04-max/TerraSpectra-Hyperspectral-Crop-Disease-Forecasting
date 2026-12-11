@@ -528,3 +528,56 @@ original images were not modified.
 These conflicts should be resolved before using the affected images
 for severity classification. Exact duplicate images must remain
 together or be excluded from different data partitions.
+
+## Filename Grouping Count Reconciliation — 11 December 2026
+
+### 1. Reason for the 292 vs 293 Difference
+
+A follow-up investigation was conducted to explain the difference between the earlier count of 292 candidate groups and the subsequent count of 293 groups.
+
+The original grouping used image number and extracted location without normalizing filename-copy suffixes.
+
+The filename `IMG_4@10MAR25-KTK (2).JPG` was parsed with location `KTK (2)`, while `IMG_4@10MAR25-KTK.JPG` was parsed with location `KTK`.
+
+This created one additional candidate group.
+
+After removing a trailing numeric copy suffix during grouping, both filenames were assigned to the same normalized image-number/location group.
+
+### 2. Verified Grouping Results
+
+| Measurement | Result |
+|---|---:|
+| Total image records | 1,609 |
+| Matched filenames | 1,607 |
+| Unmatched filenames | 2 |
+| Original distinct groups | 293 |
+| Normalized distinct groups | 292 |
+| Repeated normalized groups | 187 |
+| Groups appearing across multiple dates | 187 |
+| Groups appearing across multiple severity stages | 184 |
+
+### 3. Unmatched Filenames
+
+- `IMG_4719.JPG`
+- `IMG_136@-18MAR25-KTK.JPG`
+
+### 4. Grouping Method
+
+The normalized grouping key uses:
+
+- Image number
+- Normalized location
+
+The date is excluded from the grouping key. A trailing numeric filename-copy suffix, such as `(2)`, is removed from the location only for grouping purposes.
+
+Original filenames and extracted metadata remain preserved in the inventory CSV.
+
+### 5. Interpretation and Limitations
+
+The 292 groups represent potential filename-based observation relationships only. They do not confirm that images belong to the same plant, leaf or biological specimen.
+
+The filename grouping is a provisional method for identifying possible relationships and must not be treated as proof of biological independence.
+
+The two similarly named `IMG_4` files have different SHA-256 hashes and are not exact binary duplicates.
+
+**Updated conclusion:** The difference between 292 and 293 is explained by the treatment of the trailing `(2)` filename-copy suffix. The normalized candidate group count is 292.
