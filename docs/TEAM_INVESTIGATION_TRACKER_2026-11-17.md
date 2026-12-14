@@ -1364,3 +1364,58 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - The 14 December responsibilities are planned work, not completed work.
 - The revised project deadline of 15 December 2026 supersedes the earlier deadline recorded in previous sections.
 - No final dataset approval, final scientific approval, validated disease prediction, forecasting capability or multimodal fusion is claimed.
+
+## 20. 14 December 2026 - Dashboard coordination, scientific consolidation and dataset scope
+
+### 20.1 Fahma's assigned scientific and documentation tasks
+- Fahma was asked to consolidate the VNIR, SWIR and RGB investigation findings and finalise the dataset suitability comparison.
+- Her assigned work includes documenting dataset strengths, limitations, unresolved issues and evidence-supported scientific conclusions.
+- Fahma was asked to finalise the proposed experimental design, identify possible datasets and prediction targets for consideration, and document biological-unit requirements for leakage-safe splitting and independent evaluation.
+- The experimental design must explain why disease forecasting and multimodal fusion are not yet established by the available evidence.
+- Fahma was asked to review Afnan's revised Streamlit application after it is shared, including all six pages and the sidebar, and check consistency with the investigation reports.
+- Fahma was also asked to prepare the final scientific report, including dataset suitability, ML readiness, unresolved issues and recommendations for future model development.
+- These items are recorded as assigned tasks; completion and final approval remain pending until supporting evidence is received.
+- Previously completed investigations must not be repeated unnecessarily, and model training must not be approved without sufficient evidence and team agreement.
+
+### 20.2 Afnan's dashboard coordination and model-development commitment
+- Afnan confirmed that she would coordinate with Fahma regarding the revised Streamlit dashboard and ensure that the latest RGB investigation findings are accurately reflected.
+- Afnan confirmed that filename-based candidate groups will remain distinct from confirmed biological sample identities in the documentation.
+- Afnan confirmed that model training will not begin until the team collectively agrees on dataset selection, prediction target and a leakage-safe evaluation strategy.
+- These statements are recorded as teammate-reported commitments, not as evidence that the revised dashboard, testing or handover has been completed.
+- The revised application, source-code handover, application testing and final scientific review remain to be verified.
+
+### 20.3 CCMT Maize supplementary investigation and scope status
+- Afnan reported completion of a CCMT Maize image investigation with the following results: 5,358 raw image entries, 5,111 unique SHA-256 contents, 244 exact duplicate groups, 220 cross-class duplicate groups and seven reported classes.
+- These figures are recorded as teammate-reported investigation findings; Hiba has not independently inspected the supporting evidence as part of this update.
+- Formal approval to include CCMT Maize in the agreed project scope has not been established.
+- CCMT Maize is therefore recorded as technically investigated but awaiting scope approval.
+- It is not included in the currently approved RGB comparison or main dashboard scope pending an explicit team decision.
+- The findings should be preserved as supplementary investigation evidence and must not be presented as an approved project dataset.
+- The currently documented RGB comparison remains CCMT Tomato, Rice Sheath Blight and NWRD Wheat Rust.
+
+### 20.4 Current priorities and project completion
+- The immediate priority remains completion and handover of the revised research dashboard, followed by Fahma's final scientific review and consolidated report.
+- The team must verify that dashboard content matches the documented investigation findings and preserves the distinction between candidate filename groups and confirmed biological identities.
+- Dataset selection, prediction target and leakage-safe evaluation strategy still require collective agreement before any model training.
+- No completed model training, independent model evaluation, validated prediction capability, disease forecasting result or multimodal fusion result is claimed.
+- The revised project completion deadline remains 15 December 2026.
+
+### 20.5 Status and evidence classification
+- Fahma's 14 December responsibilities are recorded as assigned tasks, not completed work.
+- Afnan's dashboard coordination and model-training statements are recorded as teammate-reported commitments.
+- CCMT Maize investigation figures are recorded as teammate-reported findings pending independent inspection of supporting evidence.
+- CCMT Maize scope approval remains pending; it is excluded from the currently approved comparison and dashboard scope.
+- The revised dashboard, application testing, source-code handover, final scientific review and final report remain pending verification.
+- No teammate branch has been merged and no teammate-owned application source has been modified as part of this tracker update.
+
+### 20.6 Final evidence and submission requirements
+- The final dataset comparison must clearly identify which datasets belong to the agreed project scope.
+- Supplementary investigations must remain separate from formally approved dataset selections.
+- Reported dataset counts must retain their original evidence status until independently verified.
+- Duplicate image content and cross-class duplicate groups must be documented as data-quality concerns.
+- Duplicate findings alone must not be used to claim confirmed biological sample identities.
+- Filename-based grouping must remain explicitly labelled as candidate grouping where biological identity is unverified.
+- The dashboard must not display CCMT Maize as an approved project dataset before formal scope approval.
+- The final scientific report must identify completed investigations separately from pending decisions and proposed future experiments.
+- Any unresolved data-quality, annotation, calibration, identity or evaluation limitations must remain visible in the final assessment.
+- Final submission must accurately describe the project as a research and dataset-readiness investigation unless further validated model evidence becomes available.
