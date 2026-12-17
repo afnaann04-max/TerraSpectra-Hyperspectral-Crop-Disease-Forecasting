@@ -1419,3 +1419,98 @@ The project must continue to prioritize evidence quality, reproducibility, biolo
 - The final scientific report must identify completed investigations separately from pending decisions and proposed future experiments.
 - Any unresolved data-quality, annotation, calibration, identity or evaluation limitations must remain visible in the final assessment.
 - Final submission must accurately describe the project as a research and dataset-readiness investigation unless further validated model evidence becomes available.
+
+## 21. 17 December 2026 - Final documentation review, dashboard implementation coordination and submission preparation
+
+### 21.1 Receipt of Fahma's final scientific documentation
+- Fahma shared the Final Scientific Investigation Report.
+- Fahma shared the Consolidated Dataset Suitability Comparison.
+- Fahma shared the Final Experimental Design and ML Readiness document.
+- Receipt of these three documents is recorded as completed.
+- Hiba reviewed the supplied documents for consistency and final-submission readiness.
+- The documents cover the VNIR, SWIR and RGB investigation streams.
+- The reports document dataset suitability, limitations and unresolved scientific questions.
+- The reports distinguish completed investigations from proposed future experiments.
+- The reports do not establish a validated disease-prediction model.
+- The reports do not claim completed disease forecasting or multimodal fusion.
+- Final acceptance of the documents remains subject to the corrections and verification recorded below.
+
+### 21.2 Corrections and verification requested from Fahma
+- The scientific report identifies the project team as four members.
+- The project team consists of three members: Hiba, Fahma and Afnan.
+- Fahma was asked to correct the team-size statement in the final scientific report.
+- The scientific report supplied for review was identified as a backup copy preceding a punctuation correction.
+- Hiba requested the corrected final version rather than the backup copy.
+- The SWIR missing-coordinate identifier is recorded as `32_D_leaf3` in the supplied documents.
+- The earlier authoritative reconciliation record identifies the disputed entry as `32_D_leaf1`.
+- Fahma was asked to verify this identifier against the original reconciliation evidence.
+- The identifier must be corrected consistently across the reports if the original evidence confirms the earlier record.
+- The scientific report, suitability comparison and experimental design must use consistent verified information.
+- These corrections have been requested and must not be recorded as completed until revised documents are received and checked.
+
+### 21.3 Afnan's Plant Health Analysis implementation coordination
+- Hiba shared a detailed implementation prompt with Afnan for the Plant Health Analysis landing page.
+- The requested landing page is intended to be the main entry point of the Streamlit application.
+- The prompt covers plant-image upload, image preview and image validation.
+- The requested workflow includes visible symptom observations and cautious explanations of possible causes.
+- The requested output includes possible plant-health effects, monitoring guidance and practical recommendations.
+- A downloadable plant-health report was included as a requested feature.
+- The prompt requires the existing six research pages to remain accessible through the sidebar.
+- The six pages are VNIR Investigation, SWIR Investigation, RGB Investigation, Dataset Comparison, Experimental Design and ML Readiness.
+- The prompt requires the application to distinguish visible observations, possible causes and validated model predictions.
+- No unsupported disease labels, fabricated confidence scores or unverified prediction claims are permitted.
+- The prompt requires honest communication when validated automated disease identification is unavailable.
+- Afnan had not provided a progress confirmation at the time of this tracker update.
+- Implementation status, updated source code, testing evidence and handover remain unverified.
+
+### 21.4 Final tasks assigned for 18 December 2026
+- Afnan was asked to prioritise completion of the Plant Health Analysis landing page and image-upload workflow.
+- Afnan was asked to implement the supported symptom-observation and recommendation workflow.
+- Afnan was asked to preserve the six existing research pages and their scientific findings.
+- Afnan was asked to test image upload, image preview, analysis controls and downloadable reports.
+- Afnan was asked to test invalid, blurry and dark image handling.
+- Afnan was asked to verify application startup, sidebar navigation and page functionality.
+- Afnan was asked to share the updated source code, branch name and latest commit ID.
+- Afnan was asked to provide screenshots, run instructions, test results and known limitations.
+- Fahma was asked to correct and finalise the scientific reports.
+- Fahma was asked to review the updated Plant Health Analysis page when Afnan shares the application.
+- Fahma was asked to check scientific accuracy, recommendations and consistency with the investigation findings.
+- Fahma was asked to report actual review results and any remaining issues.
+- Hiba will coordinate the final review, maintain the central tracker and check the submission evidence.
+- These responsibilities are recorded as assigned tasks, not completed work.
+
+### 21.5 Scientific and technical safeguards
+- No validated disease-prediction model is established by the evidence recorded in this tracker.
+- No completed independent model evaluation is claimed.
+- No disease forecasting capability is claimed.
+- No completed multimodal fusion result is claimed.
+- Model training must not begin without collective agreement on dataset selection, prediction target and leakage-safe evaluation.
+- Filename-based candidate groups must not be presented as confirmed biological identities.
+- CCMT Maize remains supplementary pending formal project-scope approval.
+- The dashboard must preserve the documented limitations of the VNIR, SWIR and RGB datasets.
+- Possible causes and general plant-health guidance must not be presented as confirmed diagnoses.
+- Application features and tests must be recorded as completed only after they have been implemented and verified.
+
+### 21.6 Current project status and final handover
+- Fahma's three scientific documents have been received and reviewed for requested corrections.
+- Final scientific-document acceptance remains pending the corrected versions and identifier verification.
+- Afnan's updated application has not been independently verified by Hiba in this update.
+- The Plant Health Analysis implementation and image-analysis workflow remain unconfirmed.
+- Final application testing and scientific review remain pending.
+- Updated source-code handover, run instructions and deployment status remain pending verification.
+- The previously recorded project deadline of 15 December 2026 has passed.
+- The team is coordinating a further completion and submission target of 18 December 2026; this is recorded as a current coordination target, not as a formally approved deadline change.
+- The project must be described according to the work actually completed and verified.
+- No final project-completion or submission claim is made in this tracker section.
+
+### 21.7 Evidence classification
+- Receipt of Fahma's three documents is based on the files she supplied.
+- The requested report corrections are based on Hiba's review of those supplied documents.
+- The disputed SWIR identifier remains subject to verification against original reconciliation evidence.
+- Afnan's implementation prompt and follow-up task instructions were shared by Hiba.
+- Afnan's implementation progress and response remain unconfirmed.
+- The tasks assigned for 18 December are planned responsibilities.
+- Application testing, final scientific approval and source-code handover require supporting evidence.
+- This update records coordination and documentation review only.
+- No additional dataset investigation, preprocessing, model training or experimental result is claimed.
+- No teammate branch has been merged and no teammate-owned application source has been modified as part of this update.
